@@ -1,0 +1,4103 @@
+[
+  {
+    "id": "oxford_000",
+    "label_index": 0,
+    "name_en": "pink primrose",
+    "name_zh": "美丽月见草",
+    "scientific_name": "Oenothera speciosa",
+    "aliases": [
+      "粉花月见草",
+      "美丽晚樱草"
+    ],
+    "family": "柳叶菜科（Onagraceae）",
+    "genus": "月见草属（Oenothera）",
+    "bloom_period": "春末至夏季（5–8月），因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱，见干见湿，避免积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好的砂质壤土，耐贫瘠（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒至轻霜，夏季耐热（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，控制根状茎蔓延（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "春季少量缓释肥，忌过量氮肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "常见花语为“默默的爱、等待与思念”，在北美野花文化中也象征自由与坚韧；寓意因地区与文化而异。",
+    "intro": "美丽月见草是柳叶菜科月见草属的多年生草本，原产北美，因花朵呈淡粉至粉白色、花瓣四枚而广泛栽培。它适应性强，耐旱、耐瘠薄，常在春末至夏季成片开放，适合花境、边坡与野花组合。植株可通过根状茎扩展，需留意其自播和扩散能力。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Oenothera speciosa（Pinkladies）",
+        "url": "https://www.inaturalist.org/taxa/48625"
+      },
+      {
+        "title": "Wikipedia：Oenothera speciosa",
+        "url": "https://en.wikipedia.org/wiki/Oenothera_speciosa"
+      }
+    ],
+    "image": "oxford_000.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06736.jpg (label_index 0); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_001",
+    "label_index": 1,
+    "name_en": "hard-leaved pocket orchid",
+    "name_zh": "硬叶兜兰",
+    "scientific_name": "Paphiopedilum micranthum",
+    "aliases": [
+      "硬叶拖鞋兰",
+      "银拖鞋兰"
+    ],
+    "family": "兰科（Orchidaceae）",
+    "genus": "兜兰属（Paphiopedilum）",
+    "bloom_period": "冬末至初夏（2–6月），因地区与气候而异",
+    "care": {
+      "light": "半阴散射光，忌暴晒（通用建议，因品种与栽培环境而异）",
+      "water": "基质微干后浇水，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "树皮、水苔与石灰质颗粒混合，疏松透气（通用建议，因品种与栽培环境而异）",
+      "temperature": "温暖至凉爽，冬季需低温但防冻（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，及时分株（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期稀薄液肥，忌高盐（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "兜兰常被赋予“含蓄、珍贵与守护”的寓意；不同文化解读不同（花语属文化性信息，因地区与文化而异）。",
+    "intro": "硬叶兜兰是兰科兜兰属的多年生岩生或附生草本，原产中国西南及越南北部，生于石灰岩山地。叶片厚硬、斑纹明显，花单生，粉白至淡紫色，唇瓣呈拖鞋状，花期冬末至初夏。因形态奇特、植株小巧，是重要观赏兰，但野外资源受威胁，宜购买人工繁殖苗。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Paphiopedilum micranthum（Tiny Flowered Paphiopedilum）",
+        "url": "https://www.inaturalist.org/taxa/496528"
+      },
+      {
+        "title": "Wikipedia：Paphiopedilum micranthum",
+        "url": "https://en.wikipedia.org/wiki/Paphiopedilum_micranthum"
+      }
+    ],
+    "image": "oxford_001.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_05142.jpg (label_index 1); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "野外资源受威胁，属受保护植物；园艺交易应选择人工繁殖来源。"
+  },
+  {
+    "id": "oxford_002",
+    "label_index": 2,
+    "name_en": "canterbury bells",
+    "name_zh": "欧风铃草",
+    "scientific_name": "Campanula medium",
+    "aliases": [
+      "风铃草",
+      "大花风铃草"
+    ],
+    "family": "桔梗科（Campanulaceae）",
+    "genus": "风铃草属（Campanula）",
+    "bloom_period": "春末至夏季（5–7月），因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌根颈积水（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、疏松、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜凉爽，耐寒但怕夏季高温（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，可延长观赏期（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期薄肥，避免高氮徒长（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "风铃草常寓意“感谢、温柔与不变的爱”；不同地区对钟形花的解读不同（花语属文化性信息，因地区与文化而异）。",
+    "intro": "欧风铃草是桔梗科风铃草属的二年生或短命多年生草本，原产南欧，花冠钟形，蓝紫、粉或白色，花序高大，是英式花境和切花常用材料。它喜凉爽、光照充足的环境，根颈怕积水，常需越冬后开花，栽培中多秋季播种。花后剪除残花可延长观赏期。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Campanula medium（Canterbury-bells）",
+        "url": "https://www.inaturalist.org/taxa/159761"
+      },
+      {
+        "title": "Wikipedia：Campanula medium",
+        "url": "https://en.wikipedia.org/wiki/Campanula_medium"
+      }
+    ],
+    "image": "oxford_002.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06624.jpg (label_index 2); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_003",
+    "label_index": 3,
+    "name_en": "sweet pea",
+    "name_zh": "香豌豆",
+    "scientific_name": "Lathyrus odoratus",
+    "aliases": [
+      "花豌豆",
+      "香豆花"
+    ],
+    "family": "豆科（Fabaceae）",
+    "genus": "山黧豆属（Lathyrus）",
+    "bloom_period": "春季至初夏（4–6月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌涝（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、微碱性至中性（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜凉爽，耐轻寒，忌夏季炎热（通用建议，因品种与栽培环境而异）",
+      "pruning": "摘心并设支架，花后剪残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期磷钾肥为主，少氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "香豌豆花语常为“甜蜜的回忆、喜悦与告别”；源自欧洲花语传统，因地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "香豌豆是豆科山黧豆属一年生攀援草本，原产地中海地区。其花蝶形，色彩丰富，具甜香，是传统切花与庭园攀援花卉。茎蔓需支架，喜凉爽、阳光充足和排水良好的土壤，炎热地区夏季易衰退。全株尤其种子含毒性成分，不可食用，须防止儿童和宠物误食。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Lathyrus odoratus（Sweet pea）",
+        "url": "https://www.inaturalist.org/taxa/77641"
+      },
+      {
+        "title": "Wikipedia：Lathyrus odoratus",
+        "url": "https://en.wikipedia.org/wiki/Lathyrus_odoratus"
+      }
+    ],
+    "image": "oxford_003.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_05636.jpg (label_index 3); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "种子和豆荚有毒，不可食用。"
+  },
+  {
+    "id": "oxford_004",
+    "label_index": 4,
+    "name_en": "english marigold",
+    "name_zh": "金盏花",
+    "scientific_name": "Calendula officinalis",
+    "aliases": [
+      "金盏菊",
+      "常春菊",
+      "欧洲金盏花"
+    ],
+    "family": "菊科（Asteraceae）",
+    "genus": "金盏花属（Calendula）",
+    "bloom_period": "春季至秋季（3–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，见干见湿（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、中等肥力（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒，喜凉爽，怕酷热（通用建议，因品种与栽培环境而异）",
+      "pruning": "及时摘除残花，促发新花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，避免过量氮肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "金盏花花语常与“离别、忧伤”或“曙光与希望”相关，也用于纪念逝者；含义因欧洲各地习俗而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "金盏花为菊科金盏花属一年生或二年生草本，原产地中海沿岸，头状花序橙黄，部分品种花瓣可食，常作香草和传统草药。它喜凉爽、阳光充足，耐轻霜，花期长，适合花坛、伴生种植和蜜源。园艺上需注意与万寿菊（Tagetes）区分，二者常被混称为“marigold”。",
+    "category_tags": [
+      "观赏",
+      "药用"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Calendula officinalis（pot marigold）",
+        "url": "https://www.inaturalist.org/taxa/75931"
+      },
+      {
+        "title": "Wikipedia：Calendula officinalis",
+        "url": "https://en.wikipedia.org/wiki/Calendula_officinalis"
+      }
+    ],
+    "image": "oxford_004.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_05161.jpg (label_index 4); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "英文 marigold 易与万寿菊属 Tagetes 混淆；药用和食用需确认品种与来源。"
+  },
+  {
+    "id": "oxford_005",
+    "label_index": 5,
+    "name_en": "tiger lily",
+    "name_zh": "卷丹",
+    "scientific_name": "Lilium lancifolium",
+    "aliases": [
+      "虎皮百合",
+      "卷丹百合"
+    ],
+    "family": "百合科（Liliaceae）",
+    "genus": "百合属（Lilium）",
+    "bloom_period": "夏季（6–8月），因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、排水良好的微酸性土壤（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒，冬季需低温（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，保留叶片养球（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "鳞茎膨大期增施磷钾肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "卷丹在东亚花语中常寓意“百年好合、热烈与勇敢”；百合类花语因地区与场合而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "卷丹是百合科百合属多年生鳞茎植物，原产东亚，常见于中国、日本和朝鲜半岛。其叶腋生有紫黑色珠芽，花橙红色、反卷并带深色斑点，形似虎皮，故又称虎皮百合。它喜阳光充足、排水良好的微酸性土壤，鳞茎可食但需处理，园艺与野趣兼佳。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Lilium lancifolium（tiger lily）",
+        "url": "https://www.inaturalist.org/taxa/49524"
+      },
+      {
+        "title": "Wikipedia：Lilium lancifolium",
+        "url": "https://en.wikipedia.org/wiki/Lilium_lancifolium"
+      }
+    ],
+    "image": "oxford_005.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_07192.jpg (label_index 5); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "对猫等宠物有毒；鳞茎食用需专业处理。"
+  },
+  {
+    "id": "oxford_006",
+    "label_index": 6,
+    "name_en": "moon orchid",
+    "name_zh": "蝴蝶兰",
+    "scientific_name": "Phalaenopsis amabilis",
+    "aliases": [
+      "蝶兰",
+      "美丽蝴蝶兰"
+    ],
+    "family": "兰科（Orchidaceae）",
+    "genus": "蝴蝶兰属（Phalaenopsis）",
+    "bloom_period": "冬春为主，温室中可全年开花，因地区与气候而异",
+    "care": {
+      "light": "明亮散射光，忌强光直射（通用建议，因品种与栽培环境而异）",
+      "water": "基质微干后浇水，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "树皮、水苔等透气基质（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖高湿，忌低温冷湿（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除花梗，保留养分（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期稀薄液肥，忌高浓度（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "蝴蝶兰常寓意“幸福向你飞来、纯洁的爱”；亚洲不同地区理解不同（花语属文化性信息，因地区与文化而异）。",
+    "intro": "蝴蝶兰是兰科蝴蝶兰属附生兰，原产东南亚至澳大利亚北部，是热带雨林树冠上的多年生草本。其花形似蝶，白色或淡粉，花期长，是十分重要的盆栽和切花。栽培需高湿、通风和散射光，根部依赖透气基质；忌低温冷湿和强光直射，冬季需保持温暖。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Phalaenopsis amabilis（Moth Orchid）",
+        "url": "https://www.inaturalist.org/taxa/344883"
+      },
+      {
+        "title": "Wikipedia：Phalaenopsis amabilis",
+        "url": "https://en.wikipedia.org/wiki/Phalaenopsis_amabilis"
+      }
+    ],
+    "image": "oxford_006.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_07203.jpg (label_index 6); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_007",
+    "label_index": 7,
+    "name_en": "bird of paradise",
+    "name_zh": "鹤望兰",
+    "scientific_name": "Strelitzia reginae",
+    "aliases": [
+      "天堂鸟",
+      "极乐鸟花"
+    ],
+    "family": "鹤望兰科（Strelitziaceae）",
+    "genus": "鹤望兰属（Strelitzia）",
+    "bloom_period": "冬末至夏季（2–7月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "较耐旱，见干见湿（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、深厚、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖，忌霜冻（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除老叶和残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期有机肥，少氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "鹤望兰花语常为“自由、快乐与为爱远行”；因文化而异。",
+    "intro": "鹤望兰是鹤望兰科鹤望兰属多年生草本，原产南非，叶大而坚挺，花序形似鸟首，橙色萼片与蓝色花瓣对比鲜明，是热带和亚热带地区的标志性观赏植物。它喜充足阳光、温暖和肥沃排水土壤，忌霜冻与积水，生长较慢，常盆栽或作花境焦点。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Strelitzia reginae（common bird-of-paradise flower）",
+        "url": "https://www.inaturalist.org/taxa/49143"
+      },
+      {
+        "title": "Wikipedia：Strelitzia reginae",
+        "url": "https://en.wikipedia.org/wiki/Strelitzia_reginae"
+      }
+    ],
+    "image": "oxford_007.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_03294.jpg (label_index 7); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_008",
+    "label_index": 8,
+    "name_en": "monkshood",
+    "name_zh": "舟形乌头",
+    "scientific_name": "Aconitum napellus",
+    "aliases": [
+      "欧乌头",
+      "附子草",
+      "蓝色僧帽花"
+    ],
+    "family": "毛茛科（Ranunculaceae）",
+    "genus": "乌头属（Aconitum）",
+    "bloom_period": "夏季至初秋（6–9月），因地区与气候而异",
+    "care": {
+      "light": "半阴至全日照（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、湿润、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜凉爽，耐寒，忌炎热（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，操作时戴手套（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少氮肥，避免徒长（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "乌头在西方常象征“骑士精神、邪恶与悔恨”，也与毒性相关；寓意因文化而异。",
+    "intro": "舟形乌头是毛茛科乌头属多年生草本，原产欧洲，花序高耸，花蓝紫色、盔形，秋季开放。全株含乌头碱等剧毒成分，欧洲历史上曾用于毒箭和医药，现主要作观赏，但须严格防止误食。喜凉爽湿润、半阴和肥沃土壤，常需支架；园艺栽培应戴手套操作。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Aconitum napellus（Monk's-hood）",
+        "url": "https://www.inaturalist.org/taxa/131201"
+      },
+      {
+        "title": "Wikipedia：Aconitum napellus",
+        "url": "https://en.wikipedia.org/wiki/Aconitum_napellus"
+      }
+    ],
+    "image": "oxford_008.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06423.jpg (label_index 8); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "全株剧毒，不可自行药用；操作后应洗手。"
+  },
+  {
+    "id": "oxford_009",
+    "label_index": 9,
+    "name_en": "globe thistle",
+    "name_zh": "蓝刺头",
+    "scientific_name": "Echinops spp.",
+    "aliases": [
+      "球蓟",
+      "蓝刺头花",
+      "刺球花"
+    ],
+    "family": "菊科（Asteraceae）",
+    "genus": "蓝刺头属（Echinops）",
+    "bloom_period": "夏季至初秋（6–9月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱，避免积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好的砂质土壤（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒，忌夏季湿热（通用建议，因品种与栽培环境而异）",
+      "pruning": "秋季剪除枯茎，花后剪残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，忌高氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "蓝刺头在花艺语境中常象征“坚韧、守护与独立”；其文化含义不如主流花卉固定，因地区而异。",
+    "intro": "蓝刺头是菊科蓝刺头属多年生草本，原产欧亚大陆温带，头状花序集成蓝色球形，外有刺状总苞，风格冷峻，适合干燥花境和切花。其主根深，喜阳光充足、排水良好的砂质土壤，耐旱耐寒，忌夏季湿热积水。不同种的株高和花序大小差异大，栽培时应按种类选择。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Echinops（Globe thistles）",
+        "url": "https://www.inaturalist.org/taxa/72109"
+      },
+      {
+        "title": "Wikipedia：Echinops",
+        "url": "https://en.wikipedia.org/wiki/Echinops"
+      }
+    ],
+    "image": "oxford_009.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_08096.jpg (label_index 9); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "类别仅给出属名，具体种（如 Echinops ritro、E. bannaticus）难以仅凭标签确定。"
+  },
+  {
+    "id": "oxford_010",
+    "label_index": 10,
+    "name_en": "snapdragon",
+    "name_zh": "金鱼草",
+    "scientific_name": "Antirrhinum majus",
+    "aliases": [
+      "龙头花",
+      "狮子花",
+      "洋彩雀"
+    ],
+    "family": "车前科（Plantaginaceae）",
+    "genus": "金鱼草属（Antirrhinum）",
+    "bloom_period": "春季至秋季（4–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，保持湿润（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜凉爽，耐轻寒，怕高温（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后重剪，促发侧枝（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期薄肥，花前增施磷钾（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "金鱼草花语常为“活泼、见异思迁与欺骗”，也有“繁荣”之说；因欧洲花语传统与地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "金鱼草是车前科金鱼草属多年生草本，常作一二年生栽培，原产地中海西部。花序密生，花冠二唇形，形似金鱼嘴，色彩从白、黄、橙到红紫，是花坛和切花常用材料。它喜凉爽、阳光充足，耐半阴，夏季高温时生长减弱；花后重剪可促二次开花。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Antirrhinum majus（Snapdragon）",
+        "url": "https://www.inaturalist.org/taxa/48969"
+      },
+      {
+        "title": "Wikipedia：Antirrhinum majus",
+        "url": "https://en.wikipedia.org/wiki/Antirrhinum_majus"
+      }
+    ],
+    "image": "oxford_010.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_03150.jpg (label_index 10); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_011",
+    "label_index": 11,
+    "name_en": "colt's foot",
+    "name_zh": "款冬",
+    "scientific_name": "Tussilago farfara",
+    "aliases": [
+      "款冬花",
+      "冬花"
+    ],
+    "family": "菊科（Asteraceae）",
+    "genus": "款冬属（Tussilago）",
+    "bloom_period": "早春（2–4月），因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、湿润的土壤（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，控制根状茎蔓延（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "一般不需施肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "款冬在东亚常象征“先声、忍耐与早春的希望”；花语因文化而异。",
+    "intro": "款冬是菊科款冬属多年生草本，原产欧亚大陆，早春先花后叶，黄色头状花序从根状茎抽出，花后长出圆形叶片。它是传统药用植物，但含吡咯里西啶类生物碱，使用有肝毒性风险。喜湿润、排水良好和阳光充足的环境，常生于溪边、路旁和潮湿草地，野趣强。",
+    "category_tags": [
+      "药用",
+      "野生"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Tussilago farfara（colt's-foot）",
+        "url": "https://www.inaturalist.org/taxa/56222"
+      },
+      {
+        "title": "Wikipedia：Tussilago farfara",
+        "url": "https://en.wikipedia.org/wiki/Tussilago_farfara"
+      }
+    ],
+    "image": "oxford_011.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_04030.jpg (label_index 11); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "含肝毒性吡咯里西啶类生物碱，药用需专业指导。"
+  },
+  {
+    "id": "oxford_012",
+    "label_index": 12,
+    "name_en": "king protea",
+    "name_zh": "帝王花",
+    "scientific_name": "Protea cynaroides",
+    "aliases": [
+      "普洛蒂亚",
+      "国王花"
+    ],
+    "family": "山龙眼科（Proteaceae）",
+    "genus": "帝王花属（Protea）",
+    "bloom_period": "冬春至初夏（10月至翌年4月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱，忌根际积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水极佳的砂质、低肥土壤（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温和地中海气候，忌霜冻和湿热（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，勿过度修剪（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "低磷肥，忌高磷（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "帝王花常象征“胜利、富贵与勇气”；在南非具有国花象征意义，文化含义因地区而异。",
+    "intro": "帝王花是山龙眼科帝王花属常绿灌木，原产南非开普植物区，头状花序硕大，苞片粉红至乳白，中央密集小花，是南非国花。它适应地中海气候，喜阳光、排水极佳的砂质土和少肥环境，对磷敏感，忌根际潮湿。花期长，也是高端切花，但需注意来源和保育。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Protea cynaroides（King Protea）",
+        "url": "https://www.inaturalist.org/taxa/132848"
+      },
+      {
+        "title": "Wikipedia：Protea cynaroides",
+        "url": "https://en.wikipedia.org/wiki/Protea_cynaroides"
+      }
+    ],
+    "image": "oxford_012.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_05752.jpg (label_index 12); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "南非国花；野外采伐和贸易需关注保育法规。"
+  },
+  {
+    "id": "oxford_013",
+    "label_index": 13,
+    "name_en": "spear thistle",
+    "name_zh": "翼蓟",
+    "scientific_name": "Cirsium vulgare",
+    "aliases": [
+      "矛叶蓟",
+      "欧洲蓟"
+    ],
+    "family": "菊科（Asteraceae）",
+    "genus": "蓟属（Cirsium）",
+    "bloom_period": "夏季至秋季（6–9月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好的土壤（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除花头，防止种子扩散（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "一般不需施肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "蓟类在欧洲常象征“独立、防御与坚韧”，苏格兰蓟具有民族象征；翼蓟本身寓意因文化而异。",
+    "intro": "翼蓟是菊科蓟属二年生草本，原产欧洲、北非和西亚，现广泛归化。茎有翼，叶具刺，头状花序紫红，是典型的野生蓟类，也是草地和路边的入侵植物。它喜阳光和排水良好的土壤，耐旱耐寒，种子靠风传播。虽可作野花观赏和蜜源，但不宜在生态敏感区扩散。",
+    "category_tags": [
+      "野生"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Cirsium vulgare（Bull Thistle）",
+        "url": "https://www.inaturalist.org/taxa/52989"
+      },
+      {
+        "title": "Wikipedia：Cirsium vulgare",
+        "url": "https://en.wikipedia.org/wiki/Cirsium_vulgare"
+      }
+    ],
+    "image": "oxford_013.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06058.jpg (label_index 13); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "在多地被视为入侵植物，需控制种子扩散。"
+  },
+  {
+    "id": "oxford_014",
+    "label_index": 14,
+    "name_en": "yellow iris",
+    "name_zh": "黄菖蒲",
+    "scientific_name": "Iris pseudacorus",
+    "aliases": [
+      "水生鸢尾",
+      "黄鸢尾",
+      "水生黄鸢尾"
+    ],
+    "family": "鸢尾科（Iridaceae）",
+    "genus": "鸢尾属（Iris）",
+    "bloom_period": "春末至初夏（5–7月），因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴（通用建议，因品种与栽培环境而异）",
+      "water": "喜湿润，可浅水栽培（通用建议，因品种与栽培环境而异）",
+      "soil": "湿润至浅水的黏质土壤（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "秋季剪除枯叶，控制根状茎蔓延（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，避免水体富营养（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "黄菖蒲在西方常象征“信念、希望与勇气”，鸢尾在法国王室象征中也占一席；含义因地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "黄菖蒲是鸢尾科鸢尾属多年生水生或湿生草本，原产欧亚大陆和北非，叶剑形，花黄色，是水体岸边常见观赏植物。它耐湿、耐寒，适应性强，但根状茎和种子扩散快，在部分地区成为入侵种，栽培应控制蔓延。光照充足至半阴，浅水或潮湿土壤均可生长。",
+    "category_tags": [
+      "观赏",
+      "野生"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Iris pseudacorus（Yellow Iris）",
+        "url": "https://www.inaturalist.org/taxa/47779"
+      },
+      {
+        "title": "Wikipedia：Iris pseudacorus",
+        "url": "https://en.wikipedia.org/wiki/Iris_pseudacorus"
+      }
+    ],
+    "image": "oxford_014.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06368.jpg (label_index 14); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "在部分地区为入侵植物，不宜随意放生到自然水体。"
+  },
+  {
+    "id": "oxford_015",
+    "label_index": 15,
+    "name_en": "globe-flower",
+    "name_zh": "欧洲金莲花",
+    "scientific_name": "Trollius europaeus",
+    "aliases": [
+      "金莲花",
+      "球花金莲花"
+    ],
+    "family": "毛茛科（Ranunculaceae）",
+    "genus": "金莲花属（Trollius）",
+    "bloom_period": "春末至夏季（5–7月），因地区与气候而异",
+    "care": {
+      "light": "半阴至全日照（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌干旱（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、湿润、富含有机质（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜凉爽，耐寒，忌夏季高温（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期有机肥，少氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "欧洲金莲花常寓意“高贵、纯真与希望”；不同地区对金莲花属的解读不同（花语属文化性信息，因地区与文化而异）。",
+    "intro": "欧洲金莲花是毛茛科金莲花属多年生草本，原产欧洲山地及西亚，花黄色、球形，外侧萼片花瓣状，内部雄蕊密集，早夏开放。它喜凉爽湿润、半阴和富含有机质的土壤，不耐夏季高温干燥，适合高山花园或溪边湿润花境。全株有毒，不可误食。",
+    "category_tags": [
+      "观赏",
+      "野生"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Trollius europaeus（European Globeflower）",
+        "url": "https://www.inaturalist.org/taxa/59552"
+      },
+      {
+        "title": "Wikipedia：Trollius europaeus",
+        "url": "https://en.wikipedia.org/wiki/Trollius_europaeus"
+      }
+    ],
+    "image": "oxford_015.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06690.jpg (label_index 15); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "全株有毒，不可食用。"
+  },
+  {
+    "id": "oxford_016",
+    "label_index": 16,
+    "name_en": "purple coneflower",
+    "name_zh": "紫松果菊",
+    "scientific_name": "Echinacea purpurea",
+    "aliases": [
+      "紫锥菊",
+      "紫锥花",
+      "松果菊"
+    ],
+    "family": "菊科（Asteraceae）",
+    "genus": "松果菊属（Echinacea）",
+    "bloom_period": "夏季至秋季（6–9月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱，见干见湿（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、中等肥力（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒耐热（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，秋末剪枯茎（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，忌过量氮磷（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "紫松果菊在北美常象征“健康、康复与力量”，欧洲花语中有“繁荣”；寓意因文化而异。",
+    "intro": "紫松果菊是菊科松果菊属多年生草本，原产北美，头状花序紫红色，中央管状花凸起呈松果状，是花境、蜜源和药用植物。它喜阳光充足、耐旱、耐寒，适应多种土壤，但忌积水。其根和地上部分在北美原住民和现代草药中有使用，药用需专业指导，栽培品种观赏性更强。",
+    "category_tags": [
+      "观赏",
+      "药用"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Echinacea purpurea（purple coneflower）",
+        "url": "https://www.inaturalist.org/taxa/48627"
+      },
+      {
+        "title": "Wikipedia：Echinacea purpurea",
+        "url": "https://en.wikipedia.org/wiki/Echinacea_purpurea"
+      }
+    ],
+    "image": "oxford_016.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_03887.jpg (label_index 16); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "药用需专业指导；部分人群可能过敏。"
+  },
+  {
+    "id": "oxford_017",
+    "label_index": 17,
+    "name_en": "peruvian lily",
+    "name_zh": "六出花",
+    "scientific_name": "Alstroemeria aurea",
+    "aliases": [
+      "秘鲁百合",
+      "水仙百合",
+      "橙色六出花"
+    ],
+    "family": "六出花科（Alstroemeriaceae）",
+    "genus": "六出花属（Alstroemeria）",
+    "bloom_period": "春末至夏季（5–8月），因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "疏松、肥沃、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜凉爽，怕夏季高温（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪至基部，促发新枝（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期薄肥，花前增磷钾（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "六出花花语常为“友谊、关怀与新的开始”；因文化地区而异。",
+    "intro": "六出花是六出花科六出花属多年生草本，原产南美安第斯山，花橙色或黄色，内轮花瓣具条纹，是重要的切花和花境植物。它喜凉爽、阳光充足或半阴，根肉质而怕积水，需疏松肥沃的土壤。花后剪至基部可促使再发，炎热地区夏季可能休眠。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Alstroemeria aurea（Peruvian Lily）",
+        "url": "https://www.inaturalist.org/taxa/410471"
+      },
+      {
+        "title": "Wikipedia：Alstroemeria aurea",
+        "url": "https://en.wikipedia.org/wiki/Alstroemeria_aurea"
+      }
+    ],
+    "image": "oxford_017.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_04298.jpg (label_index 17); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "学名常作 Alstroemeria aurantiaca，现多处理为 A. aurea。"
+  },
+  {
+    "id": "oxford_018",
+    "label_index": 18,
+    "name_en": "balloon flower",
+    "name_zh": "桔梗",
+    "scientific_name": "Platycodon grandiflorus",
+    "aliases": [
+      "铃铛花",
+      "僧冠帽",
+      "气球花"
+    ],
+    "family": "桔梗科（Campanulaceae）",
+    "genus": "桔梗属（Platycodon）",
+    "bloom_period": "夏季至秋季（6–9月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、疏松（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒，喜凉爽（通用建议，因品种与栽培环境而异）",
+      "pruning": "摘除残花，避免自播（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "薄肥，花前增磷钾（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "桔梗在东亚花语中常为“永恒的爱、诚实与无悔”；白色桔梗另有“纯洁”之意，因地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "桔梗是桔梗科桔梗属多年生草本，原产东亚，根部肥大，花蓝紫色、钟形，也可有白花和重瓣品种，常作观赏和药用。它喜阳光充足、排水良好和凉爽环境，耐寒但怕积水，花期夏秋。花蕾形似气球，故英文称 balloon flower。药用需遵医嘱，根可作蔬菜但须处理。",
+    "category_tags": [
+      "观赏",
+      "药用"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Platycodon grandiflorus（balloon flower）",
+        "url": "https://www.inaturalist.org/taxa/141623"
+      },
+      {
+        "title": "Wikipedia：Platycodon grandiflorus",
+        "url": "https://en.wikipedia.org/wiki/Platycodon_grandiflorus"
+      }
+    ],
+    "image": "oxford_018.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06192.jpg (label_index 18); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "药用需专业指导；根作野菜需正确处理。"
+  },
+  {
+    "id": "oxford_019",
+    "label_index": 19,
+    "name_en": "giant white arum lily",
+    "name_zh": "马蹄莲",
+    "scientific_name": "Zantedeschia aethiopica",
+    "aliases": [
+      "慈姑花",
+      "水芋"
+    ],
+    "family": "天南星科（Araceae）",
+    "genus": "马蹄莲属（Zantedeschia）",
+    "bloom_period": "冬春至初夏（11月至翌年6月），因地区与气候而异",
+    "care": {
+      "light": "半阴至全日照（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌干旱（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、富含有机质、湿润（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温和，耐轻霜，忌长期霜冻（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，剪除老叶（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期有机肥，少氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "马蹄莲花语常为“纯洁、高贵与永恒的爱”，也用于婚礼；在部分文化中与哀悼相关，因地区而异。",
+    "intro": "马蹄莲是天南星科马蹄莲属多年生草本，原产非洲南部，佛焰苞白色、漏斗形，中央肉穗花序黄色，是切花和湿地花境常见植物。它喜湿润、半阴和富含有机质的环境，耐轻寒但不耐长期霜冻。全株含草酸钙针晶，误食会刺激口腔，须防止儿童和宠物接触。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Zantedeschia aethiopica（calla lily）",
+        "url": "https://www.inaturalist.org/taxa/56006"
+      },
+      {
+        "title": "Wikipedia：Zantedeschia aethiopica",
+        "url": "https://en.wikipedia.org/wiki/Zantedeschia_aethiopica"
+      }
+    ],
+    "image": "oxford_019.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_04925.jpg (label_index 19); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "全株有毒，汁液可刺激皮肤和口腔。"
+  },
+  {
+    "id": "oxford_020",
+    "label_index": 20,
+    "name_en": "fire lily",
+    "name_zh": "珠芽百合",
+    "scientific_name": "Lilium bulbiferum",
+    "aliases": [
+      "橙花百合",
+      "火百合"
+    ],
+    "family": "百合科（Liliaceae）",
+    "genus": "百合属（Lilium）",
+    "bloom_period": "夏季（6–7月），因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、富含腐殖质（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，保留叶片养球（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "鳞茎期增施磷钾肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "火百合类常象征“热情、光明与勇气”；百合在东亚另有“百年好合”的寓意，因文化而异。",
+    "intro": "珠芽百合是百合科百合属多年生鳞茎植物，原产欧洲山地，叶腋生珠芽，花橙红色、杯状，内侧有斑点，夏季开放。它是欧洲传统观赏百合，喜阳光充足、排水良好的土壤，耐寒，适合山地花境和岩石园。鳞茎和珠芽可用于繁殖，但全株对猫等动物有毒，误食有风险。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Lilium bulbiferum（fire lily）",
+        "url": "https://www.inaturalist.org/taxa/223665"
+      },
+      {
+        "title": "Wikipedia：Lilium bulbiferum",
+        "url": "https://en.wikipedia.org/wiki/Lilium_bulbiferum"
+      }
+    ],
+    "image": "oxford_020.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06804.jpg (label_index 20); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "对猫等宠物有毒。"
+  },
+  {
+    "id": "oxford_021",
+    "label_index": 21,
+    "name_en": "pincushion flower",
+    "name_zh": "蓝盆花",
+    "scientific_name": "Scabiosa spp.",
+    "aliases": [
+      "轮锋菊",
+      "松虫草"
+    ],
+    "family": "忍冬科（Caprifoliaceae，旧归川续断科 Dipsacaceae）",
+    "genus": "蓝盆花属（Scabiosa）",
+    "bloom_period": "春季至秋季（4–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌湿热（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、钙质土壤（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒，怕夏季湿热（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，延长花期（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，避免高氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "蓝盆花花语常为“思念、忠诚与温柔”；因欧洲花语传统和地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "蓝盆花是忍冬科蓝盆花属（旧归川续断科）一年生或多年生草本，原产欧亚和非洲，头状花序半球形，边缘花瓣不等大，形似针插，故英文称 pincushion flower。花色蓝紫、粉白，适合花境和切花。喜阳光充足、排水良好和钙质土壤，耐旱但怕湿热，花后剪残花可延长花期。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Scabiosa（Pincushion flowers）",
+        "url": "https://www.inaturalist.org/taxa/72344"
+      },
+      {
+        "title": "Wikipedia：Scabiosa",
+        "url": "https://en.wikipedia.org/wiki/Scabiosa"
+      }
+    ],
+    "image": "oxford_021.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_05396.jpg (label_index 21); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "类别为属级，具体种可能是 Scabiosa columbaria 或园艺杂交种。"
+  },
+  {
+    "id": "oxford_022",
+    "label_index": 22,
+    "name_en": "fritillary",
+    "name_zh": "花贝母",
+    "scientific_name": "Fritillaria meleagris",
+    "aliases": [
+      "欧洲贝母",
+      "棋格贝母",
+      "蛇头贝母"
+    ],
+    "family": "百合科（Liliaceae）",
+    "genus": "贝母属（Fritillaria）",
+    "bloom_period": "春季（3–5月），因地区与气候而异",
+    "care": {
+      "light": "半阴至全日照（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、湿润的草地土壤（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，保留叶片（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，秋季少量磷钾（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "花贝母在西方常寓意“神秘、谦逊与悲伤”，其棋盘纹被赋予命运与考验的联想；文化解读因地区而异。",
+    "intro": "花贝母是百合科贝母属多年生鳞茎植物，原产欧洲，花钟形下垂，紫红色或白色，具棋盘格状斑纹，春季开放，是著名的蛇头贝母类观赏植物。它喜湿润、半阴和排水良好的草地或林缘，耐寒，夏季休眠。野外种群受生境变化影响，栽培应使用来源明确的鳞茎。",
+    "category_tags": [
+      "观赏",
+      "野生"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Fritillaria meleagris（snake's-head fritillary）",
+        "url": "https://www.inaturalist.org/taxa/55797"
+      },
+      {
+        "title": "Wikipedia：Fritillaria meleagris",
+        "url": "https://en.wikipedia.org/wiki/Fritillaria_meleagris"
+      }
+    ],
+    "image": "oxford_022.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_03399.jpg (label_index 22); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_023",
+    "label_index": 23,
+    "name_en": "red ginger",
+    "name_zh": "红姜花",
+    "scientific_name": "Alpinia purpurata",
+    "aliases": [
+      "红姜",
+      "红山姜",
+      "红苞姜花"
+    ],
+    "family": "姜科（Zingiberaceae）",
+    "genus": "山姜属（Alpinia）",
+    "bloom_period": "热带地区几乎全年，盛花期夏季，因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、富含有机质（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜高温高湿，不耐霜冻（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除老茎，促发新芽（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期有机肥，薄肥勤施（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "红姜花常象征“热情、吉祥与生命力”；在热带地区常用于庆典和插花，含义因文化而异。",
+    "intro": "红姜花是姜科山姜属多年生草本，原产热带太平洋岛屿和东南亚，花序由鲜红色苞片组成，真正的花小而不显眼，是热带花境和切花的常见材料。它喜高温高湿、阳光充足和富含有机质的土壤，不耐霜冻，需充足水分但忌积水。在热带地区几乎全年开花。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Alpinia purpurata（Red Ginger）",
+        "url": "https://www.inaturalist.org/taxa/154466"
+      },
+      {
+        "title": "Wikipedia：Alpinia purpurata",
+        "url": "https://en.wikipedia.org/wiki/Alpinia_purpurata"
+      }
+    ],
+    "image": "oxford_023.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06828.jpg (label_index 23); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_024",
+    "label_index": 24,
+    "name_en": "grape hyacinth",
+    "name_zh": "葡萄风信子",
+    "scientific_name": "Muscari armeniacum",
+    "aliases": [
+      "葡萄水仙",
+      "蓝壶花",
+      "亚美尼亚蓝壶花"
+    ],
+    "family": "天门冬科（Asparagaceae，旧归百合科）",
+    "genus": "蓝壶花属（Muscari）",
+    "bloom_period": "春季（3–5月），因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、疏松（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除花葶，保留叶片（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "花后少量磷钾，夏季休眠少肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "葡萄风信子常寓意“思念、希望与重生”；源自欧洲花语传统，因地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "葡萄风信子是蓝壶花属多年生鳞茎植物，原产地中海至西亚，花序密生蓝紫色小球花，形似葡萄串，春季开放。它耐寒、适应性强，适合花坛、岩石园和盆栽，常与郁金香、水仙混植。喜阳光充足至半阴和排水良好的土壤，夏季休眠，忌积水。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Muscari armeniacum（Garden Grape-hyacinth）",
+        "url": "https://www.inaturalist.org/taxa/57847"
+      },
+      {
+        "title": "Wikipedia：Muscari armeniacum",
+        "url": "https://en.wikipedia.org/wiki/Muscari_armeniacum"
+      }
+    ],
+    "image": "oxford_024.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06601.jpg (label_index 24); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_025",
+    "label_index": 25,
+    "name_en": "corn poppy",
+    "name_zh": "虞美人",
+    "scientific_name": "Papaver rhoeas",
+    "aliases": [
+      "丽春花",
+      "赛牡丹",
+      "虞美人草"
+    ],
+    "family": "罂粟科（Papaveraceae）",
+    "genus": "罂粟属（Papaver）",
+    "bloom_period": "春季至初夏（4–6月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、疏松（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒，忌高温高湿（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，防止自播（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，忌高氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "虞美人在欧洲常与纪念、悼念和慰藉相关，尤其是一战纪念符号；在东亚花语中另有“生离死别、悲歌”的解读，因文化而异。",
+    "intro": "虞美人是罂粟科罂粟属一年生草本，原产欧洲、北非和西亚，花薄而皱，鲜红，常具黑斑，春季至初夏开放。它是欧洲农田和路边常见野花，也是纪念阵亡将士的象征。喜阳光充足、排水良好的土壤，耐寒但不耐移植。全株含生物碱，误食有风险，须防止儿童和宠物接触。",
+    "category_tags": [
+      "观赏",
+      "野生"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Papaver rhoeas（common poppy）",
+        "url": "https://www.inaturalist.org/taxa/54404"
+      },
+      {
+        "title": "Wikipedia：Papaver rhoeas",
+        "url": "https://en.wikipedia.org/wiki/Papaver_rhoeas"
+      }
+    ],
+    "image": "oxford_025.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06494.jpg (label_index 25); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "全株含生物碱，不可食用；与鸦片罂粟不同。"
+  },
+  {
+    "id": "oxford_026",
+    "label_index": 26,
+    "name_en": "prince of wales feathers",
+    "name_zh": "羽状鸡冠花",
+    "scientific_name": "Celosia argentea var. plumosa 'Prince of Wales Feathers'",
+    "aliases": [
+      "青葙",
+      "凤尾鸡冠",
+      "羽毛鸡冠"
+    ],
+    "family": "苋科（Amaranthaceae）",
+    "genus": "青葙属（Celosia）",
+    "bloom_period": "夏季至秋季（6–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜高温，不耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "摘心促分枝，剪除残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "薄肥勤施，少氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "鸡冠花常象征“吉祥、兴旺与热情”；青葙在亚洲文化中也有“青涩、思念”等解读，因地区而异。",
+    "intro": "羽状鸡冠花是苋科青葙属青葙的栽培类群，花穗羽毛状，色彩有红、橙、黄等，是花坛和切花常用材料。原种青葙广泛分布于热带和亚热带，喜高温、阳光充足和排水良好的土壤，不耐寒，生长期需充足水分但忌积水。该品种以直立羽状花序为特色，英文名 Prince of Wales Feathers。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Celosia argentea（Quail Grass）",
+        "url": "https://www.inaturalist.org/taxa/160259"
+      },
+      {
+        "title": "Wikipedia：Celosia argentea",
+        "url": "https://en.wikipedia.org/wiki/Celosia_argentea"
+      }
+    ],
+    "image": "oxford_026.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06857.jpg (label_index 26); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "类别名称为栽培品种名，学名采用青葙羽状鸡冠栽培群的处理。"
+  },
+  {
+    "id": "oxford_027",
+    "label_index": 27,
+    "name_en": "stemless gentian",
+    "name_zh": "无茎龙胆",
+    "scientific_name": "Gentiana acaulis",
+    "aliases": [
+      "欧洲龙胆",
+      "无茎龙胆"
+    ],
+    "family": "龙胆科（Gentianaceae）",
+    "genus": "龙胆属（Gentiana）",
+    "bloom_period": "春季至初夏（4–6月），因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、微酸性至中性（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜凉爽，耐寒，忌夏季湿热（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，忌高氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "龙胆在东亚常象征“坚贞、孤独与爱上忧伤”；在欧洲，蓝色龙胆也代表“忠诚”，因文化而异。",
+    "intro": "无茎龙胆是龙胆科龙胆属多年生草本，原产欧洲阿尔卑斯山，花大型、深蓝色、喇叭状，紧贴地面开放，春季至初夏，叶丛低矮，是高山岩石园名花。它喜凉爽、阳光充足和排水良好的微酸性至中性土壤，耐寒但怕夏季湿热。栽培需避免积水，并给予冬季低温。",
+    "category_tags": [
+      "观赏",
+      "野生"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Gentiana acaulis（trumpet gentian）",
+        "url": "https://www.inaturalist.org/taxa/130558"
+      },
+      {
+        "title": "Wikipedia：Gentiana acaulis",
+        "url": "https://en.wikipedia.org/wiki/Gentiana_acaulis"
+      }
+    ],
+    "image": "oxford_027.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_05240.jpg (label_index 27); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_028",
+    "label_index": 28,
+    "name_en": "artichoke",
+    "name_zh": "菜蓟",
+    "scientific_name": "Cynara cardunculus var. scolymus",
+    "aliases": [
+      "洋蓟",
+      "朝鲜蓟"
+    ],
+    "family": "菊科（Asteraceae）",
+    "genus": "菜蓟属（Cynara）",
+    "bloom_period": "夏季（6–8月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、深厚、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温和，耐轻霜，忌严寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除老叶和残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "有机基肥，生长期薄肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "菜蓟在西方常象征“富足、期待与保护”，其花蕾被视为美味；文化寓意因地区而异。",
+    "intro": "菜蓟是菊科菜蓟属多年生草本，原产地中海地区，未成熟花蕾可食用，即洋蓟；成熟时蓝紫色头状花序硕大，也可作观赏。它喜阳光充足、排水良好和肥沃土壤，耐旱但怕积水，冬季需防霜冻。叶片可用于花艺，在温暖地区可多年生，寒冷地区需保护越冬。",
+    "category_tags": [
+      "观赏",
+      "食用"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Cynara cardunculus（Artichoke Thistle）",
+        "url": "https://www.inaturalist.org/taxa/57563"
+      },
+      {
+        "title": "Wikipedia：Cynara cardunculus",
+        "url": "https://en.wikipedia.org/wiki/Cynara_cardunculus"
+      }
+    ],
+    "image": "oxford_028.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_04142.jpg (label_index 28); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "学名也常作 Cynara scolymus；不同分类体系对种与变种的处理有差异。"
+  },
+  {
+    "id": "oxford_029",
+    "label_index": 29,
+    "name_en": "sweet william",
+    "name_zh": "须苞石竹",
+    "scientific_name": "Dianthus barbatus",
+    "aliases": [
+      "美国石竹",
+      "五彩石竹"
+    ],
+    "family": "石竹科（Caryophyllaceae）",
+    "genus": "石竹属（Dianthus）",
+    "bloom_period": "春末至夏季（5–7月），因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、中性至微碱性（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒，怕夏季高温高湿（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，促发侧枝（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "薄肥，花前增磷钾（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "须苞石竹花语常为“勇敢、智慧与浪漫”，也有“愿你幸福”的赠别之意；因地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "须苞石竹是石竹科石竹属二年生或多年生草本，原产南欧，花序密集，花冠小而有锯齿，色彩丰富，常称 Sweet William。它喜凉爽、阳光充足和排水良好的土壤，耐寒，适合花境和切花。初夏开花，花后剪残花可延长观赏，炎热地区需半阴和良好通风。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Dianthus barbatus（Sweet-William）",
+        "url": "https://www.inaturalist.org/taxa/60015"
+      },
+      {
+        "title": "Wikipedia：Dianthus barbatus",
+        "url": "https://en.wikipedia.org/wiki/Dianthus_barbatus"
+      }
+    ],
+    "image": "oxford_029.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_03484.jpg (label_index 29); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_030",
+    "label_index": 30,
+    "name_en": "carnation",
+    "name_zh": "香石竹",
+    "scientific_name": "Dianthus caryophyllus",
+    "aliases": [
+      "康乃馨",
+      "麝香石竹",
+      "荷兰石竹"
+    ],
+    "family": "石竹科（Caryophyllaceae）",
+    "genus": "石竹属（Dianthus）",
+    "bloom_period": "春季至夏季（4–8月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、中性至微碱性（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜凉爽，怕高温高湿（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，切花可重剪（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "薄肥，花前增磷钾（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "香石竹花语常与母爱、感恩和尊敬相关，红色、粉色、白色含义不同；母亲节送康乃馨的习俗主要源于西方，因文化而异。",
+    "intro": "香石竹是石竹科石竹属多年生草本，原产地中海地区，茎节明显，花重瓣、具香气，是康乃馨的学名来源。它喜凉爽、阳光充足和排水良好的土壤，耐寒但怕夏季高温高湿。切花品种需支架，花后剪残花。全株可入药，但栽培中应避免与石竹属其他种混淆。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Dianthus caryophyllus（clove pink）",
+        "url": "https://www.inaturalist.org/taxa/83063"
+      },
+      {
+        "title": "Wikipedia：Dianthus caryophyllus",
+        "url": "https://en.wikipedia.org/wiki/Dianthus_caryophyllus"
+      }
+    ],
+    "image": "oxford_030.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06922.jpg (label_index 30); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_031",
+    "label_index": 31,
+    "name_en": "garden phlox",
+    "name_zh": "锥花福禄考",
+    "scientific_name": "Phlox paniculata",
+    "aliases": [
+      "宿根福禄考",
+      "天蓝绣球"
+    ],
+    "family": "花荵科（Polemoniaceae）",
+    "genus": "福禄考属（Phlox）",
+    "bloom_period": "夏季至秋季（6–9月），因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒，怕夏季干旱和湿热（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，促二次开花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期薄肥，花前增磷钾（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "福禄考花语常为“欢迎、和睦与同心的爱”；因欧洲花语传统和地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "锥花福禄考是花荵科福禄考属多年生草本，原产北美，花序圆锥状，花冠高脚碟形，粉红、紫色或白色，夏秋开放。它是花境常用宿根花卉，喜阳光充足至半阴、湿润肥沃和排水良好的土壤。耐寒，但怕干旱和积水，花后剪残花可促二次开花。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Phlox paniculata（fall phlox）",
+        "url": "https://www.inaturalist.org/taxa/117437"
+      },
+      {
+        "title": "Wikipedia：Phlox paniculata",
+        "url": "https://en.wikipedia.org/wiki/Phlox_paniculata"
+      }
+    ],
+    "image": "oxford_031.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_05590.jpg (label_index 31); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_032",
+    "label_index": 32,
+    "name_en": "love in the mist",
+    "name_zh": "黑种草",
+    "scientific_name": "Nigella damascena",
+    "aliases": [
+      "雾中情人",
+      "黑种草子"
+    ],
+    "family": "毛茛科（Ranunculaceae）",
+    "genus": "黑种草属（Nigella）",
+    "bloom_period": "春末至夏季（5–7月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌湿涝（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、疏松（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒，怕高温高湿（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，或留果作干花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，忌高氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "黑种草在西方花语中常寓意“困惑、思念与神秘的爱情”，其英文名 love-in-a-mist 即源于雾状苞片；因地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "黑种草是毛茛科黑种草属一年生草本，原产地中海地区，花蓝色或白色，周围有羽状总苞，形似轻盈的雾，英文称 love-in-a-mist。花后结膨大蒴果，也常用于干花。喜阳光充足、排水良好的土壤，不耐湿涝，适应性强。种子在传统香料和医药中有使用，但需注意剂量。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Nigella damascena（love-in-a-mist）",
+        "url": "https://www.inaturalist.org/taxa/62313"
+      },
+      {
+        "title": "Wikipedia：Nigella damascena",
+        "url": "https://en.wikipedia.org/wiki/Nigella_damascena"
+      }
+    ],
+    "image": "oxford_032.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06450.jpg (label_index 32); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "种子传统上作香料或药用，需注意来源和剂量。"
+  },
+  {
+    "id": "oxford_033",
+    "label_index": 33,
+    "name_en": "mexican aster",
+    "name_zh": "波斯菊",
+    "scientific_name": "Cosmos bipinnatus",
+    "aliases": [
+      "秋英",
+      "大波斯菊"
+    ],
+    "family": "菊科（Asteraceae）",
+    "genus": "秋英属（Cosmos）",
+    "bloom_period": "夏季至秋季（6–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、贫瘠至中等肥力（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐热，怕霜冻（通用建议，因品种与栽培环境而异）",
+      "pruning": "摘心促分枝，剪除残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，避免徒长（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "波斯菊常寓意“少女的纯情、自由与希望”；在藏族文化中“格桑花”常指此类或近缘植物，含义因地区而异。",
+    "intro": "波斯菊是菊科秋英属一年生草本，原产墨西哥，叶羽状细裂，头状花序紫红、粉或白色，花心黄色，夏秋成片开放，是常见的野花和花境植物。它喜阳光、耐旱、耐贫瘠，适应性强，但怕积水和过度肥沃。自播能力强，在部分地区可能逸生，需控制。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Cosmos bipinnatus（garden cosmos）",
+        "url": "https://www.inaturalist.org/taxa/68562"
+      },
+      {
+        "title": "Wikipedia：Cosmos bipinnatus",
+        "url": "https://en.wikipedia.org/wiki/Cosmos_bipinnatus"
+      }
+    ],
+    "image": "oxford_033.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06962.jpg (label_index 33); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "“格桑花”为文化泛称，不特指本种；自播较强，需防止逸生。"
+  },
+  {
+    "id": "oxford_034",
+    "label_index": 34,
+    "name_en": "alpine sea holly",
+    "name_zh": "高山刺芹",
+    "scientific_name": "Eryngium alpinum",
+    "aliases": [
+      "阿尔卑斯刺芹",
+      "蓝刺芹",
+      "高山海冬青"
+    ],
+    "family": "伞形科（Apiaceae）",
+    "genus": "刺芹属（Eryngium）",
+    "bloom_period": "夏季（6–8月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、深厚（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜凉爽，耐寒，忌高温高湿（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，可留作干花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，忌高氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "刺芹在花艺中常象征“独立、坚强与保护”；其文化寓意因地区而异。",
+    "intro": "高山刺芹是伞形科刺芹属多年生草本，原产欧洲阿尔卑斯山，花序蓝色，具有羽状分裂的苞片和高刺，花形独特，是花艺和岩石园的高端材料。它喜阳光充足、排水良好和凉爽环境，耐寒，但不耐高温高湿和积水。花序可作干花，栽培需深根空间。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Eryngium alpinum（Queen-of-the-Alps）",
+        "url": "https://www.inaturalist.org/taxa/191914"
+      },
+      {
+        "title": "Wikipedia：Eryngium alpinum",
+        "url": "https://en.wikipedia.org/wiki/Eryngium_alpinum"
+      }
+    ],
+    "image": "oxford_034.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06979.jpg (label_index 34); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_035",
+    "label_index": 35,
+    "name_en": "ruby-lipped cattleya",
+    "name_zh": "卡特兰",
+    "scientific_name": "Cattleya labiata",
+    "aliases": [
+      "卡特利亚兰",
+      "嘉德丽雅兰",
+      "红唇卡特兰"
+    ],
+    "family": "兰科（Orchidaceae）",
+    "genus": "卡特兰属（Cattleya）",
+    "bloom_period": "秋季至冬季（10月至翌年1月），因地区与气候而异",
+    "care": {
+      "light": "明亮散射光，忌暴晒（通用建议，因品种与栽培环境而异）",
+      "water": "基质微干后浇水（通用建议，因品种与栽培环境而异）",
+      "soil": "树皮、水苔等透气基质（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖，冬季防冷湿（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，及时分株（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期稀薄液肥，忌高盐（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "卡特兰常寓意“敬仰、优雅与高贵”；不同文化中兰花还象征友谊和完美，因地区而异。",
+    "intro": "卡特兰是兰科卡特兰属大型附生兰，原产巴西，花大，唇瓣紫红色，具香气，是卡特兰属的模式种，也是重要的温室兰花。它喜明亮散射光、高温高湿和良好通风，根系需透气树皮或水苔基质，忌积水。花期受光照和温差影响，栽培需避免夏季暴晒和冬季冷湿。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Cattleya labiata",
+        "url": "https://www.inaturalist.org/taxa/140837"
+      },
+      {
+        "title": "Wikipedia：Cattleya labiata",
+        "url": "https://en.wikipedia.org/wiki/Cattleya_labiata"
+      }
+    ],
+    "image": "oxford_035.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_04329.jpg (label_index 35); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_036",
+    "label_index": 36,
+    "name_en": "cape flower",
+    "name_zh": "鲍氏尼润",
+    "scientific_name": "Nerine bowdenii",
+    "aliases": [
+      "尼润花",
+      "鲍登尼润"
+    ],
+    "family": "石蒜科（Amaryllidaceae）",
+    "genus": "尼润属（Nerine）",
+    "bloom_period": "秋季（9–11月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌冬季湿冷（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、砂质（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖，耐轻霜（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除花葶，保留叶片养球（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "花后及春季施磷钾肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "尼润花常象征“期待、思念与光辉”；在南非和欧洲园艺文化中含义不同，因地区而异。",
+    "intro": "鲍氏尼润是石蒜科尼润属多年生鳞茎植物，原产南非，花葶高，伞形花序开粉红色漏斗状花，花瓣反卷，秋季开放，是温带花境和切花材料。它喜阳光充足、排水良好和温暖环境，耐轻霜，忌冬季湿冷积水。叶片在花后生长，需保留以养球。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Nerine bowdenii（Cornish Lily）",
+        "url": "https://www.inaturalist.org/taxa/461606"
+      },
+      {
+        "title": "Wikipedia：Nerine bowdenii",
+        "url": "https://en.wikipedia.org/wiki/Nerine_bowdenii"
+      }
+    ],
+    "image": "oxford_036.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_03791.jpg (label_index 36); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_037",
+    "label_index": 37,
+    "name_en": "great masterwort",
+    "name_zh": "大星芹",
+    "scientific_name": "Astrantia major",
+    "aliases": [
+      "大星芹",
+      "星芹"
+    ],
+    "family": "伞形科（Apiaceae）",
+    "genus": "大星芹属（Astrantia）",
+    "bloom_period": "夏季至初秋（6–9月），因地区与气候而异",
+    "care": {
+      "light": "半阴至全日照（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、富含有机质、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒，怕夏季干旱和强光（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，延长花期（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期有机肥，薄肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "大星芹常寓意“优雅、守护与勇气”；其花语不如玫瑰、百合固定，因地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "大星芹是伞形科大星芹属多年生草本，原产欧洲中部，花序由星状苞片围绕小伞形花序，粉白或紫红色，轻盈耐看，是花境和切花材料。它喜半阴或湿润、阳光充足和富含有机质的土壤，耐寒，但怕夏季干旱和强光。花期长，花后剪残花可延长。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Astrantia major（great masterwort）",
+        "url": "https://www.inaturalist.org/taxa/131623"
+      },
+      {
+        "title": "Wikipedia：Astrantia major",
+        "url": "https://en.wikipedia.org/wiki/Astrantia_major"
+      }
+    ],
+    "image": "oxford_037.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_05832.jpg (label_index 37); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_038",
+    "label_index": 38,
+    "name_en": "siam tulip",
+    "name_zh": "姜荷花",
+    "scientific_name": "Curcuma alismatifolia",
+    "aliases": [
+      "暹罗郁金香",
+      "泰国姜荷"
+    ],
+    "family": "姜科（Zingiberaceae）",
+    "genus": "姜黄属（Curcuma）",
+    "bloom_period": "夏季至秋季（6–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，休眠期控水（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜高温，不耐霜冻（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除老叶和残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期有机肥，薄肥勤施（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "姜荷花常象征“纯洁、高贵与祝福”；在泰国常用于佛事和庆典，含义因文化而异。",
+    "intro": "姜荷花是姜科姜黄属多年生草本，原产泰国，花序粉红色或白色，苞片形似荷花，是热带切花和盆栽植物。其地下有块茎，需高温高湿、阳光充足和排水良好的土壤，不耐霜冻。生长期需充足水分，休眠期保持干燥。英文名 Siam tulip，与真正的郁金香不同。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Curcuma alismatifolia（Siam Tulip）",
+        "url": "https://www.inaturalist.org/taxa/436068"
+      },
+      {
+        "title": "Wikipedia：Curcuma alismatifolia",
+        "url": "https://en.wikipedia.org/wiki/Curcuma_alismatifolia"
+      }
+    ],
+    "image": "oxford_038.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_07025.jpg (label_index 38); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_039",
+    "label_index": 39,
+    "name_en": "lenten rose",
+    "name_zh": "东方铁筷子",
+    "scientific_name": "Helleborus orientalis",
+    "aliases": [
+      "东方嚏根草",
+      "四旬期玫瑰"
+    ],
+    "family": "毛茛科（Ranunculaceae）",
+    "genus": "铁筷子属（Helleborus）",
+    "bloom_period": "冬末至春季（1–4月），因地区与气候而异",
+    "care": {
+      "light": "半阴（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、富含有机质、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒，忌夏季干热（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除老叶和残花，操作后洗手（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "秋冬季有机肥，少氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "铁筷子在西方常象征“宁静、安慰与希望”，也与“花语中的忧郁”相关；因地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "东方铁筷子是毛茛科铁筷子属多年生草本，原产黑海周边和土耳其，花在早春开放，萼片粉、紫或白色，耐寒，是冬季花境和岩石园的重要植物。它喜半阴、湿润肥沃和排水良好的土壤，忌夏季干热。全株有毒，误食有风险，园艺操作后应洗手。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Helleborus orientalis（Lenten-rose）",
+        "url": "https://www.inaturalist.org/taxa/126550"
+      },
+      {
+        "title": "Wikipedia：Helleborus orientalis",
+        "url": "https://en.wikipedia.org/wiki/Helleborus_orientalis"
+      }
+    ],
+    "image": "oxford_039.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_04583.jpg (label_index 39); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "全株有毒，汁液可刺激皮肤。"
+  },
+  {
+    "id": "oxford_040",
+    "label_index": 40,
+    "name_en": "barbeton daisy",
+    "name_zh": "非洲菊",
+    "scientific_name": "Gerbera jamesonii",
+    "aliases": [
+      "扶郎花",
+      "太阳花",
+      "巴伯顿雏菊"
+    ],
+    "family": "菊科（Asteraceae）",
+    "genus": "非洲菊属（Gerbera）",
+    "bloom_period": "春季至秋季（3–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、疏松（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖，不耐霜冻（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花，保持根颈通风（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "薄肥，花前增磷钾（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "非洲菊常寓意“阳光、快乐与坚强”，也象征“永远快乐”；因文化地区而异。",
+    "intro": "非洲菊是菊科非洲菊属多年生草本，原产南非，头状花序大，色彩丰富，是重要的切花和盆栽花卉。它喜阳光充足、温暖和排水良好的土壤，忌高温高湿和积水，根部需良好通风。花期长，花后及时摘除残花可促进新花。英文名 Barberton daisy。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Gerbera jamesonii（Barberton Daisy）",
+        "url": "https://www.inaturalist.org/taxa/349270"
+      },
+      {
+        "title": "Wikipedia：Gerbera jamesonii",
+        "url": "https://en.wikipedia.org/wiki/Gerbera_jamesonii"
+      }
+    ],
+    "image": "oxford_040.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_02209.jpg (label_index 40); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_041",
+    "label_index": 41,
+    "name_en": "daffodil",
+    "name_zh": "黄水仙",
+    "scientific_name": "Narcissus pseudonarcissus",
+    "aliases": [
+      "洋水仙",
+      "喇叭水仙"
+    ],
+    "family": "石蒜科（Amaryllidaceae）",
+    "genus": "水仙属（Narcissus）",
+    "bloom_period": "春季（2–4月），因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、疏松（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除花葶，保留叶片（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "花后少量磷钾，夏季休眠少肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "黄水仙在西方常象征“希望、新生与自尊”，水仙在东亚另有“纯洁、吉祥”的寓意；因文化而异。",
+    "intro": "黄水仙是石蒜科水仙属多年生鳞茎植物，原产西欧，花黄、副花冠喇叭状，春季开放，是英国等地的早春花卉。它喜阳光充足至半阴、排水良好的土壤，耐寒，夏季休眠。鳞茎有毒，含石蒜碱，不可食用；栽培需避免与可食用鳞茎混淆，并防止宠物误食。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Narcissus pseudonarcissus（wild daffodil）",
+        "url": "https://www.inaturalist.org/taxa/55848"
+      },
+      {
+        "title": "Wikipedia：Narcissus pseudonarcissus",
+        "url": "https://en.wikipedia.org/wiki/Narcissus_pseudonarcissus"
+      }
+    ],
+    "image": "oxford_041.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_05689.jpg (label_index 41); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "鳞茎有毒，不可食用。"
+  },
+  {
+    "id": "oxford_042",
+    "label_index": 42,
+    "name_en": "sword lily",
+    "name_zh": "唐菖蒲",
+    "scientific_name": "Gladiolus spp.",
+    "aliases": [
+      "剑兰",
+      "十样锦",
+      "菖兰"
+    ],
+    "family": "鸢尾科（Iridaceae）",
+    "genus": "唐菖蒲属（Gladiolus）",
+    "bloom_period": "夏季至秋季（6–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、砂质（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖，不耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除花葶，保留叶片养球（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期磷钾肥，少氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "唐菖蒲常寓意“用心、坚韧与怀念”，也象征“步步高升”；因地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "唐菖蒲是鸢尾科唐菖蒲属多年生球茎植物，原产非洲和地中海地区，花序长穗状，花大而艳，是传统切花和花境材料。它喜阳光充足、温暖和排水良好的砂质土壤，不耐寒，需在冬季挖球或保护越冬。花后剪除花葶，保留叶片养球，忌积水。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Gladiolus（Gladioli）",
+        "url": "https://www.inaturalist.org/taxa/59945"
+      },
+      {
+        "title": "Wikipedia：Gladiolus",
+        "url": "https://en.wikipedia.org/wiki/Gladiolus"
+      }
+    ],
+    "image": "oxford_042.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_02445.jpg (label_index 42); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "类别只给属名，具体种难以仅凭标签确定；常用切花多为杂交品种。"
+  },
+  {
+    "id": "oxford_043",
+    "label_index": 43,
+    "name_en": "poinsettia",
+    "name_zh": "一品红",
+    "scientific_name": "Euphorbia pulcherrima",
+    "aliases": [
+      "圣诞红",
+      "象牙红",
+      "老来娇"
+    ],
+    "family": "大戟科（Euphorbiaceae）",
+    "genus": "大戟属（Euphorbia）",
+    "bloom_period": "冬季（11月至翌年1月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、肥沃（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖，不耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残枝，短日照促花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "薄肥，花前增磷钾（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "一品红常与圣诞节、祝福和新生相关；在墨西哥文化中另有“纯洁、牺牲”的传说，含义因地区而异。",
+    "intro": "一品红是大戟科大戟属常绿灌木，原产墨西哥和中美洲，苞片鲜红、粉或白色，叶状，真正的花很小，是圣诞和冬季重要观赏植物。它喜阳光充足、温暖和排水良好的土壤，短日照条件下开花。白色汁液有刺激性，误食或接触眼睛有风险，需注意。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Euphorbia pulcherrima（Poinsettia）",
+        "url": "https://www.inaturalist.org/taxa/162845"
+      },
+      {
+        "title": "Wikipedia：Euphorbia pulcherrima",
+        "url": "https://en.wikipedia.org/wiki/Euphorbia_pulcherrima"
+      }
+    ],
+    "image": "oxford_043.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_01500.jpg (label_index 43); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "乳汁有刺激性；误食可致肠胃不适。"
+  },
+  {
+    "id": "oxford_044",
+    "label_index": 44,
+    "name_en": "bolero deep blue",
+    "name_zh": "洋桔梗",
+    "scientific_name": "Eustoma russellianum 'Bolero Deep Blue'",
+    "aliases": [
+      "草原龙胆",
+      "丽钵花"
+    ],
+    "family": "龙胆科（Gentianaceae）",
+    "genus": "洋桔梗属（Eustoma）",
+    "bloom_period": "春季至秋季（4–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、疏松（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜凉爽，怕高温高湿（通用建议，因品种与栽培环境而异）",
+      "pruning": "摘除残花，花后重剪（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "薄肥，花前增磷钾（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "洋桔梗常寓意“真诚不变的爱、感动与纯洁”；因文化地区而异。",
+    "intro": "洋桔梗是龙胆科洋桔梗属一二年生草本，原产北美南部，花冠钟状，重瓣品种形似玫瑰，是重要切花。'Bolero Deep Blue' 是深蓝色重瓣品种，株型紧凑。它喜凉爽、阳光充足、排水良好的土壤，忌高温高湿和积水，生长期需充足光照以防徒长。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Eustoma russellianum（showy prairie gentian）",
+        "url": "https://www.inaturalist.org/taxa/880921"
+      },
+      {
+        "title": "Wikipedia：Eustoma russellianum",
+        "url": "https://en.wikipedia.org/wiki/Eustoma_russellianum"
+      }
+    ],
+    "image": "oxford_044.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_07136.jpg (label_index 44); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "类别为栽培品种，学名采用 Eustoma russellianum 'Bolero Deep Blue'。"
+  },
+  {
+    "id": "oxford_045",
+    "label_index": 45,
+    "name_en": "wallflower",
+    "name_zh": "桂竹香",
+    "scientific_name": "Erysimum × cheiri",
+    "aliases": [
+      "黄紫罗兰",
+      "糖芥"
+    ],
+    "family": "十字花科（Brassicaceae）",
+    "genus": "糖芥属（Erysimum）",
+    "bloom_period": "春季（3–5月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、微碱性（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒，怕湿热（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，促发侧枝（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，忌高氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "桂竹香在西方花语中常象征“忠诚、纯洁与满足”；因地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "桂竹香是十字花科糖芥属（旧归桂竹香属）多年生或二年生草本，原产南欧，花黄色、橙黄或红褐色，芳香，春季开放，常见于墙垣和岩石园。它喜阳光充足、排水良好和微碱性土壤，耐寒但怕湿热。花后剪残花可延长花期，栽培需注意排涝。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Erysimum × cheiri（Wallflower）",
+        "url": "https://www.inaturalist.org/taxa/55892"
+      },
+      {
+        "title": "Wikipedia：Erysimum × cheiri",
+        "url": "https://en.wikipedia.org/wiki/Erysimum_×_cheiri"
+      }
+    ],
+    "image": "oxford_045.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_00986.jpg (label_index 45); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "现多处理为 Erysimum × cheiri。"
+  },
+  {
+    "id": "oxford_046",
+    "label_index": 46,
+    "name_en": "marigold",
+    "name_zh": "万寿菊",
+    "scientific_name": "Tagetes erecta",
+    "aliases": [
+      "臭芙蓉",
+      "蜂窝菊"
+    ],
+    "family": "菊科（Asteraceae）",
+    "genus": "万寿菊属（Tagetes）",
+    "bloom_period": "夏季至秋季（6–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、中等肥力（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖，不耐霜冻（通用建议，因品种与栽培环境而异）",
+      "pruning": "摘除残花，促发新花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "薄肥，避免高氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "万寿菊常象征“长寿、吉祥与祝福”，在墨西哥亡灵节中用于引导亡灵；含义因文化而异。",
+    "intro": "万寿菊是菊科万寿菊属一年生草本，原产墨西哥，头状花序橙黄或金黄，重瓣，是花坛、节日装饰和蜜源常用植物。它喜阳光充足、温暖和排水良好的土壤，适应性强，但怕积水和霜冻。花和叶含芳香油，传统上用于染料和草药，但不可随意食用。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Tagetes erecta（Mexican Marigold）",
+        "url": "https://www.inaturalist.org/taxa/79312"
+      },
+      {
+        "title": "Wikipedia：Tagetes erecta",
+        "url": "https://en.wikipedia.org/wiki/Tagetes_erecta"
+      }
+    ],
+    "image": "oxford_046.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_05000.jpg (label_index 46); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "英文 marigold 易与金盏花 Calendula officinalis 混淆。"
+  },
+  {
+    "id": "oxford_047",
+    "label_index": 47,
+    "name_en": "buttercup",
+    "name_zh": "毛茛",
+    "scientific_name": "Ranunculus spp.",
+    "aliases": [
+      "黄油花",
+      "野毛茛"
+    ],
+    "family": "毛茛科（Ranunculaceae）",
+    "genus": "毛茛属（Ranunculus）",
+    "bloom_period": "春季至初夏（3–6月），因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、湿润、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒，怕高温（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，控制自播（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，忌高氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "毛茛在西方常象征“孩童般的纯真、活力与希望”，也有“忘恩负义”的传统负面含义；因文化而异。",
+    "intro": "毛茛是毛茛科毛茛属一年生或多年生草本，广布北温带，花黄色、有光泽，是春季草地和湿生环境常见野花。它喜阳光充足或半阴、湿润和富含有机质的土壤，某些种耐寒。全株含毛茛苷，汁液刺激皮肤，误食有风险；园艺中也有重瓣花毛茛等观赏类群。",
+    "category_tags": [
+      "野生",
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Ranunculus（buttercups）",
+        "url": "https://www.inaturalist.org/taxa/48230"
+      },
+      {
+        "title": "Wikipedia：Ranunculus",
+        "url": "https://en.wikipedia.org/wiki/Ranunculus"
+      }
+    ],
+    "image": "oxford_047.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_04625.jpg (label_index 47); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "类别为属级；园艺花毛茛等可能作为独立类别。汁液有刺激性。"
+  },
+  {
+    "id": "oxford_048",
+    "label_index": 48,
+    "name_en": "oxeye daisy",
+    "name_zh": "滨菊",
+    "scientific_name": "Leucanthemum vulgare",
+    "aliases": [
+      "牛眼菊",
+      "法兰西菊",
+      "白花菊"
+    ],
+    "family": "菊科（Asteraceae）",
+    "genus": "滨菊属（Leucanthemum）",
+    "bloom_period": "春末至夏季（5–8月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、中等肥力（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花，防止自播（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，忌高氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "滨菊常寓意“纯洁、天真与耐心”；欧洲花语中也有“诚实”的含义，因地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "滨菊是菊科滨菊属多年生草本，原产欧洲和西亚，头状花序白色舌状花围绕黄色管状花，是常见的草地野花，也是“雏菊”形象的代表之一。它喜阳光充足、排水良好的土壤，耐寒耐旱，适应性强。花期春末至夏，花后剪残花可延长观赏，但易自播。",
+    "category_tags": [
+      "野生",
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Leucanthemum vulgare（oxeye daisy）",
+        "url": "https://www.inaturalist.org/taxa/56057"
+      },
+      {
+        "title": "Wikipedia：Leucanthemum vulgare",
+        "url": "https://en.wikipedia.org/wiki/Leucanthemum_vulgare"
+      }
+    ],
+    "image": "oxford_048.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06214.jpg (label_index 48); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "自播和扩散能力较强。"
+  },
+  {
+    "id": "oxford_049",
+    "label_index": 49,
+    "name_en": "common dandelion",
+    "name_zh": "蒲公英",
+    "scientific_name": "Taraxacum officinale",
+    "aliases": [
+      "婆婆丁",
+      "黄花地丁"
+    ],
+    "family": "菊科（Asteraceae）",
+    "genus": "蒲公英属（Taraxacum）",
+    "bloom_period": "春季至秋季（3–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，耐旱（通用建议，因品种与栽培环境而异）",
+      "soil": "适应性强、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花，控制种子扩散（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "一般不需施肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "蒲公英花语常为“无法停留的爱、勇敢与自由”；在欧洲，它也象征“愿望与希望”，因文化而异。",
+    "intro": "蒲公英是菊科蒲公英属多年生草本，广布北半球温带，花黄色、头状花序，种子带冠毛随风传播，是草地、路边常见野花和传统野菜。它喜阳光和湿润至中等土壤，耐寒，根系深。嫩叶可食，但需注意来源和农药残留；药用需专业指导，避免与相似植物混淆。",
+    "category_tags": [
+      "野生",
+      "药用"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Taraxacum officinale（common dandelion）",
+        "url": "https://www.inaturalist.org/taxa/47602"
+      },
+      {
+        "title": "Wikipedia：Taraxacum officinale",
+        "url": "https://en.wikipedia.org/wiki/Taraxacum_officinale"
+      }
+    ],
+    "image": "oxford_049.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06310.jpg (label_index 49); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "嫩叶可食但需注意来源；药用需专业指导。"
+  },
+  {
+    "id": "oxford_050",
+    "label_index": 50,
+    "name_en": "petunia",
+    "name_zh": "碧冬茄",
+    "scientific_name": "Petunia × atkinsiana",
+    "aliases": [
+      "矮牵牛",
+      "喇叭花"
+    ],
+    "family": "茄科（Solanaceae）",
+    "genus": "碧冬茄属（Petunia）",
+    "bloom_period": "春季至秋季（4–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、疏松（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖，不耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "摘除残花，修剪促分枝（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "薄肥勤施，花前增磷钾（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "碧冬茄常寓意“安心、安全与与你同心”；因欧洲花语传统和地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "碧冬茄是茄科碧冬茄属园艺杂交种，亲本来自南美，花冠漏斗形，色彩极丰富，是花坛、悬挂盆和阳台常用花卉。它喜阳光充足、温暖和排水良好的土壤，生长期需充足水分和肥料，不耐寒，怕积水。花后摘残花和修剪可促进分枝和持续开花。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Petunia × atkinsiana（garden petunia）",
+        "url": "https://www.inaturalist.org/taxa/170914"
+      },
+      {
+        "title": "Wikipedia：Petunia × atkinsiana",
+        "url": "https://en.wikipedia.org/wiki/Petunia_×_atkinsiana"
+      }
+    ],
+    "image": "oxford_050.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_03935.jpg (label_index 50); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "学名为园艺杂交种 Petunia × atkinsiana。"
+  },
+  {
+    "id": "oxford_051",
+    "label_index": 51,
+    "name_en": "wild pansy",
+    "name_zh": "三色堇",
+    "scientific_name": "Viola tricolor",
+    "aliases": [
+      "蝴蝶花",
+      "鬼脸花",
+      "猫儿脸"
+    ],
+    "family": "堇菜科（Violaceae）",
+    "genus": "堇菜属（Viola）",
+    "bloom_period": "春季至初夏（3–6月），因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、疏松（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜凉爽，怕夏季高温（通用建议，因品种与栽培环境而异）",
+      "pruning": "摘除残花，促发新花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "薄肥，花前增磷钾（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "三色堇花语常为“沉思、思念与快乐”，不同花色含义略有差异；因文化地区而异。",
+    "intro": "三色堇是堇菜科堇菜属一年生或二年生草本，原产欧洲，花有紫、黄、白三色，形似猫脸，是早春花坛和盆栽的重要花卉。它喜凉爽、阳光充足至半阴和湿润排水良好的土壤，耐寒但怕夏季高温。花后摘残花可延长花期，自播能力强。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Viola tricolor（Wild Pansy）",
+        "url": "https://www.inaturalist.org/taxa/55739"
+      },
+      {
+        "title": "Wikipedia：Viola tricolor",
+        "url": "https://en.wikipedia.org/wiki/Viola_tricolor"
+      }
+    ],
+    "image": "oxford_051.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_04215.jpg (label_index 51); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_052",
+    "label_index": 52,
+    "name_en": "primula",
+    "name_zh": "欧报春",
+    "scientific_name": "Primula vulgaris",
+    "aliases": [
+      "报春花",
+      "欧洲报春",
+      "地报春"
+    ],
+    "family": "报春花科（Primulaceae）",
+    "genus": "报春花属（Primula）",
+    "bloom_period": "冬末至春季（2–5月），因地区与气候而异",
+    "care": {
+      "light": "半阴（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、富含有机质、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒，怕夏季干热（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "薄肥，花前增磷钾（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "报春花常象征“青春的烦恼、希望与新的开始”；不同颜色和地区含义不同（花语属文化性信息，因地区与文化而异）。",
+    "intro": "欧报春是报春花科报春花属多年生草本，原产欧洲，花淡黄色、漏斗形，早春开放，是欧洲经典春季花卉。它喜半阴、湿润和富含有机质的土壤，耐寒，但怕夏季干热。园艺品种花色丰富，常用于花坛、林下和盆栽，需保持土壤湿润而不积水。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Primula vulgaris（Primrose）",
+        "url": "https://www.inaturalist.org/taxa/56136"
+      },
+      {
+        "title": "Wikipedia：Primula vulgaris",
+        "url": "https://en.wikipedia.org/wiki/Primula_vulgaris"
+      }
+    ],
+    "image": "oxford_052.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_03691.jpg (label_index 52); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "类别名 primula 为属名，此处按常见种欧报春 Primula vulgaris 处理。"
+  },
+  {
+    "id": "oxford_053",
+    "label_index": 53,
+    "name_en": "sunflower",
+    "name_zh": "向日葵",
+    "scientific_name": "Helianthus annuus",
+    "aliases": [
+      "太阳花",
+      "朝阳花",
+      "葵花"
+    ],
+    "family": "菊科（Asteraceae）",
+    "genus": "向日葵属（Helianthus）",
+    "bloom_period": "夏季至秋季（6–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等至较多水分（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、深厚、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖，耐轻霜，怕霜冻（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除花头，或留种（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "基肥充足，生长期薄肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "向日葵常象征“信念、忠诚与向往光明”；不同文化中也有“沉默的爱”等解读，因地区而异。",
+    "intro": "向日葵是菊科向日葵属一年生草本，原产北美，头状花序大，黄色舌状花围绕褐色管状花盘，是油料、食用和观赏植物。它喜阳光充足、温暖和肥沃排水良好的土壤，耐旱但需充足水分，尤其开花期。植株高大，需支撑；花后剪除花头可减少养分消耗。",
+    "category_tags": [
+      "观赏",
+      "食用"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Helianthus annuus（Common Sunflower）",
+        "url": "https://www.inaturalist.org/taxa/57983"
+      },
+      {
+        "title": "Wikipedia：Helianthus annuus",
+        "url": "https://en.wikipedia.org/wiki/Helianthus_annuus"
+      }
+    ],
+    "image": "oxford_053.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_05412.jpg (label_index 53); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_054",
+    "label_index": 54,
+    "name_en": "pelargonium",
+    "name_zh": "天竺葵",
+    "scientific_name": "Pelargonium × hybridum",
+    "aliases": [
+      "洋绣球",
+      "石腊红"
+    ],
+    "family": "牻牛儿苗科（Geraniaceae）",
+    "genus": "天竺葵属（Pelargonium）",
+    "bloom_period": "春季至秋季（4–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱，见干见湿（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、疏松（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖，不耐霜冻（通用建议，因品种与栽培环境而异）",
+      "pruning": "摘心、剪除残花，保持株形（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "薄肥，花前增磷钾（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "天竺葵常寓意“偶然的相遇、幸福就在身边”；因欧洲花语传统和地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "天竺葵是牻牛儿苗科天竺葵属园艺杂交类群，原产南非，叶常具马蹄纹，花序伞形，花色红、粉、白等，是阳台和花坛常见盆栽。它喜阳光充足、温暖和排水良好的土壤，耐旱但怕霜冻和积水。生长期需摘心、剪残花，以保持株形和持续开花。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Pelargonium × hybridum（garden geranium）",
+        "url": "https://www.inaturalist.org/taxa/181543"
+      },
+      {
+        "title": "Wikipedia：Pelargonium × hortorum",
+        "url": "https://en.wikipedia.org/wiki/Pelargonium_×_hortorum"
+      }
+    ],
+    "image": "oxford_054.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_04740.jpg (label_index 54); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "类别只给属名 Pelargonium；园艺栽培多为杂交类群，iNaturalist 采用 Pelargonium × hybridum。与老鹳草属 Geranium 不同。"
+  },
+  {
+    "id": "oxford_055",
+    "label_index": 55,
+    "name_en": "bishop of llandaff",
+    "name_zh": "大丽花",
+    "scientific_name": "Dahlia 'Bishop of Llandaff'",
+    "aliases": [
+      "大理花",
+      "天竺牡丹"
+    ],
+    "family": "菊科（Asteraceae）",
+    "genus": "大丽花属（Dahlia）",
+    "bloom_period": "夏季至秋季（7–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、疏松、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖，不耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "摘除残花，剪除过密枝（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期磷钾肥，少氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "大丽花常寓意“大吉大利、华丽与感谢”，不同花色另有含义；因文化地区而异。",
+    "intro": "'Bishop of Llandaff' 是大丽花的著名园艺品种，菊科大丽花属多年生草本，块根繁殖。其叶片深紫近黑，花鲜红色、半重瓣，花色与暗叶对比强烈，是花境和切花的经典品种。它喜阳光充足、温暖和肥沃排水良好的土壤，不耐寒，需秋季挖根或保护越冬。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Dahlia（Dahlias）",
+        "url": "https://www.inaturalist.org/taxa/58465"
+      },
+      {
+        "title": "Wikipedia：Dahlia",
+        "url": "https://en.wikipedia.org/wiki/Dahlia"
+      }
+    ],
+    "image": "oxford_055.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_02828.jpg (label_index 55); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "类别为栽培品种；学名采用 Dahlia 'Bishop of Llandaff'。"
+  },
+  {
+    "id": "oxford_056",
+    "label_index": 56,
+    "name_en": "gaura",
+    "name_zh": "山桃草",
+    "scientific_name": "Oenothera lindheimeri",
+    "aliases": [
+      "白蝶草",
+      "千鸟花"
+    ],
+    "family": "柳叶菜科（Onagraceae）",
+    "genus": "月见草属（Oenothera）",
+    "bloom_period": "春末至秋季（5–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱，忌湿涝（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、较干燥（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒性因品种而异（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花和过密枝（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，避免高氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "山桃草常寓意“自由、希望与纯洁”；其文化含义因地区而异。",
+    "intro": "山桃草是柳叶菜科月见草属多年生草本，原产北美洲，花序细长，花白色或粉红色，花瓣四枚，花期长，适合花境和野花组合。它喜阳光充足、排水良好和较干燥的环境，耐旱，忌湿涝，耐寒性因品种而异。花后剪残花可促进再花，需防止自播扩散。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Oenothera lindheimeri（clockweed）",
+        "url": "https://www.inaturalist.org/taxa/590726"
+      },
+      {
+        "title": "Wikipedia：Oenothera lindheimeri",
+        "url": "https://en.wikipedia.org/wiki/Oenothera_lindheimeri"
+      }
+    ],
+    "image": "oxford_056.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_08148.jpg (label_index 56); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "旧学名 Gaura lindheimeri，现接受 Oenothera lindheimeri。"
+  },
+  {
+    "id": "oxford_057",
+    "label_index": 57,
+    "name_en": "geranium",
+    "name_zh": "老鹳草",
+    "scientific_name": "Geranium spp.",
+    "aliases": [
+      "鹳嘴花",
+      "大花老鹳草"
+    ],
+    "family": "牻牛儿苗科（Geraniaceae）",
+    "genus": "老鹳草属（Geranium）",
+    "bloom_period": "春季至秋季（4–9月），因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花，秋末剪枯茎（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，花前增磷钾（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "老鹳草在西方花语中常寓意“友谊、守护与忠诚”，也有“愚蠢”的旧说；因地区与文化而异。",
+    "intro": "老鹳草是牻牛儿苗科老鹳草属多年生或一年生草本，广布温带，花五瓣，多为粉、紫、蓝或白色，叶常掌状分裂，是花境和林下常见植物。它喜阳光至半阴、排水良好的土壤，耐寒，部分种耐旱。花后剪残花和斑叶可保持株形，注意与天竺葵属 Pelargonium 区分。",
+    "category_tags": [
+      "观赏",
+      "野生"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Geranium（geraniums and cranesbills）",
+        "url": "https://www.inaturalist.org/taxa/47701"
+      },
+      {
+        "title": "Wikipedia：Geranium",
+        "url": "https://en.wikipedia.org/wiki/Geranium"
+      }
+    ],
+    "image": "oxford_057.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_02675.jpg (label_index 57); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "类别只给属名，具体种可能为 Geranium 属多种；与天竺葵属 Pelargonium 不同。"
+  },
+  {
+    "id": "oxford_058",
+    "label_index": 58,
+    "name_en": "orange dahlia",
+    "name_zh": "大丽花",
+    "scientific_name": "Dahlia (garden hybrids)",
+    "aliases": [
+      "大理花",
+      "天竺牡丹"
+    ],
+    "family": "菊科（Asteraceae）",
+    "genus": "大丽花属（Dahlia）",
+    "bloom_period": "夏季至秋季（7–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、疏松、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖，不耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "摘除残花，剪除过密枝（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期磷钾肥，少氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "大丽花常寓意“大吉大利、华丽与感激”，橙色系也常被赋予“温暖与活力”；因地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "橙色大丽花是菊科大丽花属园艺栽培类群，花大而艳丽，常作花境、切花和盆栽。大丽花原产墨西哥和中美洲，喜阳光充足、温暖和肥沃排水良好的土壤，不耐寒，需保护越冬。花后剪残花可延长花期，块根需在寒冷地区秋季挖出储存。橙色系品种色彩从杏黄到橙红不等。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Dahlia（Dahlias）",
+        "url": "https://www.inaturalist.org/taxa/58465"
+      },
+      {
+        "title": "Wikipedia：Dahlia",
+        "url": "https://en.wikipedia.org/wiki/Dahlia"
+      }
+    ],
+    "image": "oxford_058.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_05074.jpg (label_index 58); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "类别名 orange dahlia；资料中常作为大丽花园艺类群处理，但该类别图像可能混有 Tithonia rotundifolia 等橙色菊科花卉，建议人工复核。"
+  },
+  {
+    "id": "oxford_059",
+    "label_index": 59,
+    "name_en": "pink-yellow dahlia?",
+    "name_zh": "大丽花",
+    "scientific_name": "Dahlia (garden hybrids)",
+    "aliases": [
+      "双色大丽花",
+      "渐变大丽花"
+    ],
+    "family": "菊科（Asteraceae）",
+    "genus": "大丽花属（Dahlia）",
+    "bloom_period": "夏季至秋季（7–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、疏松、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖，不耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "摘除残花，支撑高株（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期磷钾肥，少氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "大丽花常寓意“大吉大利、华丽与感谢”；双色花在花艺中常象征“变化与惊喜”，因地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "pink-yellow dahlia? 指大丽花属中花色由粉到黄渐变或双色的园艺栽培类群。大丽花原产墨西哥，花型、花色变异丰富，喜阳光、温暖和排水良好的肥沃土壤，不耐寒。花后剪残花、支撑高株可提高观赏性；块根繁殖可保持品种特性。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Dahlia（Dahlias）",
+        "url": "https://www.inaturalist.org/taxa/58465"
+      },
+      {
+        "title": "Wikipedia：Dahlia",
+        "url": "https://en.wikipedia.org/wiki/Dahlia"
+      }
+    ],
+    "image": "oxford_059.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_03006.jpg (label_index 59); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "类别名带问号，属园艺类群，无法确指单一学名；学名采用 Dahlia 园艺杂交类群。"
+  },
+  {
+    "id": "oxford_060",
+    "label_index": 60,
+    "name_en": "cautleya spicata",
+    "name_zh": "穗花距药姜",
+    "scientific_name": "Cautleya spicata",
+    "aliases": [
+      "距药姜",
+      "穗花距药姜"
+    ],
+    "family": "姜科（Zingiberaceae）",
+    "genus": "距药姜属（Cautleya）",
+    "bloom_period": "夏季至秋季（7–10月），因地区与气候而异",
+    "care": {
+      "light": "半阴（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、富含有机质（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒性较好，忌霜冻（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除老叶和残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期有机肥，薄肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "距药姜属植物花语不固定，常被赋予“低调、坚韧与异域风情”；因文化而异。",
+    "intro": "穗花距药姜是姜科距药姜属多年生草本，原产喜马拉雅地区，花序穗状，苞片红色，花黄色，夏秋开放，是耐阴的姜科观赏植物。它喜半阴、湿润和富含有机质的土壤，耐寒性较好，适合林下和湿润花境。冬季地上部可能休眠，根茎需防冻和积水。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Cautleya spicata",
+        "url": "https://www.inaturalist.org/taxa/602623"
+      },
+      {
+        "title": "Wikipedia：Cautleya spicata",
+        "url": "https://en.wikipedia.org/wiki/Cautleya_spicata"
+      }
+    ],
+    "image": "oxford_060.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06275.jpg (label_index 60); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_061",
+    "label_index": 61,
+    "name_en": "japanese anemone",
+    "name_zh": "秋牡丹",
+    "scientific_name": "Eriocapitella japonica",
+    "aliases": [
+      "日本秋牡丹",
+      "日本银莲花"
+    ],
+    "family": "毛茛科（Ranunculaceae）",
+    "genus": "秋牡丹属（Eriocapitella）",
+    "bloom_period": "夏末至秋季（8–10月），因地区与气候而异",
+    "care": {
+      "light": "半阴至全日照（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、湿润、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒，怕夏季强光和干热（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期有机肥，薄肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "秋牡丹常寓意“秋日的思念、期待与纯洁”；不同文化中银莲花属花语不同，因地区而异。",
+    "intro": "秋牡丹是毛茛科秋牡丹属（原银莲花属）多年生草本，原产中国、台湾和越南，花粉色或白色，秋季开放，是日式庭院和花境常见植物。它喜半阴至阳光充足、湿润肥沃和排水良好的土壤，耐寒，但怕夏季强光和干热。花后剪残花，根茎可分株繁殖。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Eriocapitella japonica（Japanese anemone）",
+        "url": "https://www.inaturalist.org/taxa/950313"
+      },
+      {
+        "title": "Wikipedia：Eriocapitella japonica",
+        "url": "https://en.wikipedia.org/wiki/Eriocapitella_japonica"
+      }
+    ],
+    "image": "oxford_061.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_08177.jpg (label_index 61); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "旧学名 Anemone hupehensis var. japonica；现接受 Eriocapitella japonica。"
+  },
+  {
+    "id": "oxford_062",
+    "label_index": 62,
+    "name_en": "black-eyed susan",
+    "name_zh": "黑心金光菊",
+    "scientific_name": "Rudbeckia hirta",
+    "aliases": [
+      "黑心菊",
+      "黑眼苏珊",
+      "金光菊"
+    ],
+    "family": "菊科（Asteraceae）",
+    "genus": "金光菊属（Rudbeckia）",
+    "bloom_period": "夏季至秋季（6–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒耐热（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花，控制自播（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，忌高氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "黑心金光菊常象征“正义、公平与鼓励”，也有“不变的爱”之意；因文化地区而异。",
+    "intro": "黑心金光菊是菊科金光菊属一年生或短命多年生草本，原产北美，头状花序黄色舌状花围绕深褐色管状花，形似黑眼，是花境和野花组合常用植物。它喜阳光充足、排水良好的土壤，耐旱耐热，适应性强。花后剪残花可延长花期，但易自播。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Rudbeckia hirta（black-eyed Susan）",
+        "url": "https://www.inaturalist.org/taxa/62741"
+      },
+      {
+        "title": "Wikipedia：Rudbeckia hirta",
+        "url": "https://en.wikipedia.org/wiki/Rudbeckia_hirta"
+      }
+    ],
+    "image": "oxford_062.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_05866.jpg (label_index 62); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_063",
+    "label_index": 63,
+    "name_en": "silverbush",
+    "name_zh": "银叶旋花",
+    "scientific_name": "Convolvulus cneorum",
+    "aliases": [
+      "银叶牵牛",
+      "灌木旋花"
+    ],
+    "family": "旋花科（Convolvulaceae）",
+    "genus": "旋花属（Convolvulus）",
+    "bloom_period": "春季至夏季（4–7月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱，忌湿涝（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、干燥（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温和，耐轻霜（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后轻剪，避免过度修剪老枝（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "旋花类常寓意“羁绊、守护与温柔”；银叶旋花的具体花语不固定，因地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "银叶旋花是旋花科旋花属常绿小灌木，原产地中海地区，叶银灰色，花白色、漏斗形，春夏开放，耐旱，是岩石园和地中海风格花园的常见植物。它喜阳光充足、排水良好和干燥环境，耐轻霜，忌湿涝和长期阴湿。花后轻剪可保持株形，避免过度修剪老枝。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Convolvulus cneorum（Silverbush）",
+        "url": "https://www.inaturalist.org/taxa/349222"
+      },
+      {
+        "title": "Wikipedia：Convolvulus cneorum",
+        "url": "https://en.wikipedia.org/wiki/Convolvulus_cneorum"
+      }
+    ],
+    "image": "oxford_063.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06101.jpg (label_index 63); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_064",
+    "label_index": 64,
+    "name_en": "californian poppy",
+    "name_zh": "花菱草",
+    "scientific_name": "Eschscholzia californica",
+    "aliases": [
+      "加州罂粟",
+      "加州花菱草",
+      "金英花"
+    ],
+    "family": "罂粟科（Papaveraceae）",
+    "genus": "花菱草属（Eschscholzia）",
+    "bloom_period": "春季至夏季（3–7月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、干燥（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温和，怕霜冻（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，忌高氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "花菱草常象征“希望、梦想与加州精神”；其文化含义因地区而异。",
+    "intro": "花菱草是罂粟科花菱草属一年生或多年生草本，原产北美加州，花瓣四枚，橙黄或黄色，杯状，晴天开放、阴雨闭合，是加州州花。它喜阳光充足、排水良好和干燥的土壤，耐旱，怕积水和移植。全株含生物碱，误食有风险，栽培应防止儿童和宠物接触。",
+    "category_tags": [
+      "观赏",
+      "野生"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Eschscholzia californica（California poppy）",
+        "url": "https://www.inaturalist.org/taxa/48225"
+      },
+      {
+        "title": "Wikipedia：Eschscholzia californica",
+        "url": "https://en.wikipedia.org/wiki/Eschscholzia_californica"
+      }
+    ],
+    "image": "oxford_064.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_03256.jpg (label_index 64); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "全株含生物碱，误食有风险。"
+  },
+  {
+    "id": "oxford_065",
+    "label_index": 65,
+    "name_en": "osteospermum",
+    "name_zh": "蓝目菊",
+    "scientific_name": "Dimorphotheca ecklonis",
+    "aliases": [
+      "蓝色雏菊",
+      "非洲雏菊"
+    ],
+    "family": "菊科（Asteraceae）",
+    "genus": "蓝目菊属（Dimorphotheca，原 Osteospermum）",
+    "bloom_period": "春季至夏季（4–8月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖，不耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "薄肥，花前增磷钾（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "蓝目菊常寓意“快乐、希望与纯真”；因欧洲花语传统和地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "蓝目菊是菊科蓝目菊属（现部分分类归入 Dimorphotheca）多年生草本，原产南非，头状花序舌状花白色、粉或紫色，中央管状花深蓝色，是春季和夏季花坛、盆栽常用植物。它喜阳光充足、温暖和排水良好的土壤，耐旱，不耐寒，忌积水。花后摘残花可延长花期。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Dimorphotheca ecklonis（blue-and-white daisybush）",
+        "url": "https://www.inaturalist.org/taxa/76660"
+      },
+      {
+        "title": "Wikipedia：Dimorphotheca ecklonis",
+        "url": "https://en.wikipedia.org/wiki/Dimorphotheca_ecklonis"
+      }
+    ],
+    "image": "oxford_065.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_05560.jpg (label_index 65); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "现部分分类接受 Dimorphotheca ecklonis；类别仅给属名 Osteospermum。"
+  },
+  {
+    "id": "oxford_066",
+    "label_index": 66,
+    "name_en": "spring crocus",
+    "name_zh": "春番红花",
+    "scientific_name": "Crocus vernus",
+    "aliases": [
+      "荷兰番红花",
+      "春番红花"
+    ],
+    "family": "鸢尾科（Iridaceae）",
+    "genus": "番红花属（Crocus）",
+    "bloom_period": "早春（2–4月），因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花，保留叶片（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "花后少量磷钾，夏季休眠少肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "番红花常象征“青春的快乐、希望与重生”；因文化地区而异。",
+    "intro": "春番红花是鸢尾科番红花属多年生球茎植物，原产欧洲山地，花紫色、白色或条纹，早春开放，是早春庭园和盆栽常见花卉。它喜阳光充足至半阴、排水良好的土壤，耐寒，夏季休眠。球茎需避免积水，园艺品种丰富；注意与药用番红花 Crocus sativus 区分。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Crocus vernus（Spring Crocus）",
+        "url": "https://www.inaturalist.org/taxa/55769"
+      },
+      {
+        "title": "Wikipedia：Crocus vernus",
+        "url": "https://en.wikipedia.org/wiki/Crocus_vernus"
+      }
+    ],
+    "image": "oxford_066.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_07059.jpg (label_index 66); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "与药用番红花 Crocus sativus 不同。"
+  },
+  {
+    "id": "oxford_067",
+    "label_index": 67,
+    "name_en": "bearded iris",
+    "name_zh": "德国鸢尾",
+    "scientific_name": "Iris × germanica",
+    "aliases": [
+      "须毛鸢尾",
+      "有须鸢尾"
+    ],
+    "family": "鸢尾科（Iridaceae）",
+    "genus": "鸢尾属（Iris）",
+    "bloom_period": "春季至初夏（4–6月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、微碱性（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除花葶，定期分株（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，忌高氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "鸢尾在西方常象征“智慧、勇气与信念”，法国王室以鸢尾为徽；不同颜色花语不同，因地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "德国鸢尾是鸢尾科鸢尾属多年生草本，起源复杂，可能是园艺杂交种，花大，蓝紫、白或黄色，具“须”，是花坛和切花常用植物。它喜阳光充足、排水良好和微碱性土壤，耐旱耐寒，但怕根茎积水。花后剪除花葶，保留叶片养根，需定期分株。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Iris × germanica（Bearded iris）",
+        "url": "https://www.inaturalist.org/taxa/709635"
+      },
+      {
+        "title": "Wikipedia：Iris × germanica",
+        "url": "https://en.wikipedia.org/wiki/Iris_×_germanica"
+      }
+    ],
+    "image": "oxford_067.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_05906.jpg (label_index 67); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "学名常作 Iris germanica，现多处理为 Iris × germanica。"
+  },
+  {
+    "id": "oxford_068",
+    "label_index": 68,
+    "name_en": "windflower",
+    "name_zh": "希腊银莲花",
+    "scientific_name": "Anemonoides blanda",
+    "aliases": [
+      "蓝花银莲花",
+      "风花"
+    ],
+    "family": "毛茛科（Ranunculaceae）",
+    "genus": "银莲花属（Anemonoides，原 Anemone）",
+    "bloom_period": "早春（2–4月），因地区与气候而异",
+    "care": {
+      "light": "半阴至全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，冬季保持湿润（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒，夏季休眠（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，秋季少量磷钾（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "银莲花在西方常象征“期待、脆弱与风”，希腊神话中与阿多尼斯的传说相关；因文化地区而异。",
+    "intro": "希腊银莲花是毛茛科银莲花属（现多归 Anemonoides）多年生草本，原产地中海东部，花蓝、粉或白色，早春开放，低矮，适合岩石园和林下。它喜半阴至阳光充足、排水良好的土壤，耐寒，夏季休眠。球根易干燥，栽培需保持冬季湿润、夏季干燥。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Anemonoides blanda（Greek Anemone）",
+        "url": "https://www.inaturalist.org/taxa/950617"
+      },
+      {
+        "title": "Wikipedia：Anemonoides blanda",
+        "url": "https://en.wikipedia.org/wiki/Anemonoides_blanda"
+      }
+    ],
+    "image": "oxford_068.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_05983.jpg (label_index 68); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "旧学名 Anemone blanda；类别名 windflower 为泛称。"
+  },
+  {
+    "id": "oxford_069",
+    "label_index": 69,
+    "name_en": "tree poppy",
+    "name_zh": "加州树罂粟",
+    "scientific_name": "Romneya coulteri",
+    "aliases": [
+      "树罂粟",
+      "库尔特树罂粟"
+    ],
+    "family": "罂粟科（Papaveraceae）",
+    "genus": "树罂粟属（Romneya）",
+    "bloom_period": "夏季（6–8月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、干燥（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温和，耐轻霜（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花，控制根状茎蔓延（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，忌高氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "树罂粟常象征“高贵、安慰与忘却”；罂粟类花语在不同文化中含义复杂，因地区而异。",
+    "intro": "加州树罂粟是罂粟科树罂粟属多年生亚灌木，原产美国加州，植株高大，花大、白色，花瓣皱薄，中央黄色雄蕊密集，夏季开放，是花境中的焦点植物。它喜阳光充足、排水良好和干燥的环境，耐旱，但根系深，不耐移植。全株汁液有刺激性，需注意接触。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Romneya coulteri（Coulter's matilija poppy）",
+        "url": "https://www.inaturalist.org/taxa/61946"
+      },
+      {
+        "title": "Wikipedia：Romneya coulteri",
+        "url": "https://en.wikipedia.org/wiki/Romneya_coulteri"
+      }
+    ],
+    "image": "oxford_069.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_05279.jpg (label_index 69); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "汁液有刺激性；根系扩张强，需预留空间。"
+  },
+  {
+    "id": "oxford_070",
+    "label_index": 70,
+    "name_en": "gazania",
+    "name_zh": "勋章菊",
+    "scientific_name": "Gazania rigens",
+    "aliases": [
+      "非洲太阳花",
+      "勋章花"
+    ],
+    "family": "菊科（Asteraceae）",
+    "genus": "勋章菊属（Gazania）",
+    "bloom_period": "春季至秋季（4–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、砂质（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖，不耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，忌高氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "勋章菊常寓意“光荣、荣誉与骄傲”；因文化地区而异。",
+    "intro": "勋章菊是菊科勋章菊属多年生草本，原产南非，头状花序舌状花橙、黄、红或双色，中央深色，形似勋章，是耐旱花坛和盆栽植物。它喜阳光充足、温暖和排水良好的土壤，耐旱，不耐寒，忌积水。花只在阳光下开放，阴天闭合；花后摘残花可延长花期。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Gazania rigens（Trailing Treasureflower）",
+        "url": "https://www.inaturalist.org/taxa/884843"
+      },
+      {
+        "title": "Wikipedia：Gazania rigens",
+        "url": "https://en.wikipedia.org/wiki/Gazania_rigens"
+      }
+    ],
+    "image": "oxford_070.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_04500.jpg (label_index 70); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_071",
+    "label_index": 71,
+    "name_en": "azalea",
+    "name_zh": "杜鹃花",
+    "scientific_name": "Rhododendron spp. (azalea group)",
+    "aliases": [
+      "映山红",
+      "山踯躅"
+    ],
+    "family": "杜鹃花科（Ericaceae）",
+    "genus": "杜鹃花属（Rhododendron）",
+    "bloom_period": "春季为主，部分品种夏秋复花，因地区与气候而异",
+    "care": {
+      "light": "半阴（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "酸性、疏松、富含有机质（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温和，耐寒性因种类而异（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花和过密枝（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "酸性肥，忌碱性肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "杜鹃花在东亚常寓意“思乡、忠诚与节制”，也有“永远属于你”的说法；因文化地区而异。",
+    "intro": "杜鹃花是杜鹃花科杜鹃花属常绿或落叶灌木，广义包括杜鹃和映山红类，园艺上 azalea 多指部分类群。花漏斗形，色彩丰富，春季盛开，是东亚和欧美庭院重要花卉。它喜半阴、湿润、酸性土壤和良好通风，忌碱性土和积水。多数品种耐寒性因种类而异，部分有毒。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Rhododendron（rhododendrons and azaleas）",
+        "url": "https://www.inaturalist.org/taxa/49487"
+      },
+      {
+        "title": "Wikipedia：Rhododendron",
+        "url": "https://en.wikipedia.org/wiki/Rhododendron"
+      }
+    ],
+    "image": "oxford_071.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_03637.jpg (label_index 71); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "类别 azalea 为杜鹃花属部分园艺类群，非单一物种；部分种类有毒。"
+  },
+  {
+    "id": "oxford_072",
+    "label_index": 72,
+    "name_en": "water lily",
+    "name_zh": "睡莲",
+    "scientific_name": "Nymphaea spp.",
+    "aliases": [
+      "子午莲",
+      "水百合"
+    ],
+    "family": "睡莲科（Nymphaeaceae）",
+    "genus": "睡莲属（Nymphaea）",
+    "bloom_period": "春季至秋季（5–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "静水，保持水深稳定（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃底泥（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒性因种类而异（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花和老叶，定期分株（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "底肥，生长期薄肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "睡莲常寓意“纯洁、宁静与洁净”，在佛教和古埃及文化中也有象征意义；因文化地区而异。",
+    "intro": "睡莲是睡莲科睡莲属多年生水生草本，广布世界，叶浮于水面，花多色，白天或夜间开放，是池塘、水景和盆栽常用植物。它喜阳光充足、温暖和静水，水深因种类而异，耐寒性差异大。栽培需控制水体营养，防止藻类，并定期分株；与荷花 Nelumbo 不同。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Nymphaea（Waterlilies）",
+        "url": "https://www.inaturalist.org/taxa/51122"
+      },
+      {
+        "title": "Wikipedia：Nymphaea",
+        "url": "https://en.wikipedia.org/wiki/Nymphaea"
+      }
+    ],
+    "image": "oxford_072.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_00274.jpg (label_index 72); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "类别为属级，包含耐寒睡莲和热带睡莲等不同类群。"
+  },
+  {
+    "id": "oxford_073",
+    "label_index": 73,
+    "name_en": "rose",
+    "name_zh": "月季",
+    "scientific_name": "Rosa spp. (garden hybrids)",
+    "aliases": [
+      "玫瑰",
+      "蔷薇"
+    ],
+    "family": "蔷薇科（Rosaceae）",
+    "genus": "蔷薇属（Rosa）",
+    "bloom_period": "春季至秋季（4–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌根际积水（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、疏松、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒性因品种而异（通用建议，因品种与栽培环境而异）",
+      "pruning": "冬季重剪，花后剪残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "有机基肥，生长期薄肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "月季/玫瑰常象征“爱情、美丽与承诺”，不同颜色含义不同；因文化和地区而异。",
+    "intro": "月季是蔷薇科蔷薇属灌木或藤本，园艺上“rose”常指杂交月季类群，花型花色极为丰富，是切花、花坛和花园的核心花卉。它喜阳光充足、排水良好和肥沃的土壤，耐寒性因品种而异，需定期修剪和防病虫。生长期需充足水分，但忌根际积水。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Rosa（roses）",
+        "url": "https://www.inaturalist.org/taxa/53438"
+      },
+      {
+        "title": "Wikipedia：Rose",
+        "url": "https://en.wikipedia.org/wiki/Rose"
+      }
+    ],
+    "image": "oxford_073.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_01304.jpg (label_index 73); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "类别 rose 覆盖多个蔷薇属园艺类群，非单一物种。"
+  },
+  {
+    "id": "oxford_074",
+    "label_index": 74,
+    "name_en": "thorn apple",
+    "name_zh": "曼陀罗",
+    "scientific_name": "Datura stramonium",
+    "aliases": [
+      "风茄儿",
+      "醉心花"
+    ],
+    "family": "茄科（Solanaceae）",
+    "genus": "曼陀罗属（Datura）",
+    "bloom_period": "夏季至秋季（6–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花，防止种子扩散（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "曼陀罗在多种文化中与迷幻、危险和神秘相关；在印度宗教中与湿婆有关，寓意因文化而异。",
+    "intro": "曼陀罗是茄科曼陀罗属一年生草本，原产美洲，现广泛归化，花白色或淡紫色，喇叭形，带刺蒴果，全株含托品烷类生物碱，剧毒。它常生路旁、荒地，喜阳光和排水良好的土壤，耐旱。虽有药用记载，但治疗窗窄，绝不可自行使用；观赏时须防止误食。",
+    "category_tags": [
+      "野生",
+      "药用"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Datura stramonium（jimsonweed）",
+        "url": "https://www.inaturalist.org/taxa/55854"
+      },
+      {
+        "title": "Wikipedia：Datura stramonium",
+        "url": "https://en.wikipedia.org/wiki/Datura_stramonium"
+      }
+    ],
+    "image": "oxford_074.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_02183.jpg (label_index 74); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "全株剧毒，不可自行药用；防止儿童和宠物误食。"
+  },
+  {
+    "id": "oxford_075",
+    "label_index": 75,
+    "name_en": "morning glory",
+    "name_zh": "牵牛花",
+    "scientific_name": "Ipomoea purpurea",
+    "aliases": [
+      "圆叶牵牛",
+      "喇叭花"
+    ],
+    "family": "旋花科（Convolvulaceae）",
+    "genus": "番薯属（Ipomoea）",
+    "bloom_period": "夏季至秋季（6–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖，不耐霜冻（通用建议，因品种与栽培环境而异）",
+      "pruning": "摘心，剪除残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，忌高氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "牵牛花常象征“爱情的羁绊、短暂的美好与怀念”；因文化地区而异。",
+    "intro": "圆叶牵牛是旋花科番薯属一年生缠绕草本，原产美洲，花冠漏斗形，紫、粉、白或蓝色，清晨开放，是常见庭园攀援花卉。它喜阳光充足、温暖和排水良好的土壤，生长期需充足水分，不耐霜冻。自播能力强，在部分地区可能逸生；种子有毒，不可食用。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Ipomoea purpurea（common morning-glory）",
+        "url": "https://www.inaturalist.org/taxa/52344"
+      },
+      {
+        "title": "Wikipedia：Ipomoea purpurea",
+        "url": "https://en.wikipedia.org/wiki/Ipomoea_purpurea"
+      }
+    ],
+    "image": "oxford_075.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_02519.jpg (label_index 75); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "种子有毒；自播能力较强。"
+  },
+  {
+    "id": "oxford_076",
+    "label_index": 76,
+    "name_en": "passion flower",
+    "name_zh": "西番莲",
+    "scientific_name": "Passiflora caerulea",
+    "aliases": [
+      "蓝花西番莲",
+      "时计草"
+    ],
+    "family": "西番莲科（Passifloraceae）",
+    "genus": "西番莲属（Passiflora）",
+    "bloom_period": "夏季至秋季（6–9月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖，耐轻霜（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除过密枝，控制蔓延（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期有机肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "西番莲在西方常象征“受难、信仰与热情”，其结构被传教士用于宗教解说；因文化地区而异。",
+    "intro": "西番莲是西番莲科西番莲属常绿藤本，原产南美，花结构奇特，白色花瓣与蓝紫色副花冠，中央雌雄蕊突出，是热带和亚热带庭园攀援植物。它喜阳光充足、温暖和排水良好的土壤，耐轻霜，忌积水。部分种类的果实可食，但本种的果实通常味淡；需支架和适当修剪。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Passiflora caerulea（Bluecrown passionflower）",
+        "url": "https://www.inaturalist.org/taxa/51454"
+      },
+      {
+        "title": "Wikipedia：Passiflora caerulea",
+        "url": "https://en.wikipedia.org/wiki/Passiflora_caerulea"
+      }
+    ],
+    "image": "oxford_076.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_00116.jpg (label_index 76); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_077",
+    "label_index": 77,
+    "name_en": "lotus",
+    "name_zh": "荷花",
+    "scientific_name": "Nelumbo nucifera",
+    "aliases": [
+      "莲花",
+      "芙蕖"
+    ],
+    "family": "莲科（Nelumbonaceae）",
+    "genus": "莲属（Nelumbo）",
+    "bloom_period": "夏季至初秋（6–9月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "静水，生长期保持水深（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃底泥（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜高温，耐寒根茎越冬（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花和老叶（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "底肥，生长期适量追肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "荷花在佛教和东亚文化中常象征“清净、超脱与智慧”；因文化和宗教语境而异。",
+    "intro": "荷花是莲科莲属多年生水生草本，原产亚洲，根状茎（藕）和种子（莲子）可食，花大而香，是重要的水生观赏和经济植物。它喜阳光充足、高温和静水，水深可随生长调整，需肥沃底泥。栽培中需防藻和病虫，冬季保持水下根茎防冻；与睡莲不同，叶片挺出水面。",
+    "category_tags": [
+      "观赏",
+      "食用"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Nelumbo nucifera（Sacred Lotus）",
+        "url": "https://www.inaturalist.org/taxa/82814"
+      },
+      {
+        "title": "Wikipedia：Nelumbo nucifera",
+        "url": "https://en.wikipedia.org/wiki/Nelumbo_nucifera"
+      }
+    ],
+    "image": "oxford_077.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_01918.jpg (label_index 77); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_078",
+    "label_index": 78,
+    "name_en": "toad lily",
+    "name_zh": "毛油点草",
+    "scientific_name": "Tricyrtis hirta",
+    "aliases": [
+      "油点草",
+      "蟾蜍百合"
+    ],
+    "family": "百合科（Liliaceae）",
+    "genus": "油点草属（Tricyrtis）",
+    "bloom_period": "夏季至秋季（8–10月），因地区与气候而异",
+    "care": {
+      "light": "半阴（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、富含有机质、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，生长期薄肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "油点草常寓意“隐蔽的美、静谧与独特”；其花语不固定，因地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "毛油点草是百合科油点草属多年生草本，原产日本，茎被柔毛，花白色至淡紫色，具紫红色斑点，形似蟾蜍，英文称 toad lily，秋季开放。它喜半阴、湿润和排水良好的土壤，耐寒，适合林下和阴湿花境。花后剪残花，需防止蜗牛和蛞蝓危害。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Tricyrtis hirta（Hairy Toad Lily）",
+        "url": "https://www.inaturalist.org/taxa/48378"
+      },
+      {
+        "title": "Wikipedia：Tricyrtis hirta",
+        "url": "https://en.wikipedia.org/wiki/Tricyrtis_hirta"
+      }
+    ],
+    "image": "oxford_078.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06699.jpg (label_index 78); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "英文 toad lily 指油点草属 Tricyrtis；类别名未指定种，此处按常见种 Tricyrtis hirta 处理。"
+  },
+  {
+    "id": "oxford_079",
+    "label_index": 79,
+    "name_en": "anthurium",
+    "name_zh": "红掌",
+    "scientific_name": "Anthurium andraeanum",
+    "aliases": [
+      "花烛",
+      "火鹤花",
+      "安祖花"
+    ],
+    "family": "天南星科（Araceae）",
+    "genus": "花烛属（Anthurium）",
+    "bloom_period": "温暖地区全年，温室冬季开花，因地区与气候而异",
+    "care": {
+      "light": "明亮散射光（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "透气、保水、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜高温高湿，忌低温（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花和老叶（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "薄肥，忌高盐（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "红掌常寓意“热情、大展宏图与祝福”；因文化地区而异。",
+    "intro": "红掌是天南星科花烛属多年生草本，原产南美热带，佛焰苞鲜红或粉色，肉穗花序黄色，花期长，是重要盆栽和切花。它喜明亮散射光、高温高湿和排水良好的基质，忌强光直射和低温。全株含草酸钙针晶，误食有刺激性，需防止儿童和宠物接触。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Anthurium andraeanum（painter's-palette）",
+        "url": "https://www.inaturalist.org/taxa/69235"
+      },
+      {
+        "title": "Wikipedia：Anthurium andraeanum",
+        "url": "https://en.wikipedia.org/wiki/Anthurium_andraeanum"
+      }
+    ],
+    "image": "oxford_079.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_02006.jpg (label_index 79); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "全株有刺激性，误食可致口腔不适。"
+  },
+  {
+    "id": "oxford_080",
+    "label_index": 80,
+    "name_en": "frangipani",
+    "name_zh": "鸡蛋花",
+    "scientific_name": "Plumeria rubra",
+    "aliases": [
+      "缅栀花",
+      "蛋黄花"
+    ],
+    "family": "夹竹桃科（Apocynaceae）",
+    "genus": "鸡蛋花属（Plumeria）",
+    "bloom_period": "夏季至秋季（5–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜高温，不耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除过密枝，控制树形（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，生长期薄肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "鸡蛋花在东南亚常与寺庙、祭祀和吉祥相关，也象征“希望与新生”；因文化地区而异。",
+    "intro": "鸡蛋花是夹竹桃科鸡蛋花属落叶小乔木，原产中美洲和南美，花白黄或粉红，香气浓郁，是热带和亚热带庭院及寺庙常见植物。它喜阳光充足、高温和排水良好的土壤，耐旱，不耐寒。枝干和乳汁有毒，误食有风险；花可作香料和茶饮，但需正确处理。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Plumeria rubra（Mexican Plumeria）",
+        "url": "https://www.inaturalist.org/taxa/123438"
+      },
+      {
+        "title": "Wikipedia：Plumeria rubra",
+        "url": "https://en.wikipedia.org/wiki/Plumeria_rubra"
+      }
+    ],
+    "image": "oxford_080.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_00864.jpg (label_index 80); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "枝干和乳汁有毒。"
+  },
+  {
+    "id": "oxford_081",
+    "label_index": 81,
+    "name_en": "clematis",
+    "name_zh": "铁线莲",
+    "scientific_name": "Clematis spp.",
+    "aliases": [
+      "小木通",
+      "威灵仙"
+    ],
+    "family": "毛茛科（Ranunculaceae）",
+    "genus": "铁线莲属（Clematis）",
+    "bloom_period": "春季至秋季（4–9月），因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴，根部遮阴（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜凉爽，耐寒性因品种而异（通用建议，因品种与栽培环境而异）",
+      "pruning": "按类群在花后或冬末修剪（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "有机肥，生长期薄肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "铁线莲常寓意“精神之美、高洁与坚韧”；不同花色和地区含义不同（花语属文化性信息，因地区与文化而异）。",
+    "intro": "铁线莲是毛茛科铁线莲属多年生藤本，广布北温带，花形多样，色彩丰富，是庭院垂直绿化和切花的重要植物。它喜阳光充足至半阴、凉爽和排水良好的土壤，根部喜阴、上部喜光。不同品种修剪方式不同，需按类群在花后或冬末修剪，忌积水和高温闷热。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Clematis（Clematis and leatherflowers）",
+        "url": "https://www.inaturalist.org/taxa/49877"
+      },
+      {
+        "title": "Wikipedia：Clematis",
+        "url": "https://en.wikipedia.org/wiki/Clematis"
+      }
+    ],
+    "image": "oxford_081.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_01602.jpg (label_index 81); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "类别为属级；不同类群修剪方式和耐寒性差异较大。"
+  },
+  {
+    "id": "oxford_082",
+    "label_index": 82,
+    "name_en": "hibiscus",
+    "name_zh": "朱槿",
+    "scientific_name": "Hibiscus × rosa-sinensis",
+    "aliases": [
+      "扶桑",
+      "大红花"
+    ],
+    "family": "锦葵科（Malvaceae）",
+    "genus": "木槿属（Hibiscus）",
+    "bloom_period": "温暖地区全年，盛花期夏季，因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜高温，不耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪枝，促分枝（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "薄肥，花前增磷钾（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "朱槿在热带文化中常象征“热情、吉祥与繁荣”，马来西亚称大红花为国花；因地区而异。",
+    "intro": "朱槿是锦葵科木槿属常绿灌木，原产热带亚洲或为园艺杂交起源，花大、红色，雄蕊柱突出，是热带地区常见观赏和绿篱植物。它喜阳光充足、高温高湿和肥沃排水良好的土壤，不耐寒，需充足水分但忌积水。花后轻剪可促进分枝，易受蚜虫、介壳虫危害。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Hibiscus × rosa-sinensis（Tricolor Hibiscus）",
+        "url": "https://www.inaturalist.org/taxa/1628098"
+      },
+      {
+        "title": "Wikipedia：Hibiscus rosa-sinensis",
+        "url": "https://en.wikipedia.org/wiki/Hibiscus_rosa-sinensis"
+      }
+    ],
+    "image": "oxford_082.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_01716.jpg (label_index 82); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "学名常作 Hibiscus rosa-sinensis，现多处理为 Hibiscus × rosa-sinensis。"
+  },
+  {
+    "id": "oxford_083",
+    "label_index": 83,
+    "name_en": "columbine",
+    "name_zh": "耧斗菜",
+    "scientific_name": "Aquilegia vulgaris",
+    "aliases": [
+      "欧耧斗菜",
+      "猫爪花"
+    ],
+    "family": "毛茛科（Ranunculaceae）",
+    "genus": "耧斗菜属（Aquilegia）",
+    "bloom_period": "春季至初夏（4–6月），因地区与气候而异",
+    "care": {
+      "light": "半阴（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、富含有机质（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒，怕夏季干热（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "生长期有机肥，薄肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "耧斗菜在西方常象征“胜利、明智与自由”，也有“愚笨”的旧说；因文化地区而异。",
+    "intro": "耧斗菜是毛茛科耧斗菜属多年生草本，原产欧洲，花下垂，萼片花瓣状，花瓣具距，形似鸽爪，色彩蓝紫、粉白等，春季开放。它喜半阴、湿润和富含有机质的土壤，耐寒，适合林下和岩石园。花后剪残花可延长花期，怕夏季干热。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Aquilegia vulgaris（common columbine）",
+        "url": "https://www.inaturalist.org/taxa/51807"
+      },
+      {
+        "title": "Wikipedia：Aquilegia vulgaris",
+        "url": "https://en.wikipedia.org/wiki/Aquilegia_vulgaris"
+      }
+    ],
+    "image": "oxford_083.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_02601.jpg (label_index 83); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_084",
+    "label_index": 84,
+    "name_en": "desert-rose",
+    "name_zh": "沙漠玫瑰",
+    "scientific_name": "Adenium obesum",
+    "aliases": [
+      "天宝花",
+      "索科特拉沙漠玫瑰"
+    ],
+    "family": "夹竹桃科（Apocynaceae）",
+    "genus": "天宝花属（Adenium）",
+    "bloom_period": "春季至秋季（4–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱，冬季控水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水极好的砂质土壤（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜高温，不耐寒和湿冷（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪枝塑形，剪后防感染（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，生长期薄肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "沙漠玫瑰常寓意“坚韧、热烈的爱”；其名称和寓意因地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "沙漠玫瑰是夹竹桃科天宝花属肉质灌木，原产非洲和阿拉伯半岛，茎干膨大，花红、粉或白色，是耐旱的多肉观赏植物。它喜阳光充足、高温和排水极好的砂质土壤，耐旱，不耐寒和湿冷。汁液有毒，修剪时需戴手套；冬季需控水，防止根茎腐烂。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Adenium obesum（desert rose）",
+        "url": "https://www.inaturalist.org/taxa/124839"
+      },
+      {
+        "title": "Wikipedia：Adenium obesum",
+        "url": "https://en.wikipedia.org/wiki/Adenium_obesum"
+      }
+    ],
+    "image": "oxford_084.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_04776.jpg (label_index 84); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "汁液有毒；修剪时避免接触眼睛和伤口。"
+  },
+  {
+    "id": "oxford_085",
+    "label_index": 85,
+    "name_en": "tree mallow",
+    "name_zh": "树锦葵",
+    "scientific_name": "Malva arborea",
+    "aliases": [
+      "树状锦葵",
+      "大树锦葵"
+    ],
+    "family": "锦葵科（Malvaceae）",
+    "genus": "锦葵属（Malva）",
+    "bloom_period": "春季至夏季（3–8月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、含盐碱的土壤（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温和，耐轻霜（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪枝，控制株形（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "锦葵类常寓意“母性的温柔、慈善与守护”；树锦葵的具体花语不固定，因地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "树锦葵是锦葵科锦葵属常绿或半常绿灌木或多年生草本，原产地中海，花大、粉紫至蓝紫色，具深色脉纹，春季至夏季开放，是滨海和岩石园植物。它喜阳光充足、排水良好和含盐碱的土壤，耐旱，耐轻霜。花后修剪可保持株形，忌积水。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Malva arborea（Tree Mallow）",
+        "url": "https://www.inaturalist.org/taxa/77950"
+      },
+      {
+        "title": "Wikipedia：Malva arborea",
+        "url": "https://en.wikipedia.org/wiki/Malva_arborea"
+      }
+    ],
+    "image": "oxford_085.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_02863.jpg (label_index 85); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "旧学名 Lavatera arborea。"
+  },
+  {
+    "id": "oxford_086",
+    "label_index": 86,
+    "name_en": "magnolia",
+    "name_zh": "荷花玉兰",
+    "scientific_name": "Magnolia grandiflora",
+    "aliases": [
+      "广玉兰",
+      "洋玉兰"
+    ],
+    "family": "木兰科（Magnoliaceae）",
+    "genus": "木兰属（Magnolia）",
+    "bloom_period": "夏季（5–8月），因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "深厚、肥沃、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温和，耐轻寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "轻剪，花后剪残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "有机基肥，少氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "玉兰类常象征“纯洁、高贵与报恩”；荷花玉兰的具体寓意因文化地区而异。",
+    "intro": "荷花玉兰是木兰科木兰属常绿乔木，原产美国东南部，叶厚革质，花大、白色、芳香，夏季开放，是城市绿化和庭院常见树种。它喜阳光充足至半阴、深厚肥沃和排水良好的土壤，耐轻寒，忌积水。花后剪残花，树形需轻度修剪；根系肉质，移栽需带土。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Magnolia（magnolias）",
+        "url": "https://www.inaturalist.org/taxa/82096"
+      },
+      {
+        "title": "Wikipedia：Magnolia",
+        "url": "https://en.wikipedia.org/wiki/Magnolia"
+      }
+    ],
+    "image": "oxford_086.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_05517.jpg (label_index 86); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "类别名 magnolia 为泛称，此处采用常见种荷花玉兰；亦可能指其他木兰属植物。"
+  },
+  {
+    "id": "oxford_087",
+    "label_index": 87,
+    "name_en": "cyclamen",
+    "name_zh": "仙客来",
+    "scientific_name": "Cyclamen persicum",
+    "aliases": [
+      "兔耳花",
+      "萝卜海棠"
+    ],
+    "family": "报春花科（Primulaceae）",
+    "genus": "仙客来属（Cyclamen）",
+    "bloom_period": "冬季至春季（12月至翌年4月），因地区与气候而异",
+    "care": {
+      "light": "半阴（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，避免淋到块茎和叶心（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、富含有机质（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜凉爽，忌夏季高温（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花和老叶（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "薄肥，忌浓肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "仙客来在西方花语中常象征“羞怯、希望与告别”，也寓意“喜迎宾客”；因文化地区而异。",
+    "intro": "仙客来是报春花科仙客来属多年生块茎植物，原产地中海东部，花冠反卷，红、粉、白或紫色，花期冬春，是重要盆栽和冬季花卉。它喜凉爽、半阴和排水良好的土壤，忌夏季高温和积水。块茎顶部需露出土面，浇水避免淋到叶心和块茎，夏季休眠。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Cyclamen persicum（Persian Cyclamen）",
+        "url": "https://www.inaturalist.org/taxa/341141"
+      },
+      {
+        "title": "Wikipedia：Cyclamen persicum",
+        "url": "https://en.wikipedia.org/wiki/Cyclamen_persicum"
+      }
+    ],
+    "image": "oxford_087.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_00535.jpg (label_index 87); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_088",
+    "label_index": 88,
+    "name_en": "watercress",
+    "name_zh": "水田芥",
+    "scientific_name": "Nasturtium officinale",
+    "aliases": [
+      "豆瓣菜",
+      "西洋菜"
+    ],
+    "family": "十字花科（Brassicaceae）",
+    "genus": "豆瓣菜属（Nasturtium）",
+    "bloom_period": "春季至夏季（5–8月），因地区与气候而异",
+    "care": {
+      "light": "半阴（通用建议，因品种与栽培环境而异）",
+      "water": "浅水或湿润，需清洁流动水（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、保水的基质（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜凉爽，怕高温（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除老茎，及时采收（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "适量氮肥，避免水体污染（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "豆瓣菜在西方常象征“健康、清新与活力”；因地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "豆瓣菜是十字花科豆瓣菜属多年生水生草本，原产地中海至中亚，英文称 watercress，是常见食用水生蔬菜，嫩茎叶可生食或烹食。它喜凉爽、流动的浅水和半阴环境，不耐热，需清洁水源。全株含芥子油苷，风味辛辣；野生来源可能受污染，食用需确保卫生。注意它不是旱金莲 Tropaeolum majus。",
+    "category_tags": [
+      "食用",
+      "药用"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Nasturtium officinale（watercress）",
+        "url": "https://www.inaturalist.org/taxa/78174"
+      },
+      {
+        "title": "Wikipedia：Nasturtium officinale",
+        "url": "https://en.wikipedia.org/wiki/Nasturtium_officinale"
+      }
+    ],
+    "image": "oxford_088.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_00737.jpg (label_index 88); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "watercress 指 Nasturtium officinale，不是旱金莲 Tropaeolum majus；野生水体采集需注意污染。"
+  },
+  {
+    "id": "oxford_089",
+    "label_index": 89,
+    "name_en": "canna lily",
+    "name_zh": "美人蕉",
+    "scientific_name": "Canna indica",
+    "aliases": [
+      "红艳蕉",
+      "小花美人蕉"
+    ],
+    "family": "美人蕉科（Cannaceae）",
+    "genus": "美人蕉属（Canna）",
+    "bloom_period": "夏季至秋季（6–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、富含有机质（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜高温，不耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花和老叶（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "有机肥，生长期薄肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "美人蕉常象征“坚实的未来、美丽与热情”；因文化地区而异。",
+    "intro": "美人蕉是美人蕉科美人蕉属多年生草本，原产热带美洲，叶大，花红、黄或橙色，花期长，是热带和亚热带花境、盆栽常用植物。它喜阳光充足、高温高湿和肥沃排水良好的土壤，不耐寒，需充足水分。花后剪残花，冬季根茎需防冻；在部分地区可能逸生。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Canna indica（Indian shot）",
+        "url": "https://www.inaturalist.org/taxa/146643"
+      },
+      {
+        "title": "Wikipedia：Canna indica",
+        "url": "https://en.wikipedia.org/wiki/Canna_indica"
+      }
+    ],
+    "image": "oxford_089.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_04428.jpg (label_index 89); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "在部分地区可能逸生，需控制根茎扩散。"
+  },
+  {
+    "id": "oxford_090",
+    "label_index": 90,
+    "name_en": "hippeastrum",
+    "name_zh": "朱顶红",
+    "scientific_name": "Hippeastrum spp. (horticultural hybrids)",
+    "aliases": [
+      "孤挺花",
+      "大花朱顶红"
+    ],
+    "family": "石蒜科（Amaryllidaceae）",
+    "genus": "朱顶红属（Hippeastrum）",
+    "bloom_period": "冬季至春季（12月至翌年5月），因地区与气候而异",
+    "care": {
+      "light": "明亮散射光（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，休眠期控水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好、富含有机质（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖，不耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪除花葶，保留叶片（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "花后及春季磷钾肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "朱顶红常寓意“热烈、追求与荣光”，也有“渴望被爱”的说法；因文化地区而异。",
+    "intro": "朱顶红是石蒜科朱顶红属多年生鳞茎植物，原产南美，花葶粗壮，花大、喇叭形，红、橙、粉或白色，是冬季和早春重要盆栽及切花。它喜明亮散射光、温暖和排水良好的土壤，生长期需充足水分，休眠期控水。鳞茎有毒，误食有风险；园艺品种多为杂交。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Hippeastrum（South American amaryllis）",
+        "url": "https://www.inaturalist.org/taxa/51833"
+      },
+      {
+        "title": "Wikipedia：Hippeastrum",
+        "url": "https://en.wikipedia.org/wiki/Hippeastrum"
+      }
+    ],
+    "image": "oxford_090.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_04852.jpg (label_index 90); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "类别为属级，园艺栽培多为杂交种；鳞茎有毒。"
+  },
+  {
+    "id": "oxford_091",
+    "label_index": 91,
+    "name_en": "bee balm",
+    "name_zh": "美国薄荷",
+    "scientific_name": "Monarda didyma",
+    "aliases": [
+      "蜂香薄荷",
+      "马薄荷"
+    ],
+    "family": "唇形科（Lamiaceae）",
+    "genus": "美国薄荷属（Monarda）",
+    "bloom_period": "夏季至初秋（6–9月），因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "肥沃、湿润、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒，怕夏季干热（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花，控制根茎蔓延（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "有机肥，生长期薄肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "美国薄荷常寓意“安慰、勇气与治愈”；因其芳香和药用传统，文化含义因地区而异。",
+    "intro": "美国薄荷是唇形科美国薄荷属多年生草本，原产北美，花序由红色或粉色唇形花组成，具芳香，是蜜源、香草和花境植物。它喜阳光充足至半阴、湿润和肥沃的土壤，耐寒，但怕夏季干热和积水。花后剪残花可延长花期，叶片可泡茶，但需注意个体过敏。",
+    "category_tags": [
+      "观赏",
+      "香料"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Monarda didyma（Scarlet Beebalm）",
+        "url": "https://www.inaturalist.org/taxa/52735"
+      },
+      {
+        "title": "Wikipedia：Monarda didyma",
+        "url": "https://en.wikipedia.org/wiki/Monarda_didyma"
+      }
+    ],
+    "image": "oxford_091.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_03050.jpg (label_index 91); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_092",
+    "label_index": 92,
+    "name_en": "ball moss",
+    "name_zh": "球苔铁兰",
+    "scientific_name": "Tillandsia recurvata",
+    "aliases": [
+      "苔藓球",
+      "球状空气凤梨"
+    ],
+    "family": "凤梨科（Bromeliaceae）",
+    "genus": "铁兰属（Tillandsia）",
+    "bloom_period": "春季至夏季（4–7月），因地区与气候而异",
+    "care": {
+      "light": "明亮散射光（通用建议，因品种与栽培环境而异）",
+      "water": "喷雾或浸泡后充分通风（通用建议，因品种与栽培环境而异）",
+      "soil": "无需土壤，可附生（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖，忌霜冻（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花和枯叶（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "稀薄液肥，忌浓肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "空气凤梨常象征“坚韧、独立与自由”；球苔铁兰的具体花语不固定，因地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "球苔铁兰是凤梨科铁兰属附生草本，原产美洲热带和亚热带，植株形成球形团簇，叶细，花小，靠空气和雨水中的水分、养分生活，是空气凤梨的一种。它喜明亮散射光、通风和湿润环境，无需土壤，忌积水烂心。可固定在树皮、石块上，定期喷雾，冬季防冻。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Tillandsia recurvata（ballmoss）",
+        "url": "https://www.inaturalist.org/taxa/84002"
+      },
+      {
+        "title": "Wikipedia：Tillandsia recurvata",
+        "url": "https://en.wikipedia.org/wiki/Tillandsia_recurvata"
+      }
+    ],
+    "image": "oxford_092.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_06038.jpg (label_index 92); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "英文 ball moss 指本种；部分地区将其视为附生害草，且可能被归入 Wallisia 属。"
+  },
+  {
+    "id": "oxford_093",
+    "label_index": 93,
+    "name_en": "foxglove",
+    "name_zh": "毛地黄",
+    "scientific_name": "Digitalis purpurea",
+    "aliases": [
+      "洋地黄",
+      "指顶花"
+    ],
+    "family": "车前科（Plantaginaceae）",
+    "genus": "毛地黄属（Digitalis）",
+    "bloom_period": "夏季（6–8月），因地区与气候而异",
+    "care": {
+      "light": "半阴至全日照（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒，怕夏季干热（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除花葶（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，忌高氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "毛地黄在西方常象征“欺骗、不诚实与秘密”，也因强心作用被赋予“拯救”的双重含义；因文化而异。",
+    "intro": "毛地黄是车前科毛地黄属二年生或短命多年生草本，原产欧洲，花葶高，花冠钟形，紫红、粉或白色，具斑点，夏季开放，是花境和粗放花园植物。它喜半阴至阳光充足、湿润和排水良好的土壤，耐寒，但怕夏季干热。全株含强心苷，剧毒，绝不可自行药用，需防止误食。",
+    "category_tags": [
+      "观赏",
+      "药用"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Digitalis purpurea（purple foxglove）",
+        "url": "https://www.inaturalist.org/taxa/53983"
+      },
+      {
+        "title": "Wikipedia：Digitalis purpurea",
+        "url": "https://en.wikipedia.org/wiki/Digitalis_purpurea"
+      }
+    ],
+    "image": "oxford_093.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_07389.jpg (label_index 93); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "全株剧毒，药用需严格专业控制。"
+  },
+  {
+    "id": "oxford_094",
+    "label_index": 94,
+    "name_en": "bougainvillea",
+    "name_zh": "三角梅",
+    "scientific_name": "Bougainvillea glabra",
+    "aliases": [
+      "叶子花",
+      "宝巾花",
+      "九重葛"
+    ],
+    "family": "紫茉莉科（Nyctaginaceae）",
+    "genus": "叶子花属（Bougainvillea）",
+    "bloom_period": "温暖地区全年，盛花期夏秋，因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱，控水有助开花（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜高温，不耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后剪枝，控制徒长（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，花前增磷钾（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "三角梅常象征“热情、坚韧与顽强”，也是许多热带城市的市花；因地区而异（花语属文化性信息，因地区与文化而异）。",
+    "intro": "三角梅是紫茉莉科叶子花属常绿攀援灌木，原产南美，苞片红、粉、紫或白色，真正的花小，苞片是主要观赏部分，是热带和亚热带地区常见藤本和盆栽。它喜阳光充足、高温和排水良好的土壤，耐旱，不耐寒。花后修剪可促分枝，水分胁迫有助于开花，忌积水。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Bougainvillea glabra（lesser bougainvillea）",
+        "url": "https://www.inaturalist.org/taxa/159346"
+      },
+      {
+        "title": "Wikipedia：Bougainvillea glabra",
+        "url": "https://en.wikipedia.org/wiki/Bougainvillea_glabra"
+      }
+    ],
+    "image": "oxford_094.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_07546.jpg (label_index 94); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_095",
+    "label_index": 95,
+    "name_en": "camellia",
+    "name_zh": "山茶",
+    "scientific_name": "Camellia japonica",
+    "aliases": [
+      "山茶花",
+      "茶花",
+      "日本山茶"
+    ],
+    "family": "山茶科（Theaceae）",
+    "genus": "山茶属（Camellia）",
+    "bloom_period": "冬季至春季（12月至翌年4月），因地区与气候而异",
+    "care": {
+      "light": "半阴（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "酸性、富含有机质（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温和，耐寒性因品种而异（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花和疏枝（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "酸性肥，忌碱性（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "山茶在东亚常象征“谦逊、理想与高洁”，山茶花也是日本文化中的传统象征；因文化地区而异。",
+    "intro": "山茶是山茶科山茶属常绿灌木或小乔木，原产中国、日本和朝鲜半岛，花红、粉或白色，冬春开放，是东亚传统名花和重要观赏植物。它喜半阴、温暖湿润和酸性土壤，耐寒性因品种而异，忌碱性土和积水。花后剪残花和疏枝，生长期需充足水分和通风。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Camellia japonica（Japanese camellia）",
+        "url": "https://www.inaturalist.org/taxa/83056"
+      },
+      {
+        "title": "Wikipedia：Camellia japonica",
+        "url": "https://en.wikipedia.org/wiki/Camellia_japonica"
+      }
+    ],
+    "image": "oxford_095.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_07630.jpg (label_index 95); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+  },
+  {
+    "id": "oxford_096",
+    "label_index": 96,
+    "name_en": "mallow",
+    "name_zh": "锦葵",
+    "scientific_name": "Malva spp.",
+    "aliases": [
+      "欧锦葵",
+      "钱葵"
+    ],
+    "family": "锦葵科（Malvaceae）",
+    "genus": "锦葵属（Malva）",
+    "bloom_period": "春季至秋季（4–9月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒耐旱（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花，控制自播（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "锦葵常象征“母性的温柔、慈善与拯救”；因文化地区而异。",
+    "intro": "锦葵是锦葵科锦葵属一年生、二年生或多年生草本，广布温带，花五瓣，粉、白或紫色，具深色脉纹，是路边、草地和花境常见植物。它喜阳光充足、排水良好的土壤，耐寒耐旱，适应性强。花后剪残花可延长花期，易自播。部分种类可作野菜和药用，但需专业辨识。",
+    "category_tags": [
+      "野生",
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Malva（Mallows）",
+        "url": "https://www.inaturalist.org/taxa/55978"
+      },
+      {
+        "title": "Wikipedia：Malva",
+        "url": "https://en.wikipedia.org/wiki/Malva"
+      }
+    ],
+    "image": "oxford_096.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_07710.jpg (label_index 96); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "类别 mallow 为泛称，可能涉及 Malva 或 Althaea officinalis；本表暂按锦葵属处理，需人工复核。"
+  },
+  {
+    "id": "oxford_097",
+    "label_index": 97,
+    "name_en": "mexican petunia",
+    "name_zh": "翠芦莉",
+    "scientific_name": "Ruellia simplex",
+    "aliases": [
+      "蓝花草",
+      "墨西哥牵牛"
+    ],
+    "family": "爵床科（Acanthaceae）",
+    "genus": "芦莉草属（Ruellia）",
+    "bloom_period": "春季至秋季（4–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照至半阴（通用建议，因品种与栽培环境而异）",
+      "water": "保持湿润，忌长期积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖，不耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "花后修剪，控制根茎蔓延（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "薄肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "翠芦莉常寓意“希望、优雅与浪漫”；因文化地区而异。",
+    "intro": "翠芦莉是爵床科芦莉草属多年生草本，原产墨西哥，花蓝紫色、漏斗形，花期长，是热带和亚热带花境、水边和盆栽植物。它喜阳光充足、温暖湿润和排水良好的土壤，耐湿但忌长期积水，不耐寒。花后修剪可促分枝，易通过根茎和种子扩散，在部分地区为入侵植物。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Ruellia simplex（Mexican Ruellia）",
+        "url": "https://www.inaturalist.org/taxa/126633"
+      },
+      {
+        "title": "Wikipedia：Ruellia simplex",
+        "url": "https://en.wikipedia.org/wiki/Ruellia_simplex"
+      }
+    ],
+    "image": "oxford_097.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_07771.jpg (label_index 97); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "部分热带地区视为入侵植物。"
+  },
+  {
+    "id": "oxford_098",
+    "label_index": 98,
+    "name_en": "bromelia",
+    "name_zh": "凤梨",
+    "scientific_name": "Bromelia spp.",
+    "aliases": [
+      "观赏凤梨",
+      "凤梨属植物"
+    ],
+    "family": "凤梨科（Bromeliaceae）",
+    "genus": "凤梨属（Bromelia）",
+    "bloom_period": "季节性开花，多在春夏，因地区与气候而异",
+    "care": {
+      "light": "明亮散射光（通用建议，因品种与栽培环境而异）",
+      "water": "叶心可储水，保持湿润但防腐烂（通用建议，因品种与栽培环境而异）",
+      "soil": "透气、排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "喜温暖高湿，忌寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花和老叶（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "稀薄液肥，忌浓肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "凤梨类常象征“热情、好客与财富”；因文化地区而异。",
+    "intro": "凤梨是凤梨科凤梨属多年生草本，原产南美，叶硬而有刺，花序艳丽，是观赏凤梨的一类，与我们食用的凤梨（Ananas comosus）不同属。它喜明亮散射光、温暖高湿和排水良好的基质，叶心可储水，但需防腐烂。栽培需保持空气湿度和通风，冬季防寒。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Bromelia",
+        "url": "https://www.inaturalist.org/taxa/141327"
+      },
+      {
+        "title": "Wikipedia：Bromelia",
+        "url": "https://en.wikipedia.org/wiki/Bromelia"
+      }
+    ],
+    "image": "oxford_098.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_07851.jpg (label_index 98); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "类别 bromelia 为属级，非食用凤梨 Ananas comosus；具体种需复核。"
+  },
+  {
+    "id": "oxford_099",
+    "label_index": 99,
+    "name_en": "blanket flower",
+    "name_zh": "天人菊",
+    "scientific_name": "Gaillardia × grandiflora",
+    "aliases": [
+      "大花天人菊",
+      "宿根天人菊"
+    ],
+    "family": "菊科（Asteraceae）",
+    "genus": "天人菊属（Gaillardia）",
+    "bloom_period": "夏季至秋季（6–10月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "耐旱，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒耐热（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥，忌高氮（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "天人菊常寓意“团结、同心与乐观”；因文化地区而异。",
+    "intro": "天人菊是菊科天人菊属园艺杂交类群，亲本来自北美，头状花序舌状花红、黄或双色，管状花紫褐色，花期长，是耐旱花坛和野花组合植物。它喜阳光充足、排水良好的土壤，耐旱耐热，怕积水。花后剪残花可延长花期，适应性强但寿命较短，常作短命多年生栽培。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Gaillardia × grandiflora（Hybrid Blanketflower）",
+        "url": "https://www.inaturalist.org/taxa/1291097"
+      },
+      {
+        "title": "Wikipedia：Gaillardia × grandiflora",
+        "url": "https://en.wikipedia.org/wiki/Gaillardia_×_grandiflora"
+      }
+    ],
+    "image": "oxford_099.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_07918.jpg (label_index 99); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "学名为园艺杂交种 Gaillardia × grandiflora。"
+  },
+  {
+    "id": "oxford_100",
+    "label_index": 100,
+    "name_en": "trumpet creeper",
+    "name_zh": "厚萼凌霄",
+    "scientific_name": "Campsis radicans",
+    "aliases": [
+      "美国凌霄",
+      "凌霄花"
+    ],
+    "family": "紫葳科（Bignoniaceae）",
+    "genus": "凌霄属（Campsis）",
+    "bloom_period": "夏季至秋季（6–9月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒（通用建议，因品种与栽培环境而异）",
+      "pruning": "重剪，控制蔓延（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "有机肥，生长期薄肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "凌霄花常象征“志向高远、慈母之爱与依附”；因文化地区而异。",
+    "intro": "厚萼凌霄是紫葳科凌霄属落叶藤本，原产北美，花橙红色、漏斗形，夏季开放，是棚架和墙面绿化植物。它喜阳光充足、温暖和排水良好的土壤，耐寒，但需要较大空间，根系和藤蔓扩张力强。花后剪除残花和过密枝，控制蔓延；全株有刺激性，需注意接触。",
+    "category_tags": [
+      "观赏"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Campsis radicans（American trumpet vine）",
+        "url": "https://www.inaturalist.org/taxa/75995"
+      },
+      {
+        "title": "Wikipedia：Campsis radicans",
+        "url": "https://en.wikipedia.org/wiki/Campsis_radicans"
+      }
+    ],
+    "image": "oxford_100.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_07963.jpg (label_index 100); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "与凌霄 Campsis grandiflora 不同；本种为厚萼凌霄。"
+  },
+  {
+    "id": "oxford_101",
+    "label_index": 101,
+    "name_en": "blackberry lily",
+    "name_zh": "射干",
+    "scientific_name": "Iris domestica",
+    "aliases": [
+      "乌扇",
+      "扁竹花",
+      "黑莓百合"
+    ],
+    "family": "鸢尾科（Iridaceae）",
+    "genus": "鸢尾属（Iris）",
+    "bloom_period": "夏季（6–8月），因地区与气候而异",
+    "care": {
+      "light": "全日照（通用建议，因品种与栽培环境而异）",
+      "water": "中等湿度，忌积水（通用建议，因品种与栽培环境而异）",
+      "soil": "排水良好（通用建议，因品种与栽培环境而异）",
+      "temperature": "耐寒耐旱（通用建议，因品种与栽培环境而异）",
+      "pruning": "剪除残花（通用建议，因品种与栽培环境而异）",
+      "fertilizer": "少肥（通用建议，因品种与栽培环境而异）"
+    },
+    "flower_language": "射干在东亚花语中常象征“坚韧、聪慧与守护”；因文化地区而异。",
+    "intro": "射干是鸢尾科鸢尾属多年生草本，原产东亚，花橙黄色具红色斑点，花被片六枚，夏季开放，花后蒴果开裂露出黑色种子，形似黑莓，英文称 blackberry lily。它喜阳光充足、排水良好的土壤，耐旱耐寒，适应性强。根茎可药用，但需专业指导；园林中可作花境和野趣植物。",
+    "category_tags": [
+      "观赏",
+      "药用"
+    ],
+    "sources": [
+      {
+        "title": "iNaturalist：Iris domestica（Blackberry Lily）",
+        "url": "https://www.inaturalist.org/taxa/204330"
+      },
+      {
+        "title": "Wikipedia：Iris domestica",
+        "url": "https://en.wikipedia.org/wiki/Iris_domestica"
+      }
+    ],
+    "image": "oxford_101.jpg",
+    "image_credit": "Oxford 102 Flowers; image image_08026.jpg (label_index 101); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror",
+    "notes": "旧学名 Belamcanda chinensis，现接受 Iris domestica；根茎药用需专业指导。"
+  }
+]

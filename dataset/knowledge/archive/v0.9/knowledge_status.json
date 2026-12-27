@@ -1,0 +1,829 @@
+{
+  "schema_version": "knowledge-status-v1",
+  "knowledge_version": "v0.9",
+  "generated_at": "2026-12-24",
+  "notes": "Candidate v0.9; no content-level verified entries. production_ready must be true and review_status must be verified before full profile display.",
+  "production_ready": false,
+  "entry_count": 102,
+  "verified_count": 0,
+  "pending_count": 102,
+  "high_risk_count": 33,
+  "entries": {
+    "0": {
+      "id": "oxford_000",
+      "label_index": 0,
+      "name_en": "pink primrose",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "1": {
+      "id": "oxford_001",
+      "label_index": 1,
+      "name_en": "hard-leaved pocket orchid",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "2": {
+      "id": "oxford_002",
+      "label_index": 2,
+      "name_en": "canterbury bells",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "3": {
+      "id": "oxford_003",
+      "label_index": 3,
+      "name_en": "sweet pea",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "4": {
+      "id": "oxford_004",
+      "label_index": 4,
+      "name_en": "english marigold",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "5": {
+      "id": "oxford_005",
+      "label_index": 5,
+      "name_en": "tiger lily",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "6": {
+      "id": "oxford_006",
+      "label_index": 6,
+      "name_en": "moon orchid",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "7": {
+      "id": "oxford_007",
+      "label_index": 7,
+      "name_en": "bird of paradise",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "8": {
+      "id": "oxford_008",
+      "label_index": 8,
+      "name_en": "monkshood",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "9": {
+      "id": "oxford_009",
+      "label_index": 9,
+      "name_en": "globe thistle",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "10": {
+      "id": "oxford_010",
+      "label_index": 10,
+      "name_en": "snapdragon",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "11": {
+      "id": "oxford_011",
+      "label_index": 11,
+      "name_en": "colt's foot",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "12": {
+      "id": "oxford_012",
+      "label_index": 12,
+      "name_en": "king protea",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "13": {
+      "id": "oxford_013",
+      "label_index": 13,
+      "name_en": "spear thistle",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "14": {
+      "id": "oxford_014",
+      "label_index": 14,
+      "name_en": "yellow iris",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "15": {
+      "id": "oxford_015",
+      "label_index": 15,
+      "name_en": "globe-flower",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "16": {
+      "id": "oxford_016",
+      "label_index": 16,
+      "name_en": "purple coneflower",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "17": {
+      "id": "oxford_017",
+      "label_index": 17,
+      "name_en": "peruvian lily",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "18": {
+      "id": "oxford_018",
+      "label_index": 18,
+      "name_en": "balloon flower",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "19": {
+      "id": "oxford_019",
+      "label_index": 19,
+      "name_en": "giant white arum lily",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "20": {
+      "id": "oxford_020",
+      "label_index": 20,
+      "name_en": "fire lily",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "21": {
+      "id": "oxford_021",
+      "label_index": 21,
+      "name_en": "pincushion flower",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "22": {
+      "id": "oxford_022",
+      "label_index": 22,
+      "name_en": "fritillary",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "23": {
+      "id": "oxford_023",
+      "label_index": 23,
+      "name_en": "red ginger",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "24": {
+      "id": "oxford_024",
+      "label_index": 24,
+      "name_en": "grape hyacinth",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "25": {
+      "id": "oxford_025",
+      "label_index": 25,
+      "name_en": "corn poppy",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "26": {
+      "id": "oxford_026",
+      "label_index": 26,
+      "name_en": "prince of wales feathers",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "27": {
+      "id": "oxford_027",
+      "label_index": 27,
+      "name_en": "stemless gentian",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "28": {
+      "id": "oxford_028",
+      "label_index": 28,
+      "name_en": "artichoke",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "29": {
+      "id": "oxford_029",
+      "label_index": 29,
+      "name_en": "sweet william",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "30": {
+      "id": "oxford_030",
+      "label_index": 30,
+      "name_en": "carnation",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "31": {
+      "id": "oxford_031",
+      "label_index": 31,
+      "name_en": "garden phlox",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "32": {
+      "id": "oxford_032",
+      "label_index": 32,
+      "name_en": "love in the mist",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "33": {
+      "id": "oxford_033",
+      "label_index": 33,
+      "name_en": "mexican aster",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "34": {
+      "id": "oxford_034",
+      "label_index": 34,
+      "name_en": "alpine sea holly",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "35": {
+      "id": "oxford_035",
+      "label_index": 35,
+      "name_en": "ruby-lipped cattleya",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "36": {
+      "id": "oxford_036",
+      "label_index": 36,
+      "name_en": "cape flower",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "37": {
+      "id": "oxford_037",
+      "label_index": 37,
+      "name_en": "great masterwort",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "38": {
+      "id": "oxford_038",
+      "label_index": 38,
+      "name_en": "siam tulip",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "39": {
+      "id": "oxford_039",
+      "label_index": 39,
+      "name_en": "lenten rose",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "40": {
+      "id": "oxford_040",
+      "label_index": 40,
+      "name_en": "barbeton daisy",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "41": {
+      "id": "oxford_041",
+      "label_index": 41,
+      "name_en": "daffodil",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "42": {
+      "id": "oxford_042",
+      "label_index": 42,
+      "name_en": "sword lily",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "43": {
+      "id": "oxford_043",
+      "label_index": 43,
+      "name_en": "poinsettia",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "44": {
+      "id": "oxford_044",
+      "label_index": 44,
+      "name_en": "bolero deep blue",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "45": {
+      "id": "oxford_045",
+      "label_index": 45,
+      "name_en": "wallflower",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "46": {
+      "id": "oxford_046",
+      "label_index": 46,
+      "name_en": "marigold",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "47": {
+      "id": "oxford_047",
+      "label_index": 47,
+      "name_en": "buttercup",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "48": {
+      "id": "oxford_048",
+      "label_index": 48,
+      "name_en": "oxeye daisy",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "49": {
+      "id": "oxford_049",
+      "label_index": 49,
+      "name_en": "common dandelion",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "50": {
+      "id": "oxford_050",
+      "label_index": 50,
+      "name_en": "petunia",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "51": {
+      "id": "oxford_051",
+      "label_index": 51,
+      "name_en": "wild pansy",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "52": {
+      "id": "oxford_052",
+      "label_index": 52,
+      "name_en": "primula",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "53": {
+      "id": "oxford_053",
+      "label_index": 53,
+      "name_en": "sunflower",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "54": {
+      "id": "oxford_054",
+      "label_index": 54,
+      "name_en": "pelargonium",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "55": {
+      "id": "oxford_055",
+      "label_index": 55,
+      "name_en": "bishop of llandaff",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "56": {
+      "id": "oxford_056",
+      "label_index": 56,
+      "name_en": "gaura",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "57": {
+      "id": "oxford_057",
+      "label_index": 57,
+      "name_en": "geranium",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "58": {
+      "id": "oxford_058",
+      "label_index": 58,
+      "name_en": "orange dahlia",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "59": {
+      "id": "oxford_059",
+      "label_index": 59,
+      "name_en": "pink-yellow dahlia?",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "60": {
+      "id": "oxford_060",
+      "label_index": 60,
+      "name_en": "cautleya spicata",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "61": {
+      "id": "oxford_061",
+      "label_index": 61,
+      "name_en": "japanese anemone",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "62": {
+      "id": "oxford_062",
+      "label_index": 62,
+      "name_en": "black-eyed susan",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "63": {
+      "id": "oxford_063",
+      "label_index": 63,
+      "name_en": "silverbush",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "64": {
+      "id": "oxford_064",
+      "label_index": 64,
+      "name_en": "californian poppy",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "65": {
+      "id": "oxford_065",
+      "label_index": 65,
+      "name_en": "osteospermum",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "66": {
+      "id": "oxford_066",
+      "label_index": 66,
+      "name_en": "spring crocus",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "67": {
+      "id": "oxford_067",
+      "label_index": 67,
+      "name_en": "bearded iris",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "68": {
+      "id": "oxford_068",
+      "label_index": 68,
+      "name_en": "windflower",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "69": {
+      "id": "oxford_069",
+      "label_index": 69,
+      "name_en": "tree poppy",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "70": {
+      "id": "oxford_070",
+      "label_index": 70,
+      "name_en": "gazania",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "71": {
+      "id": "oxford_071",
+      "label_index": 71,
+      "name_en": "azalea",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "72": {
+      "id": "oxford_072",
+      "label_index": 72,
+      "name_en": "water lily",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "73": {
+      "id": "oxford_073",
+      "label_index": 73,
+      "name_en": "rose",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "74": {
+      "id": "oxford_074",
+      "label_index": 74,
+      "name_en": "thorn apple",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "75": {
+      "id": "oxford_075",
+      "label_index": 75,
+      "name_en": "morning glory",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "76": {
+      "id": "oxford_076",
+      "label_index": 76,
+      "name_en": "passion flower",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "77": {
+      "id": "oxford_077",
+      "label_index": 77,
+      "name_en": "lotus",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "78": {
+      "id": "oxford_078",
+      "label_index": 78,
+      "name_en": "toad lily",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "79": {
+      "id": "oxford_079",
+      "label_index": 79,
+      "name_en": "anthurium",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "80": {
+      "id": "oxford_080",
+      "label_index": 80,
+      "name_en": "frangipani",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "81": {
+      "id": "oxford_081",
+      "label_index": 81,
+      "name_en": "clematis",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "82": {
+      "id": "oxford_082",
+      "label_index": 82,
+      "name_en": "hibiscus",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "83": {
+      "id": "oxford_083",
+      "label_index": 83,
+      "name_en": "columbine",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "84": {
+      "id": "oxford_084",
+      "label_index": 84,
+      "name_en": "desert-rose",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "85": {
+      "id": "oxford_085",
+      "label_index": 85,
+      "name_en": "tree mallow",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "86": {
+      "id": "oxford_086",
+      "label_index": 86,
+      "name_en": "magnolia",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "87": {
+      "id": "oxford_087",
+      "label_index": 87,
+      "name_en": "cyclamen",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "88": {
+      "id": "oxford_088",
+      "label_index": 88,
+      "name_en": "watercress",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "89": {
+      "id": "oxford_089",
+      "label_index": 89,
+      "name_en": "canna lily",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "90": {
+      "id": "oxford_090",
+      "label_index": 90,
+      "name_en": "hippeastrum",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "91": {
+      "id": "oxford_091",
+      "label_index": 91,
+      "name_en": "bee balm",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "92": {
+      "id": "oxford_092",
+      "label_index": 92,
+      "name_en": "ball moss",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "93": {
+      "id": "oxford_093",
+      "label_index": 93,
+      "name_en": "foxglove",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    },
+    "94": {
+      "id": "oxford_094",
+      "label_index": 94,
+      "name_en": "bougainvillea",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "95": {
+      "id": "oxford_095",
+      "label_index": 95,
+      "name_en": "camellia",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "96": {
+      "id": "oxford_096",
+      "label_index": 96,
+      "name_en": "mallow",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "97": {
+      "id": "oxford_097",
+      "label_index": 97,
+      "name_en": "mexican petunia",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "98": {
+      "id": "oxford_098",
+      "label_index": 98,
+      "name_en": "bromelia",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "99": {
+      "id": "oxford_099",
+      "label_index": 99,
+      "name_en": "blanket flower",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "100": {
+      "id": "oxford_100",
+      "label_index": 100,
+      "name_en": "trumpet creeper",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "normal"
+    },
+    "101": {
+      "id": "oxford_101",
+      "label_index": 101,
+      "name_en": "blackberry lily",
+      "review_status": "pending",
+      "production_ready": false,
+      "risk_level": "high"
+    }
+  }
+}

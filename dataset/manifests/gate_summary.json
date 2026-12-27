@@ -1,0 +1,39 @@
+{
+  "total": 11191,
+  "label_counts": {
+    "1": 9091,
+    "0": 2100
+  },
+  "split_counts": {
+    "test": 6609,
+    "train": 3136,
+    "val": 1446
+  },
+  "domain_counts": {
+    "real": 10662,
+    "art": 348,
+    "document": 108,
+    "arrangement": 28,
+    "cut": 23,
+    "artificial": 22
+  },
+  "source_counts": {
+    "Oxford 102 (Zenodo mirror)": 8185,
+    "Open Images V7 validation": 2706,
+    "Open Images V7 validation (art extra)": 300
+  },
+  "duplicates_removed": 0,
+  "cross_tab_split_label": {
+    "0": {
+      "test": 308,
+      "train": 1499,
+      "val": 293
+    },
+    "1": {
+      "test": 6301,
+      "train": 1637,
+      "val": 1153
+    }
+  },
+  "manifest": "data\\manifests\\gate.csv"
+}

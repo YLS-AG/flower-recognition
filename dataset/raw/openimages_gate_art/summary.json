@@ -1,0 +1,10 @@
+{
+  "rows": 300,
+  "downloaded": 300,
+  "split_counts": {
+    "train": 218,
+    "val": 41,
+    "test": 41
+  },
+  "manifest": "data\\raw\\openimages_gate_art\\manifest.csv"
+}

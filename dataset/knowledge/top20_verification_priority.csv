@@ -1,0 +1,21 @@
+﻿priority_rank,id,label_index,name_zh,name_en,frequency,demo_weight,demo_note,priority_score,risk_level,review_status,production_ready,draft_ready
+1,oxford_076,76,西番莲,passion flower,229,1.0,识别成功示例 Top1；不确定示例 Top1,1.0,normal,pending,False,True
+2,oxford_088,88,水田芥,watercress,146,1.0,高风险隐藏示例 Top1,0.7463,high,pending,False,True
+3,oxford_073,73,月季,rose,116,0.9,识别成功示例 Top3,0.6246,normal,pending,False,True
+4,oxford_081,81,铁线莲,clematis,84,0.9,图鉴用图测试 Top2,0.5268,normal,pending,False,True
+5,oxford_045,45,桂竹香,wallflower,172,0.0,,0.5258,high,pending,False,True
+6,oxford_050,50,碧冬茄,petunia,170,0.0,,0.5197,normal,pending,False,True
+7,oxford_072,72,睡莲,water lily,164,0.0,,0.5013,normal,pending,False,True
+8,oxford_080,80,鸡蛋花,frangipani,143,0.0,,0.4371,normal,pending,False,True
+9,oxford_093,93,毛地黄,foxglove,139,0.0,,0.4249,high,pending,False,True
+10,oxford_098,98,凤梨,bromelia,44,0.9,图鉴用图测试 Top3,0.4045,normal,pending,False,True
+11,oxford_087,87,仙客来,cyclamen,128,0.0,,0.3913,normal,pending,False,True
+12,oxford_077,77,荷花,lotus,112,0.0,,0.3424,normal,pending,False,True
+13,oxford_006,6,蝴蝶兰,moon orchid,21,0.9,识别成功示例 Top3；高风险示例参考,0.3342,high,pending,False,True
+14,oxford_040,40,非洲菊,barbeton daisy,107,0.0,,0.3271,normal,pending,False,True
+15,oxford_082,82,朱槿,hibiscus,98,0.0,,0.2996,high,pending,False,True
+16,oxford_074,74,曼陀罗,thorn apple,96,0.0,,0.2934,normal,pending,False,True
+17,oxford_094,94,三角梅,bougainvillea,95,0.0,,0.2904,normal,pending,False,True
+18,oxford_036,36,鲍氏尼润,cape flower,92,0.0,,0.2812,high,pending,False,True
+19,oxford_057,57,老鹳草,geranium,92,0.0,,0.2812,high,pending,False,True
+20,oxford_042,42,唐菖蒲,sword lily,90,0.0,,0.2751,high,pending,False,True

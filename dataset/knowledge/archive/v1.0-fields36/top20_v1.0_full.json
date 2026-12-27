@@ -1,0 +1,5433 @@
+{
+  "schema_version": "1.0",
+  "knowledge_version": "v1.0",
+  "field_schema_revision": "fields36-2026-12-24",
+  "field_count": 36,
+  "core_field_count": 26,
+  "note": "Fields 1-4 groups = 26 core fields; culture/intro + image = 10 additional fields. All 35 listed leaf items and intro are included.",
+  "items": [
+    {
+      "priority_rank": 1,
+      "id": "oxford_076",
+      "label_index": 76,
+      "review_status": "pending",
+      "risk_level": "normal",
+      "fields": {
+        "name_zh": "西番莲",
+        "name_en": "passion flower",
+        "scientific_name": "Passiflora caerulea",
+        "aliases": [
+          "蓝花西番莲",
+          "时计草"
+        ],
+        "family": "西番莲科（Passifloraceae）",
+        "genus": "西番莲属（Passiflora）",
+        "origin": "南美洲热带",
+        "plant_type": "常绿藤本",
+        "height_spread": "藤本，蔓长与冠幅资料待补",
+        "flower_diameter": "花大，具体花径资料待补",
+        "flower_color": "白色花瓣，蓝紫色副花冠",
+        "leaf_shape": "掌状深裂，革质",
+        "bloom_period": "夏季至秋季（6–9月），因地区与气候而异",
+        "fruit_period": "果期资料待补",
+        "light": "全日照",
+        "temperature": "喜温暖，耐轻霜",
+        "water": "保持湿润，忌积水",
+        "soil": "排水良好",
+        "hardiness": "耐轻霜，具体耐寒区资料待补",
+        "growth_speed": "生长迅速，具体速度资料待补",
+        "watering": "保持湿润，忌积水",
+        "fertilizing": "生长期有机肥",
+        "pruning": "剪除过密枝，控制蔓延",
+        "overwintering": "冬季防霜冻，盆栽可移入避寒处",
+        "common_pests_diseases": "资料待补",
+        "propagation": "扦插或播种，具体方法待核验",
+        "flower_language": "西番莲在西方常象征“受难、信仰与热情”，其结构被传教士用于宗教解说；因文化地区而异。",
+        "symbolism": "受难、信仰与热情",
+        "uses": "庭园攀援观赏；部分种类果实可食，需专业确认",
+        "similar_flowers": "蓝花西番莲、大果西番莲",
+        "identification_points": "花被片与副花冠结构独特，藤本攀援",
+        "fun_fact": "其花部结构曾被传教士用于受难叙事",
+        "intro": "西番莲是西番莲科西番莲属常绿藤本，原产南美，花结构奇特，白色花瓣与蓝紫色副花冠，中央雌雄蕊突出，是热带和亚热带庭园攀援植物。它喜阳光充足、温暖和排水良好的土壤，耐轻霜，忌积水。部分种类的果实可食，但本种的果实通常味淡；需支架和适当修剪。",
+        "main_image": "/gallery/images/oxford_076.jpg",
+        "gallery": [
+          "/gallery/gallery/oxford_076_2.jpg",
+          "/gallery/gallery/oxford_076_3.jpg"
+        ],
+        "image_source_license": "Oxford 102 Flowers; image image_00116.jpg (label_index 76); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+      },
+      "field_meta": {
+        "name_zh": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "name_en": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "scientific_name": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "aliases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "family": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "genus": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "origin": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "plant_type": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "height_spread": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_diameter": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_color": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "leaf_shape": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "bloom_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "fruit_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "light": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "temperature": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "water": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "soil": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "hardiness": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "growth_speed": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "watering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "fertilizing": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "pruning": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "overwintering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "common_pests_diseases": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "propagation": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "flower_language": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "symbolism": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "uses": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "similar_flowers": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "identification_points": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "fun_fact": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "intro": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "main_image": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "gallery": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "image_source_license": {
+          "checked": true,
+          "source": "Oxford 102 Flowers；CC BY 4.0",
+          "kind": "mechanical",
+          "group": "image"
+        }
+      },
+      "content_stage": "draft_ready",
+      "source_note": "公开园艺资料整理，待人工复核"
+    },
+    {
+      "priority_rank": 2,
+      "id": "oxford_088",
+      "label_index": 88,
+      "review_status": "pending",
+      "risk_level": "high",
+      "fields": {
+        "name_zh": "水田芥",
+        "name_en": "watercress",
+        "scientific_name": "Nasturtium officinale",
+        "aliases": [
+          "豆瓣菜",
+          "西洋菜"
+        ],
+        "family": "十字花科（Brassicaceae）",
+        "genus": "豆瓣菜属（Nasturtium）",
+        "origin": "地中海至中亚",
+        "plant_type": "多年生水生草本",
+        "height_spread": "水生草本，株高/冠幅资料待补",
+        "flower_diameter": "花小，具体花径资料待补",
+        "flower_color": "白色",
+        "leaf_shape": "羽状复叶，小叶圆形至卵形",
+        "bloom_period": "春季至夏季（5–8月），因地区与气候而异",
+        "fruit_period": "果期资料待补",
+        "light": "半阴",
+        "temperature": "喜凉爽，怕高温",
+        "water": "浅水或湿润，需清洁流动水",
+        "soil": "肥沃、保水的基质",
+        "hardiness": "喜凉爽，具体耐寒性资料待补",
+        "growth_speed": "生长快，具体速度资料待补",
+        "watering": "浅水或湿润，需清洁流动水",
+        "fertilizing": "适量氮肥，避免水体污染",
+        "pruning": "剪除老茎，及时采收",
+        "overwintering": "冬季防冻，保持清洁水源",
+        "common_pests_diseases": "资料待补",
+        "propagation": "茎段扦插或播种",
+        "flower_language": "豆瓣菜在西方常象征“健康、清新与活力”；因地区而异（花语属文化性信息，因地区与文化而异）。",
+        "symbolism": "健康、清新与活力",
+        "uses": "嫩茎叶可食，需清洁水源；湿地/水生观叶",
+        "similar_flowers": "豆瓣菜、旱金莲（非同属，易混）",
+        "identification_points": "水生，羽状复叶，白色小花，辛辣",
+        "fun_fact": "英文 watercress 与旱金莲 Tropaeolum 常被误混",
+        "intro": "水田芥是十字花科豆瓣菜属多年生水生草本，英文称 watercress，嫩茎叶可食。它喜凉爽、流动浅水和半阴环境，不耐热；全株含芥子油苷，野生来源可能受污染。注意它不是旱金莲 Tropaeolum majus。",
+        "main_image": "/gallery/images/oxford_088.jpg",
+        "gallery": [
+          "/gallery/gallery/oxford_088_2.jpg",
+          "/gallery/gallery/oxford_088_3.jpg"
+        ],
+        "image_source_license": "Oxford 102 Flowers; image image_00737.jpg (label_index 88); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+      },
+      "field_meta": {
+        "name_zh": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "name_en": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "scientific_name": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "aliases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "family": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "genus": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "origin": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "plant_type": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "height_spread": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_diameter": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_color": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "leaf_shape": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "bloom_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "fruit_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "light": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "temperature": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "water": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "soil": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "hardiness": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "growth_speed": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "watering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "fertilizing": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "pruning": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "overwintering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "common_pests_diseases": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "propagation": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "flower_language": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "symbolism": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "uses": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "similar_flowers": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "identification_points": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "fun_fact": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "intro": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "main_image": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "gallery": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "image_source_license": {
+          "checked": true,
+          "source": "Oxford 102 Flowers；CC BY 4.0",
+          "kind": "mechanical",
+          "group": "image"
+        }
+      },
+      "content_stage": "draft_ready",
+      "source_note": "公开园艺资料整理，待人工复核"
+    },
+    {
+      "priority_rank": 3,
+      "id": "oxford_073",
+      "label_index": 73,
+      "review_status": "pending",
+      "risk_level": "normal",
+      "fields": {
+        "name_zh": "月季",
+        "name_en": "rose",
+        "scientific_name": "Rosa spp. (garden hybrids)",
+        "aliases": [
+          "玫瑰",
+          "蔷薇"
+        ],
+        "family": "蔷薇科（Rosaceae）",
+        "genus": "蔷薇属（Rosa）",
+        "origin": "亚洲温带，现代园艺品种全球栽培",
+        "plant_type": "灌木或藤本",
+        "height_spread": "株高/冠幅因品种差异大，资料待补",
+        "flower_diameter": "花径因品种差异大，资料待补",
+        "flower_color": "红、粉、白、黄等",
+        "leaf_shape": "羽状复叶，小叶边缘有锯齿",
+        "bloom_period": "春季至秋季（4–10月），因地区与气候而异",
+        "fruit_period": "果期资料待补（蔷薇果）",
+        "light": "全日照",
+        "temperature": "耐寒性因品种而异",
+        "water": "保持湿润，忌根际积水",
+        "soil": "肥沃、疏松、排水良好",
+        "hardiness": "耐寒性因品种而异",
+        "growth_speed": "中等至快速，具体待核验",
+        "watering": "保持湿润，忌根际积水",
+        "fertilizing": "有机基肥，生长期薄肥",
+        "pruning": "冬季重剪，花后剪残花",
+        "overwintering": "冬季重剪；寒冷地区需防寒",
+        "common_pests_diseases": "黑斑病、白粉病、蚜虫（常见）",
+        "propagation": "扦插、嫁接",
+        "flower_language": "月季/玫瑰常象征“爱情、美丽与承诺”，不同颜色含义不同；因文化和地区而异。",
+        "symbolism": "爱情、美丽与承诺",
+        "uses": "切花、花坛、庭院",
+        "similar_flowers": "蔷薇、玫瑰（园艺上常混称）",
+        "identification_points": "羽状复叶、皮刺、花型丰富",
+        "fun_fact": "园艺上的 rose 常指杂交月季类群",
+        "intro": "月季是蔷薇科蔷薇属灌木或藤本，园艺上“rose”常指杂交月季类群，花型花色极为丰富，是切花、花坛和花园的核心花卉。它喜阳光充足、排水良好和肥沃的土壤，耐寒性因品种而异，需定期修剪和防病虫。生长期需充足水分，但忌根际积水。",
+        "main_image": "/gallery/images/oxford_073.jpg",
+        "gallery": [
+          "/gallery/gallery/oxford_073_2.jpg",
+          "/gallery/gallery/oxford_073_3.jpg"
+        ],
+        "image_source_license": "Oxford 102 Flowers; image image_01304.jpg (label_index 73); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+      },
+      "field_meta": {
+        "name_zh": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "name_en": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "scientific_name": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "aliases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "family": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "genus": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "origin": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "plant_type": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "height_spread": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_diameter": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_color": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "leaf_shape": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "bloom_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "fruit_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "light": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "temperature": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "water": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "soil": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "hardiness": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "growth_speed": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "watering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "fertilizing": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "pruning": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "overwintering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "common_pests_diseases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "propagation": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "flower_language": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "symbolism": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "uses": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "similar_flowers": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "identification_points": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "fun_fact": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "intro": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "main_image": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "gallery": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "image_source_license": {
+          "checked": true,
+          "source": "Oxford 102 Flowers；CC BY 4.0",
+          "kind": "mechanical",
+          "group": "image"
+        }
+      },
+      "content_stage": "draft_ready",
+      "source_note": "公开园艺资料整理，待人工复核"
+    },
+    {
+      "priority_rank": 4,
+      "id": "oxford_081",
+      "label_index": 81,
+      "review_status": "pending",
+      "risk_level": "normal",
+      "fields": {
+        "name_zh": "铁线莲",
+        "name_en": "clematis",
+        "scientific_name": "Clematis spp.",
+        "aliases": [
+          "小木通",
+          "威灵仙"
+        ],
+        "family": "毛茛科（Ranunculaceae）",
+        "genus": "铁线莲属（Clematis）",
+        "origin": "北温带",
+        "plant_type": "多年生藤本",
+        "height_spread": "藤本，蔓长资料待补",
+        "flower_diameter": "花径因品种差异大，资料待补",
+        "flower_color": "白、粉、紫、蓝等",
+        "leaf_shape": "对生复叶，叶柄攀援",
+        "bloom_period": "春季至秋季（4–9月），因地区与气候而异",
+        "fruit_period": "果期资料待补",
+        "light": "全日照至半阴，根部遮阴",
+        "temperature": "喜凉爽，耐寒性因品种而异",
+        "water": "保持湿润，忌积水",
+        "soil": "肥沃、排水良好",
+        "hardiness": "耐寒性因品种而异",
+        "growth_speed": "中等，具体待核验",
+        "watering": "保持湿润，忌积水",
+        "fertilizing": "有机肥，生长期薄肥",
+        "pruning": "按类群在花后或冬末修剪",
+        "overwintering": "多数品种耐寒；根部需覆盖",
+        "common_pests_diseases": "白粉病、枯萎病（常见）",
+        "propagation": "扦插、压条",
+        "flower_language": "铁线莲常寓意“精神之美、高洁与坚韧”；不同花色和地区含义不同（花语属文化性信息，因地区与文化而异）。",
+        "symbolism": "精神之美、高洁与坚韧",
+        "uses": "垂直绿化、花架、切花",
+        "similar_flowers": "威灵仙、小木通（同属近缘）",
+        "identification_points": "藤本、对生叶、花被片瓣化",
+        "fun_fact": "不同类群修剪方式不同，是栽培关键",
+        "intro": "铁线莲是毛茛科铁线莲属多年生藤本，广布北温带，花形多样，色彩丰富，是庭院垂直绿化和切花的重要植物。它喜阳光充足至半阴、凉爽和排水良好的土壤，根部喜阴、上部喜光。不同品种修剪方式不同，需按类群在花后或冬末修剪，忌积水和高温闷热。",
+        "main_image": "/gallery/images/oxford_081.jpg",
+        "gallery": [
+          "/gallery/gallery/oxford_081_2.jpg",
+          "/gallery/gallery/oxford_081_3.jpg"
+        ],
+        "image_source_license": "Oxford 102 Flowers; image image_01602.jpg (label_index 81); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+      },
+      "field_meta": {
+        "name_zh": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "name_en": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "scientific_name": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "aliases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "family": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "genus": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "origin": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "plant_type": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "height_spread": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_diameter": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_color": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "leaf_shape": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "bloom_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "fruit_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "light": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "temperature": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "water": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "soil": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "hardiness": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "growth_speed": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "watering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "fertilizing": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "pruning": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "overwintering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "common_pests_diseases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "propagation": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "flower_language": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "symbolism": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "uses": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "similar_flowers": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "identification_points": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "fun_fact": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "intro": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "main_image": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "gallery": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "image_source_license": {
+          "checked": true,
+          "source": "Oxford 102 Flowers；CC BY 4.0",
+          "kind": "mechanical",
+          "group": "image"
+        }
+      },
+      "content_stage": "draft_ready",
+      "source_note": "公开园艺资料整理，待人工复核"
+    },
+    {
+      "priority_rank": 5,
+      "id": "oxford_045",
+      "label_index": 45,
+      "review_status": "pending",
+      "risk_level": "high",
+      "fields": {
+        "name_zh": "桂竹香",
+        "name_en": "wallflower",
+        "scientific_name": "Erysimum × cheiri",
+        "aliases": [
+          "黄紫罗兰",
+          "糖芥"
+        ],
+        "family": "十字花科（Brassicaceae）",
+        "genus": "糖芥属（Erysimum）",
+        "origin": "南欧",
+        "plant_type": "多年生或二年生草本",
+        "height_spread": "资料待补",
+        "flower_diameter": "资料待补",
+        "flower_color": "黄、橙黄、红褐",
+        "leaf_shape": "披针形至线形，互生",
+        "bloom_period": "春季（3–5月），因地区与气候而异",
+        "fruit_period": "长角果，果期资料待补",
+        "light": "全日照",
+        "temperature": "耐寒，怕湿热",
+        "water": "中等湿度，忌积水",
+        "soil": "排水良好、微碱性",
+        "hardiness": "耐寒，怕湿热",
+        "growth_speed": "资料待补",
+        "watering": "中等湿度，忌积水",
+        "fertilizing": "少肥，忌高氮",
+        "pruning": "花后剪除残花，促发侧枝",
+        "overwintering": "耐寒，冬季防积水",
+        "common_pests_diseases": "资料待补",
+        "propagation": "播种、扦插",
+        "flower_language": "桂竹香在西方花语中常象征“忠诚、纯洁与满足”；因地区而异（花语属文化性信息，因地区与文化而异）。",
+        "symbolism": "忠诚、纯洁与满足",
+        "uses": "花境、岩石园、切花",
+        "similar_flowers": "糖芥属其他种、紫罗兰",
+        "identification_points": "十字花科四瓣花，芳香，花色丰富",
+        "fun_fact": "属名 Erysimum，旧归桂竹香属",
+        "intro": "桂竹香是十字花科糖芥属（旧归桂竹香属）多年生或二年生草本，原产南欧，花黄色、橙黄或红褐色，芳香，春季开放，常见于墙垣和岩石园。它喜阳光充足、排水良好和微碱性土壤，耐寒但怕湿热。花后剪残花可延长花期，栽培需注意排涝。",
+        "main_image": "/gallery/images/oxford_045.jpg",
+        "gallery": [
+          "/gallery/gallery/oxford_045_2.jpg",
+          "/gallery/gallery/oxford_045_3.jpg"
+        ],
+        "image_source_license": "Oxford 102 Flowers; image image_00986.jpg (label_index 45); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+      },
+      "field_meta": {
+        "name_zh": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "name_en": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "scientific_name": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "aliases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "family": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "genus": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "origin": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "plant_type": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "height_spread": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_diameter": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_color": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "leaf_shape": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "bloom_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "fruit_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "light": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "temperature": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "water": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "soil": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "hardiness": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "growth_speed": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "watering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "fertilizing": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "pruning": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "overwintering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "common_pests_diseases": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "propagation": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "flower_language": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "symbolism": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "uses": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "similar_flowers": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "identification_points": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "fun_fact": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "intro": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "main_image": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "gallery": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "image_source_license": {
+          "checked": true,
+          "source": "Oxford 102 Flowers；CC BY 4.0",
+          "kind": "mechanical",
+          "group": "image"
+        }
+      },
+      "content_stage": "draft_ready",
+      "source_note": "公开园艺资料整理，待人工复核"
+    },
+    {
+      "priority_rank": 6,
+      "id": "oxford_050",
+      "label_index": 50,
+      "review_status": "pending",
+      "risk_level": "normal",
+      "fields": {
+        "name_zh": "碧冬茄",
+        "name_en": "petunia",
+        "scientific_name": "Petunia × atkinsiana",
+        "aliases": [
+          "矮牵牛",
+          "喇叭花"
+        ],
+        "family": "茄科（Solanaceae）",
+        "genus": "碧冬茄属（Petunia）",
+        "origin": "南美（园艺杂交种）",
+        "plant_type": "多年生草本，常作一年生栽培",
+        "height_spread": "资料待补",
+        "flower_diameter": "资料待补",
+        "flower_color": "白、粉、紫、红等",
+        "leaf_shape": "卵形至椭圆形，被毛",
+        "bloom_period": "春季至秋季（4–10月），因地区与气候而异",
+        "fruit_period": "蒴果，果期资料待补",
+        "light": "全日照",
+        "temperature": "喜温暖，不耐寒",
+        "water": "保持湿润，忌积水",
+        "soil": "排水良好、疏松",
+        "hardiness": "不耐寒",
+        "growth_speed": "快速",
+        "watering": "保持湿润，忌积水",
+        "fertilizing": "薄肥勤施，花前增磷钾",
+        "pruning": "摘除残花，修剪促分枝",
+        "overwintering": "温暖地区可越冬，寒冷地区保护",
+        "common_pests_diseases": "蚜虫、白粉病（常见）",
+        "propagation": "播种、扦插",
+        "flower_language": "碧冬茄常寓意“安心、安全与与你同心”；因欧洲花语传统和地区而异（花语属文化性信息，因地区与文化而异）。",
+        "symbolism": "安心、安全、与你同心",
+        "uses": "花坛、吊盆、阳台",
+        "similar_flowers": "矮牵牛、百万小铃（近缘园艺类群）",
+        "identification_points": "漏斗形花冠，五裂，叶被毛",
+        "fun_fact": "矮牵牛是常见园艺俗称",
+        "intro": "碧冬茄是茄科碧冬茄属园艺杂交种，亲本来自南美，花冠漏斗形，色彩极丰富，是花坛、悬挂盆和阳台常用花卉。它喜阳光充足、温暖和排水良好的土壤，生长期需充足水分和肥料，不耐寒，怕积水。花后摘残花和修剪可促进分枝和持续开花。",
+        "main_image": "/gallery/images/oxford_050.jpg",
+        "gallery": [
+          "/gallery/gallery/oxford_050_2.jpg",
+          "/gallery/gallery/oxford_050_3.jpg"
+        ],
+        "image_source_license": "Oxford 102 Flowers; image image_03935.jpg (label_index 50); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+      },
+      "field_meta": {
+        "name_zh": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "name_en": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "scientific_name": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "aliases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "family": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "genus": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "origin": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "plant_type": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "height_spread": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_diameter": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_color": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "leaf_shape": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "bloom_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "fruit_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "light": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "temperature": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "water": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "soil": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "hardiness": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "growth_speed": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "watering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "fertilizing": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "pruning": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "overwintering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "common_pests_diseases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "propagation": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "flower_language": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "symbolism": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "uses": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "similar_flowers": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "identification_points": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "fun_fact": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "intro": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "main_image": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "gallery": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "image_source_license": {
+          "checked": true,
+          "source": "Oxford 102 Flowers；CC BY 4.0",
+          "kind": "mechanical",
+          "group": "image"
+        }
+      },
+      "content_stage": "draft_ready",
+      "source_note": "公开园艺资料整理，待人工复核"
+    },
+    {
+      "priority_rank": 7,
+      "id": "oxford_072",
+      "label_index": 72,
+      "review_status": "pending",
+      "risk_level": "normal",
+      "fields": {
+        "name_zh": "睡莲",
+        "name_en": "water lily",
+        "scientific_name": "Nymphaea spp.",
+        "aliases": [
+          "子午莲",
+          "水百合"
+        ],
+        "family": "睡莲科（Nymphaeaceae）",
+        "genus": "睡莲属（Nymphaea）",
+        "origin": "世界广布",
+        "plant_type": "多年生水生草本",
+        "height_spread": "浮叶水生，株高/冠幅资料待补",
+        "flower_diameter": "花径因种类差异大，资料待补",
+        "flower_color": "白、粉、黄、蓝等",
+        "leaf_shape": "圆形或卵形浮叶，基部缺口",
+        "bloom_period": "春季至秋季（5–10月），因地区与气候而异",
+        "fruit_period": "浆果，果期资料待补",
+        "light": "全日照",
+        "temperature": "耐寒性因种类而异",
+        "water": "静水，保持水深稳定",
+        "soil": "肥沃底泥",
+        "hardiness": "耐寒性因种类而异",
+        "growth_speed": "中等",
+        "watering": "静水，保持水深稳定",
+        "fertilizing": "底肥，生长期薄肥",
+        "pruning": "剪除残花和老叶，定期分株",
+        "overwintering": "耐寒种可水下越冬；热带种需保温",
+        "common_pests_diseases": "藻类、蚜虫（常见）",
+        "propagation": "分株、播种",
+        "flower_language": "睡莲常寓意“纯洁、宁静与洁净”，在佛教和古埃及文化中也有象征意义；因文化地区而异。",
+        "symbolism": "纯洁、宁静与洁净",
+        "uses": "池景、水景、盆栽",
+        "similar_flowers": "荷花（不同科，叶挺水）",
+        "identification_points": "浮叶、花多色、叶有缺口",
+        "fun_fact": "睡莲与荷花常被混淆，叶是否挺水是关键",
+        "intro": "睡莲是睡莲科睡莲属多年生水生草本，广布世界，叶浮于水面，花多色，白天或夜间开放，是池塘、水景和盆栽常用植物。它喜阳光充足、温暖和静水，水深因种类而异，耐寒性差异大。栽培需控制水体营养，防止藻类，并定期分株；与荷花 Nelumbo 不同。",
+        "main_image": "/gallery/images/oxford_072.jpg",
+        "gallery": [
+          "/gallery/gallery/oxford_072_2.jpg",
+          "/gallery/gallery/oxford_072_3.jpg"
+        ],
+        "image_source_license": "Oxford 102 Flowers; image image_00274.jpg (label_index 72); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+      },
+      "field_meta": {
+        "name_zh": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "name_en": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "scientific_name": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "aliases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "family": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "genus": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "origin": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "plant_type": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "height_spread": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_diameter": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_color": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "leaf_shape": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "bloom_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "fruit_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "light": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "temperature": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "water": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "soil": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "hardiness": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "growth_speed": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "watering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "fertilizing": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "pruning": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "overwintering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "common_pests_diseases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "propagation": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "flower_language": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "symbolism": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "uses": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "similar_flowers": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "identification_points": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "fun_fact": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "intro": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "main_image": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "gallery": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "image_source_license": {
+          "checked": true,
+          "source": "Oxford 102 Flowers；CC BY 4.0",
+          "kind": "mechanical",
+          "group": "image"
+        }
+      },
+      "content_stage": "draft_ready",
+      "source_note": "公开园艺资料整理，待人工复核"
+    },
+    {
+      "priority_rank": 8,
+      "id": "oxford_080",
+      "label_index": 80,
+      "review_status": "pending",
+      "risk_level": "normal",
+      "fields": {
+        "name_zh": "鸡蛋花",
+        "name_en": "frangipani",
+        "scientific_name": "Plumeria rubra",
+        "aliases": [
+          "缅栀花",
+          "蛋黄花"
+        ],
+        "family": "夹竹桃科（Apocynaceae）",
+        "genus": "鸡蛋花属（Plumeria）",
+        "origin": "中美洲和南美洲",
+        "plant_type": "落叶小乔木",
+        "height_spread": "小乔木，株高资料待补",
+        "flower_diameter": "花径资料待补",
+        "flower_color": "白黄、粉红",
+        "leaf_shape": "长椭圆形，革质，全缘",
+        "bloom_period": "夏季至秋季（5–10月），因地区与气候而异",
+        "fruit_period": "蓇葖果，果期资料待补",
+        "light": "全日照",
+        "temperature": "喜高温，不耐寒",
+        "water": "耐旱，忌积水",
+        "soil": "排水良好",
+        "hardiness": "不耐寒",
+        "growth_speed": "中等",
+        "watering": "耐旱，忌积水",
+        "fertilizing": "少肥，生长期薄肥",
+        "pruning": "剪除过密枝，控制树形",
+        "overwintering": "冬季防寒，控水",
+        "common_pests_diseases": "介壳虫、蚜虫（常见）",
+        "propagation": "扦插",
+        "flower_language": "鸡蛋花在东南亚常与寺庙、祭祀和吉祥相关，也象征“希望与新生”；因文化地区而异。",
+        "symbolism": "希望与新生；寺庙供奉",
+        "uses": "庭院、寺庙、香料；乳汁有毒",
+        "similar_flowers": "缅栀花、其他鸡蛋花属",
+        "identification_points": "枝粗、叶大、花冠螺旋状",
+        "fun_fact": "花可作香料，但乳汁有毒，需避免误食",
+        "intro": "鸡蛋花是夹竹桃科鸡蛋花属落叶小乔木，原产中美洲和南美，花白黄或粉红，香气浓郁，是热带和亚热带庭院及寺庙常见植物。它喜阳光充足、高温和排水良好的土壤，耐旱，不耐寒。枝干和乳汁有毒，误食有风险；花可作香料和茶饮，但需正确处理。",
+        "main_image": "/gallery/images/oxford_080.jpg",
+        "gallery": [
+          "/gallery/gallery/oxford_080_2.jpg",
+          "/gallery/gallery/oxford_080_3.jpg"
+        ],
+        "image_source_license": "Oxford 102 Flowers; image image_00864.jpg (label_index 80); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+      },
+      "field_meta": {
+        "name_zh": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "name_en": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "scientific_name": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "aliases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "family": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "genus": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "origin": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "plant_type": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "height_spread": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_diameter": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_color": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "leaf_shape": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "bloom_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "fruit_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "light": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "temperature": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "water": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "soil": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "hardiness": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "growth_speed": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "watering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "fertilizing": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "pruning": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "overwintering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "common_pests_diseases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "propagation": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "flower_language": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "symbolism": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "uses": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "similar_flowers": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "identification_points": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "fun_fact": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "intro": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "main_image": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "gallery": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "image_source_license": {
+          "checked": true,
+          "source": "Oxford 102 Flowers；CC BY 4.0",
+          "kind": "mechanical",
+          "group": "image"
+        }
+      },
+      "content_stage": "draft_ready",
+      "source_note": "公开园艺资料整理，待人工复核"
+    },
+    {
+      "priority_rank": 9,
+      "id": "oxford_093",
+      "label_index": 93,
+      "review_status": "pending",
+      "risk_level": "high",
+      "fields": {
+        "name_zh": "毛地黄",
+        "name_en": "foxglove",
+        "scientific_name": "Digitalis purpurea",
+        "aliases": [
+          "洋地黄",
+          "指顶花"
+        ],
+        "family": "车前科（Plantaginaceae）",
+        "genus": "毛地黄属（Digitalis）",
+        "origin": "欧洲",
+        "plant_type": "二年生或短命多年生草本",
+        "height_spread": "花葶高，具体高度资料待补",
+        "flower_diameter": "花冠钟形，尺寸资料待补",
+        "flower_color": "紫红、粉、白",
+        "leaf_shape": "基生卵形，边缘具钝齿，被毛",
+        "bloom_period": "夏季（6–8月），因地区与气候而异",
+        "fruit_period": "蒴果，果期资料待补",
+        "light": "半阴至全日照",
+        "temperature": "耐寒，怕夏季干热",
+        "water": "保持湿润",
+        "soil": "排水良好",
+        "hardiness": "耐寒，怕夏季干热",
+        "growth_speed": "中等",
+        "watering": "保持湿润",
+        "fertilizing": "少肥，忌高氮",
+        "pruning": "剪除花葶",
+        "overwintering": "耐寒，冬季防根部积水",
+        "common_pests_diseases": "资料待补",
+        "propagation": "播种",
+        "flower_language": "毛地黄在西方常象征“欺骗、不诚实与秘密”，也因强心作用被赋予“拯救”的双重含义；因文化而异。",
+        "symbolism": "欺骗、秘密与拯救的双重含义",
+        "uses": "花境观赏；全株剧毒，禁止自行药用",
+        "similar_flowers": "洋地黄属其他种、毛地黄属园艺种",
+        "identification_points": "高大花葶、钟形花、斑点",
+        "fun_fact": "强心苷是药也是毒，治疗窗窄",
+        "intro": "毛地黄是车前科毛地黄属二年生或短命多年生草本，原产欧洲，花葶高，花冠钟形，紫红、粉或白色，具斑点，夏季开放，是花境和粗放花园植物。它喜半阴至阳光充足、湿润和排水良好的土壤，耐寒，但怕夏季干热。全株含强心苷，剧毒，绝不可自行药用，需防止误食。",
+        "main_image": "/gallery/images/oxford_093.jpg",
+        "gallery": [
+          "/gallery/gallery/oxford_093_2.jpg",
+          "/gallery/gallery/oxford_093_3.jpg"
+        ],
+        "image_source_license": "Oxford 102 Flowers; image image_07389.jpg (label_index 93); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+      },
+      "field_meta": {
+        "name_zh": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "name_en": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "scientific_name": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "aliases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "family": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "genus": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "origin": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "plant_type": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "height_spread": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_diameter": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_color": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "leaf_shape": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "bloom_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "fruit_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "light": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "temperature": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "water": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "soil": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "hardiness": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "growth_speed": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "watering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "fertilizing": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "pruning": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "overwintering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "common_pests_diseases": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "propagation": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "flower_language": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "symbolism": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "uses": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "similar_flowers": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "identification_points": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "fun_fact": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "intro": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "main_image": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "gallery": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "image_source_license": {
+          "checked": true,
+          "source": "Oxford 102 Flowers；CC BY 4.0",
+          "kind": "mechanical",
+          "group": "image"
+        }
+      },
+      "content_stage": "draft_ready",
+      "source_note": "公开园艺资料整理，待人工复核"
+    },
+    {
+      "priority_rank": 10,
+      "id": "oxford_098",
+      "label_index": 98,
+      "review_status": "pending",
+      "risk_level": "normal",
+      "fields": {
+        "name_zh": "凤梨",
+        "name_en": "bromelia",
+        "scientific_name": "Bromelia spp.",
+        "aliases": [
+          "观赏凤梨",
+          "凤梨属植物"
+        ],
+        "family": "凤梨科（Bromeliaceae）",
+        "genus": "凤梨属（Bromelia）",
+        "origin": "南美洲",
+        "plant_type": "多年生草本（观赏凤梨）",
+        "height_spread": "资料待补",
+        "flower_diameter": "资料待补",
+        "flower_color": "花序艳丽，红、橙、黄等",
+        "leaf_shape": "硬质叶，莲座状，有刺",
+        "bloom_period": "季节性开花，多在春夏，因地区与气候而异",
+        "fruit_period": "资料待补",
+        "light": "明亮散射光",
+        "temperature": "喜温暖高湿，忌寒",
+        "water": "叶心可储水，保持湿润但防腐烂",
+        "soil": "透气、排水良好",
+        "hardiness": "忌寒",
+        "growth_speed": "资料待补",
+        "watering": "叶心可储水，保持湿润但防腐烂",
+        "fertilizing": "稀薄液肥，忌浓肥",
+        "pruning": "剪除残花和老叶",
+        "overwintering": "冬季保温，防寒",
+        "common_pests_diseases": "资料待补",
+        "propagation": "分株、播种",
+        "flower_language": "凤梨类常象征“热情、好客与财富”；因文化地区而异。",
+        "symbolism": "热情、好客与财富",
+        "uses": "观叶/观花盆栽",
+        "similar_flowers": "食用凤梨（Ananas comosus，不同属）",
+        "identification_points": "莲座状硬叶、叶心储水、花序艳丽",
+        "fun_fact": "观赏凤梨不是我们吃的菠萝",
+        "intro": "凤梨是凤梨科凤梨属多年生草本，原产南美，叶硬而有刺，花序艳丽，是观赏凤梨的一类，与我们食用的凤梨（Ananas comosus）不同属。它喜明亮散射光、温暖高湿和排水良好的基质，叶心可储水，但需防腐烂。栽培需保持空气湿度和通风，冬季防寒。",
+        "main_image": "/gallery/images/oxford_098.jpg",
+        "gallery": [
+          "/gallery/gallery/oxford_098_2.jpg",
+          "/gallery/gallery/oxford_098_3.jpg"
+        ],
+        "image_source_license": "Oxford 102 Flowers; image image_07851.jpg (label_index 98); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+      },
+      "field_meta": {
+        "name_zh": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "name_en": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "scientific_name": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "aliases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "family": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "genus": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "origin": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "plant_type": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "height_spread": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_diameter": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_color": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "leaf_shape": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "bloom_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "fruit_period": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "light": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "temperature": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "water": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "soil": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "hardiness": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "growth_speed": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "watering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "fertilizing": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "pruning": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "overwintering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "common_pests_diseases": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "propagation": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "flower_language": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "symbolism": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "uses": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "similar_flowers": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "identification_points": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "fun_fact": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "intro": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "main_image": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "gallery": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "image_source_license": {
+          "checked": true,
+          "source": "Oxford 102 Flowers；CC BY 4.0",
+          "kind": "mechanical",
+          "group": "image"
+        }
+      },
+      "content_stage": "draft_ready",
+      "source_note": "公开园艺资料整理，待人工复核"
+    },
+    {
+      "priority_rank": 11,
+      "id": "oxford_087",
+      "label_index": 87,
+      "review_status": "pending",
+      "risk_level": "normal",
+      "fields": {
+        "name_zh": "仙客来",
+        "name_en": "cyclamen",
+        "scientific_name": "Cyclamen persicum",
+        "aliases": [
+          "兔耳花",
+          "萝卜海棠"
+        ],
+        "family": "报春花科（Primulaceae）",
+        "genus": "仙客来属（Cyclamen）",
+        "origin": "地中海东部",
+        "plant_type": "多年生块茎植物",
+        "height_spread": "资料待补",
+        "flower_diameter": "花径资料待补",
+        "flower_color": "红、粉、白、紫",
+        "leaf_shape": "心形，具银白色斑纹",
+        "bloom_period": "冬季至春季（12月至翌年4月），因地区与气候而异",
+        "fruit_period": "蒴果，果期资料待补",
+        "light": "半阴",
+        "temperature": "喜凉爽，忌夏季高温",
+        "water": "中等湿度，避免淋到块茎和叶心",
+        "soil": "排水良好、富含有机质",
+        "hardiness": "喜凉爽，忌夏季高温",
+        "growth_speed": "中等",
+        "watering": "中等湿度，避免淋到块茎和叶心",
+        "fertilizing": "薄肥，忌浓肥",
+        "pruning": "剪除残花和老叶",
+        "overwintering": "低温温室或室内保护",
+        "common_pests_diseases": "灰霉病、蚜虫（常见）",
+        "propagation": "播种、分球",
+        "flower_language": "仙客来在西方花语中常象征“羞怯、希望与告别”，也寓意“喜迎宾客”；因文化地区而异。",
+        "symbolism": "羞怯、希望与告别",
+        "uses": "冬季盆栽、室内观赏",
+        "similar_flowers": "仙客来属其他种、兔子花",
+        "identification_points": "块茎露出土面、花冠反卷",
+        "fun_fact": "夏季休眠，块茎顶需露出土面",
+        "intro": "仙客来是报春花科仙客来属多年生块茎植物，原产地中海东部，花冠反卷，红、粉、白或紫色，花期冬春，是重要盆栽和冬季花卉。它喜凉爽、半阴和排水良好的土壤，忌夏季高温和积水。块茎顶部需露出土面，浇水避免淋到叶心和块茎，夏季休眠。",
+        "main_image": "/gallery/images/oxford_087.jpg",
+        "gallery": [
+          "/gallery/gallery/oxford_087_2.jpg",
+          "/gallery/gallery/oxford_087_3.jpg"
+        ],
+        "image_source_license": "Oxford 102 Flowers; image image_00535.jpg (label_index 87); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+      },
+      "field_meta": {
+        "name_zh": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "name_en": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "scientific_name": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "aliases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "family": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "genus": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "origin": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "plant_type": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "height_spread": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_diameter": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_color": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "leaf_shape": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "bloom_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "fruit_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "light": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "temperature": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "water": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "soil": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "hardiness": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "growth_speed": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "watering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "fertilizing": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "pruning": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "overwintering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "common_pests_diseases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "propagation": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "flower_language": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "symbolism": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "uses": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "similar_flowers": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "identification_points": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "fun_fact": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "intro": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "main_image": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "gallery": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "image_source_license": {
+          "checked": true,
+          "source": "Oxford 102 Flowers；CC BY 4.0",
+          "kind": "mechanical",
+          "group": "image"
+        }
+      },
+      "content_stage": "draft_ready",
+      "source_note": "公开园艺资料整理，待人工复核"
+    },
+    {
+      "priority_rank": 12,
+      "id": "oxford_077",
+      "label_index": 77,
+      "review_status": "pending",
+      "risk_level": "normal",
+      "fields": {
+        "name_zh": "荷花",
+        "name_en": "lotus",
+        "scientific_name": "Nelumbo nucifera",
+        "aliases": [
+          "莲花",
+          "芙蕖"
+        ],
+        "family": "莲科（Nelumbonaceae）",
+        "genus": "莲属（Nelumbo）",
+        "origin": "亚洲",
+        "plant_type": "多年生水生草本",
+        "height_spread": "水生，株高资料待补",
+        "flower_diameter": "花大，具体尺寸资料待补",
+        "flower_color": "白、粉、红",
+        "leaf_shape": "圆形挺水叶，盾形",
+        "bloom_period": "夏季至初秋（6–9月），因地区与气候而异",
+        "fruit_period": "莲蓬，果期资料待补",
+        "light": "全日照",
+        "temperature": "喜高温，耐寒根茎越冬",
+        "water": "静水，生长期保持水深",
+        "soil": "肥沃底泥",
+        "hardiness": "根茎可越冬",
+        "growth_speed": "中等",
+        "watering": "静水，生长期保持水深",
+        "fertilizing": "底肥，生长期适量追肥",
+        "pruning": "剪除残花和老叶",
+        "overwintering": "冬季保持水下根茎防冻",
+        "common_pests_diseases": "蚜虫、腐败病（常见）",
+        "propagation": "分藕、播种",
+        "flower_language": "荷花在佛教和东亚文化中常象征“清净、超脱与智慧”；因文化和宗教语境而异。",
+        "symbolism": "清净、超脱与智慧",
+        "uses": "观赏、食用（藕/莲子）",
+        "similar_flowers": "睡莲（不同科，浮叶）",
+        "identification_points": "挺水叶、花托莲蓬、根状茎",
+        "fun_fact": "叶片挺出水面，是区别于睡莲的关键",
+        "intro": "荷花是莲科莲属多年生水生草本，原产亚洲，根状茎（藕）和种子（莲子）可食，花大而香，是重要的水生观赏和经济植物。它喜阳光充足、高温和静水，水深可随生长调整，需肥沃底泥。栽培中需防藻和病虫，冬季保持水下根茎防冻；与睡莲不同，叶片挺出水面。",
+        "main_image": "/gallery/images/oxford_077.jpg",
+        "gallery": [
+          "/gallery/gallery/oxford_077_2.jpg",
+          "/gallery/gallery/oxford_077_3.jpg"
+        ],
+        "image_source_license": "Oxford 102 Flowers; image image_01918.jpg (label_index 77); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+      },
+      "field_meta": {
+        "name_zh": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "name_en": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "scientific_name": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "aliases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "family": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "genus": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "origin": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "plant_type": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "height_spread": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_diameter": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_color": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "leaf_shape": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "bloom_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "fruit_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "light": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "temperature": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "water": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "soil": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "hardiness": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "growth_speed": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "watering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "fertilizing": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "pruning": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "overwintering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "common_pests_diseases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "propagation": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "flower_language": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "symbolism": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "uses": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "similar_flowers": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "identification_points": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "fun_fact": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "intro": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "main_image": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "gallery": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "image_source_license": {
+          "checked": true,
+          "source": "Oxford 102 Flowers；CC BY 4.0",
+          "kind": "mechanical",
+          "group": "image"
+        }
+      },
+      "content_stage": "draft_ready",
+      "source_note": "公开园艺资料整理，待人工复核"
+    },
+    {
+      "priority_rank": 13,
+      "id": "oxford_006",
+      "label_index": 6,
+      "review_status": "pending",
+      "risk_level": "high",
+      "fields": {
+        "name_zh": "蝴蝶兰",
+        "name_en": "moon orchid",
+        "scientific_name": "Phalaenopsis amabilis",
+        "aliases": [
+          "蝶兰",
+          "美丽蝴蝶兰"
+        ],
+        "family": "兰科（Orchidaceae）",
+        "genus": "蝴蝶兰属（Phalaenopsis）",
+        "origin": "东南亚至澳大利亚北部",
+        "plant_type": "附生兰，多年生草本",
+        "height_spread": "资料待补",
+        "flower_diameter": "花径资料待补",
+        "flower_color": "白、淡粉，园艺品种多色",
+        "leaf_shape": "椭圆形、革质厚叶",
+        "bloom_period": "冬春为主，温室中可全年开花，因地区与气候而异",
+        "fruit_period": "蒴果，果期资料待补",
+        "light": "明亮散射光，忌强光直射",
+        "temperature": "喜温暖高湿，忌低温冷湿",
+        "water": "基质微干后浇水，忌积水",
+        "soil": "树皮、水苔等透气基质",
+        "hardiness": "喜温暖，忌低温冷湿",
+        "growth_speed": "慢至中等",
+        "watering": "基质微干后浇水，忌积水",
+        "fertilizing": "生长期稀薄液肥，忌高浓度",
+        "pruning": "花后剪除花梗，保留养分",
+        "overwintering": "冬季保温，避免冷湿",
+        "common_pests_diseases": "介壳虫、红蜘蛛（常见）",
+        "propagation": "花梗高芽、分株、组织培养",
+        "flower_language": "蝴蝶兰常寓意“幸福向你飞来、纯洁的爱”；亚洲不同地区理解不同（花语属文化性信息，因地区与文化而异）。",
+        "symbolism": "幸福向你飞来、纯洁的爱",
+        "uses": "盆栽、切花",
+        "similar_flowers": "蝴蝶兰属其他种、万代兰",
+        "identification_points": "附生、厚叶、花形似蝴蝶",
+        "fun_fact": "根系依赖透气基质，忌长期积水",
+        "intro": "蝴蝶兰是兰科蝴蝶兰属附生兰，原产东南亚至澳大利亚北部，是热带雨林树冠上的多年生草本。其花形似蝶，白色或淡粉，花期长，是十分重要的盆栽和切花。栽培需高湿、通风和散射光，根部依赖透气基质；忌低温冷湿和强光直射，冬季需保持温暖。",
+        "main_image": "/gallery/images/oxford_006.jpg",
+        "gallery": [
+          "/gallery/gallery/oxford_006_2.jpg",
+          "/gallery/gallery/oxford_006_3.jpg"
+        ],
+        "image_source_license": "Oxford 102 Flowers; image image_07203.jpg (label_index 6); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+      },
+      "field_meta": {
+        "name_zh": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "name_en": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "scientific_name": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "aliases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "family": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "genus": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "origin": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "plant_type": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "height_spread": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_diameter": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_color": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "leaf_shape": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "bloom_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "fruit_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "light": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "temperature": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "water": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "soil": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "hardiness": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "growth_speed": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "watering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "fertilizing": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "pruning": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "overwintering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "common_pests_diseases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "propagation": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "flower_language": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "symbolism": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "uses": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "similar_flowers": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "identification_points": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "fun_fact": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "intro": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "main_image": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "gallery": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "image_source_license": {
+          "checked": true,
+          "source": "Oxford 102 Flowers；CC BY 4.0",
+          "kind": "mechanical",
+          "group": "image"
+        }
+      },
+      "content_stage": "draft_ready",
+      "source_note": "公开园艺资料整理，待人工复核"
+    },
+    {
+      "priority_rank": 14,
+      "id": "oxford_040",
+      "label_index": 40,
+      "review_status": "pending",
+      "risk_level": "normal",
+      "fields": {
+        "name_zh": "非洲菊",
+        "name_en": "barbeton daisy",
+        "scientific_name": "Gerbera jamesonii",
+        "aliases": [
+          "扶郎花",
+          "太阳花",
+          "巴伯顿雏菊"
+        ],
+        "family": "菊科（Asteraceae）",
+        "genus": "非洲菊属（Gerbera）",
+        "origin": "南非",
+        "plant_type": "多年生草本",
+        "height_spread": "资料待补",
+        "flower_diameter": "头状花序大，尺寸资料待补",
+        "flower_color": "红、橙、黄、粉、白",
+        "leaf_shape": "基生羽状分裂叶",
+        "bloom_period": "春季至秋季（3–10月），因地区与气候而异",
+        "fruit_period": "瘦果，果期资料待补",
+        "light": "全日照",
+        "temperature": "喜温暖，不耐霜冻",
+        "water": "中等湿度，忌积水",
+        "soil": "排水良好、疏松",
+        "hardiness": "不耐霜冻",
+        "growth_speed": "资料待补",
+        "watering": "中等湿度，忌积水",
+        "fertilizing": "薄肥，花前增磷钾",
+        "pruning": "剪除残花，保持根颈通风",
+        "overwintering": "寒冷地区保护越冬",
+        "common_pests_diseases": "白粉病、蚜虫、蓟马（常见）",
+        "propagation": "播种、分株、组织培养",
+        "flower_language": "非洲菊常寓意“阳光、快乐与坚强”，也象征“永远快乐”；因文化地区而异。",
+        "symbolism": "阳光、快乐与坚强",
+        "uses": "切花、花坛、盆栽",
+        "similar_flowers": "非洲菊属其他种、扶郎花",
+        "identification_points": "头状花序、花色鲜艳、基生叶",
+        "fun_fact": "切花花期长，但根颈需通风",
+        "intro": "非洲菊是菊科非洲菊属多年生草本，原产南非，头状花序大，色彩丰富，是重要的切花和盆栽花卉。它喜阳光充足、温暖和排水良好的土壤，忌高温高湿和积水，根部需良好通风。花期长，花后及时摘除残花可促进新花。英文名 Barberton daisy。",
+        "main_image": "/gallery/images/oxford_040.jpg",
+        "gallery": [
+          "/gallery/gallery/oxford_040_2.jpg",
+          "/gallery/gallery/oxford_040_3.jpg"
+        ],
+        "image_source_license": "Oxford 102 Flowers; image image_02209.jpg (label_index 40); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+      },
+      "field_meta": {
+        "name_zh": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "name_en": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "scientific_name": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "aliases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "family": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "genus": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "origin": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "plant_type": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "height_spread": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_diameter": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_color": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "leaf_shape": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "bloom_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "fruit_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "light": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "temperature": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "water": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "soil": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "hardiness": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "growth_speed": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "watering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "fertilizing": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "pruning": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "overwintering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "common_pests_diseases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "propagation": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "flower_language": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "symbolism": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "uses": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "similar_flowers": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "identification_points": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "fun_fact": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "intro": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "main_image": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "gallery": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "image_source_license": {
+          "checked": true,
+          "source": "Oxford 102 Flowers；CC BY 4.0",
+          "kind": "mechanical",
+          "group": "image"
+        }
+      },
+      "content_stage": "draft_ready",
+      "source_note": "公开园艺资料整理，待人工复核"
+    },
+    {
+      "priority_rank": 15,
+      "id": "oxford_082",
+      "label_index": 82,
+      "review_status": "pending",
+      "risk_level": "high",
+      "fields": {
+        "name_zh": "朱槿",
+        "name_en": "hibiscus",
+        "scientific_name": "Hibiscus × rosa-sinensis",
+        "aliases": [
+          "扶桑",
+          "大红花"
+        ],
+        "family": "锦葵科（Malvaceae）",
+        "genus": "木槿属（Hibiscus）",
+        "origin": "热带亚洲或园艺杂交起源",
+        "plant_type": "常绿灌木",
+        "height_spread": "资料待补",
+        "flower_diameter": "花大，尺寸资料待补",
+        "flower_color": "红、粉、黄、白",
+        "leaf_shape": "卵形，有锯齿",
+        "bloom_period": "温暖地区全年，盛花期夏季，因地区与气候而异",
+        "fruit_period": "蒴果，果期资料待补",
+        "light": "全日照",
+        "temperature": "喜高温，不耐寒",
+        "water": "保持湿润，忌积水",
+        "soil": "肥沃、排水良好",
+        "hardiness": "不耐寒",
+        "growth_speed": "快速",
+        "watering": "保持湿润，忌积水",
+        "fertilizing": "薄肥，花前增磷钾",
+        "pruning": "花后剪枝，促分枝",
+        "overwintering": "冬季保温，减少浇水",
+        "common_pests_diseases": "蚜虫、介壳虫（常见）",
+        "propagation": "扦插、压条",
+        "flower_language": "朱槿在热带文化中常象征“热情、吉祥与繁荣”，马来西亚称大红花为国花；因地区而异。",
+        "symbolism": "热情、吉祥与繁荣",
+        "uses": "绿篱、庭院、盆栽",
+        "similar_flowers": "木槿属其他种、扶桑",
+        "identification_points": "雄蕊柱突出、花大、叶有锯齿",
+        "fun_fact": "马来西亚称大红花，是国花",
+        "intro": "朱槿是锦葵科木槿属常绿灌木，原产热带亚洲或为园艺杂交起源，花大、红色，雄蕊柱突出，是热带地区常见观赏和绿篱植物。它喜阳光充足、高温高湿和肥沃排水良好的土壤，不耐寒，需充足水分但忌积水。花后轻剪可促进分枝，易受蚜虫、介壳虫危害。",
+        "main_image": "/gallery/images/oxford_082.jpg",
+        "gallery": [
+          "/gallery/gallery/oxford_082_2.jpg",
+          "/gallery/gallery/oxford_082_3.jpg"
+        ],
+        "image_source_license": "Oxford 102 Flowers; image image_01716.jpg (label_index 82); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+      },
+      "field_meta": {
+        "name_zh": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "name_en": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "scientific_name": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "aliases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "family": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "genus": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "origin": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "plant_type": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "height_spread": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_diameter": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_color": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "leaf_shape": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "bloom_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "fruit_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "light": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "temperature": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "water": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "soil": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "hardiness": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "growth_speed": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "watering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "fertilizing": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "pruning": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "overwintering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "common_pests_diseases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "propagation": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "flower_language": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "symbolism": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "uses": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "similar_flowers": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "identification_points": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "fun_fact": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "intro": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "main_image": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "gallery": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "image_source_license": {
+          "checked": true,
+          "source": "Oxford 102 Flowers；CC BY 4.0",
+          "kind": "mechanical",
+          "group": "image"
+        }
+      },
+      "content_stage": "draft_ready",
+      "source_note": "公开园艺资料整理，待人工复核"
+    },
+    {
+      "priority_rank": 16,
+      "id": "oxford_074",
+      "label_index": 74,
+      "review_status": "pending",
+      "risk_level": "normal",
+      "fields": {
+        "name_zh": "曼陀罗",
+        "name_en": "thorn apple",
+        "scientific_name": "Datura stramonium",
+        "aliases": [
+          "风茄儿",
+          "醉心花"
+        ],
+        "family": "茄科（Solanaceae）",
+        "genus": "曼陀罗属（Datura）",
+        "origin": "美洲",
+        "plant_type": "一年生草本",
+        "height_spread": "资料待补",
+        "flower_diameter": "花大，尺寸资料待补",
+        "flower_color": "白或淡紫",
+        "leaf_shape": "卵形，边缘波状",
+        "bloom_period": "夏季至秋季（6–10月），因地区与气候而异",
+        "fruit_period": "带刺蒴果，果期资料待补",
+        "light": "全日照",
+        "temperature": "喜温暖",
+        "water": "耐旱，忌积水",
+        "soil": "排水良好",
+        "hardiness": "喜温暖",
+        "growth_speed": "资料待补",
+        "watering": "耐旱，忌积水",
+        "fertilizing": "少肥",
+        "pruning": "剪除残花，防止种子扩散",
+        "overwintering": "一年生，冬季枯死",
+        "common_pests_diseases": "资料待补",
+        "propagation": "播种",
+        "flower_language": "曼陀罗在多种文化中与迷幻、危险和神秘相关；在印度宗教中与湿婆有关，寓意因文化而异。",
+        "symbolism": "危险、神秘与迷幻",
+        "uses": "观赏；全株剧毒，禁止自行药用",
+        "similar_flowers": "曼陀罗属其他种、木本曼陀罗",
+        "identification_points": "喇叭形花、带刺蒴果、全株有毒",
+        "fun_fact": "全株含托品烷生物碱，误食风险高",
+        "intro": "曼陀罗是茄科曼陀罗属一年生草本，原产美洲，现广泛归化，花白色或淡紫色，喇叭形，带刺蒴果，全株含托品烷类生物碱，剧毒。它常生路旁、荒地，喜阳光和排水良好的土壤，耐旱。虽有药用记载，但治疗窗窄，绝不可自行使用；观赏时须防止误食。",
+        "main_image": "/gallery/images/oxford_074.jpg",
+        "gallery": [
+          "/gallery/gallery/oxford_074_2.jpg",
+          "/gallery/gallery/oxford_074_3.jpg"
+        ],
+        "image_source_license": "Oxford 102 Flowers; image image_02183.jpg (label_index 74); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+      },
+      "field_meta": {
+        "name_zh": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "name_en": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "scientific_name": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "aliases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "family": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "genus": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "origin": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "plant_type": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "height_spread": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_diameter": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_color": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "leaf_shape": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "bloom_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "fruit_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "light": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "temperature": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "water": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "soil": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "hardiness": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "growth_speed": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "watering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "fertilizing": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "pruning": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "overwintering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "common_pests_diseases": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "propagation": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "flower_language": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "symbolism": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "uses": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "similar_flowers": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "identification_points": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "fun_fact": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "intro": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "main_image": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "gallery": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "image_source_license": {
+          "checked": true,
+          "source": "Oxford 102 Flowers；CC BY 4.0",
+          "kind": "mechanical",
+          "group": "image"
+        }
+      },
+      "content_stage": "draft_ready",
+      "source_note": "公开园艺资料整理，待人工复核"
+    },
+    {
+      "priority_rank": 17,
+      "id": "oxford_094",
+      "label_index": 94,
+      "review_status": "pending",
+      "risk_level": "normal",
+      "fields": {
+        "name_zh": "三角梅",
+        "name_en": "bougainvillea",
+        "scientific_name": "Bougainvillea glabra",
+        "aliases": [
+          "叶子花",
+          "宝巾花",
+          "九重葛"
+        ],
+        "family": "紫茉莉科（Nyctaginaceae）",
+        "genus": "叶子花属（Bougainvillea）",
+        "origin": "南美洲",
+        "plant_type": "常绿攀援灌木",
+        "height_spread": "藤本/灌木，蔓长资料待补",
+        "flower_diameter": "花小，苞片大",
+        "flower_color": "苞片红、粉、紫、白",
+        "leaf_shape": "卵形，互生",
+        "bloom_period": "温暖地区全年，盛花期夏秋，因地区与气候而异",
+        "fruit_period": "资料待补",
+        "light": "全日照",
+        "temperature": "喜高温，不耐寒",
+        "water": "耐旱，控水有助开花",
+        "soil": "排水良好",
+        "hardiness": "不耐寒",
+        "growth_speed": "快速",
+        "watering": "耐旱，控水有助开花",
+        "fertilizing": "少肥，花前增磷钾",
+        "pruning": "花后剪枝，控制徒长",
+        "overwintering": "冬季保温，控水",
+        "common_pests_diseases": "蚜虫、介壳虫（常见）",
+        "propagation": "扦插、压条",
+        "flower_language": "三角梅常象征“热情、坚韧与顽强”，也是许多热带城市的市花；因地区而异（花语属文化性信息，因地区与文化而异）。",
+        "symbolism": "热情、坚韧与顽强",
+        "uses": "藤架、绿篱、盆栽",
+        "similar_flowers": "叶子花属其他种、九重葛",
+        "identification_points": "苞片色彩鲜艳，真花小",
+        "fun_fact": "主要观赏的是苞片，不是花瓣",
+        "intro": "三角梅是紫茉莉科叶子花属常绿攀援灌木，原产南美，苞片红、粉、紫或白色，真正的花小，苞片是主要观赏部分，是热带和亚热带地区常见藤本和盆栽。它喜阳光充足、高温和排水良好的土壤，耐旱，不耐寒。花后修剪可促分枝，水分胁迫有助于开花，忌积水。",
+        "main_image": "/gallery/images/oxford_094.jpg",
+        "gallery": [
+          "/gallery/gallery/oxford_094_2.jpg",
+          "/gallery/gallery/oxford_094_3.jpg"
+        ],
+        "image_source_license": "Oxford 102 Flowers; image image_07546.jpg (label_index 94); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+      },
+      "field_meta": {
+        "name_zh": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "name_en": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "scientific_name": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "aliases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "family": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "genus": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "origin": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "plant_type": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "height_spread": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_diameter": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_color": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "leaf_shape": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "bloom_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "fruit_period": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "light": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "temperature": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "water": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "soil": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "hardiness": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "growth_speed": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "watering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "fertilizing": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "pruning": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "overwintering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "common_pests_diseases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "propagation": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "flower_language": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "symbolism": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "uses": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "similar_flowers": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "identification_points": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "fun_fact": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "intro": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "main_image": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "gallery": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "image_source_license": {
+          "checked": true,
+          "source": "Oxford 102 Flowers；CC BY 4.0",
+          "kind": "mechanical",
+          "group": "image"
+        }
+      },
+      "content_stage": "draft_ready",
+      "source_note": "公开园艺资料整理，待人工复核"
+    },
+    {
+      "priority_rank": 18,
+      "id": "oxford_036",
+      "label_index": 36,
+      "review_status": "pending",
+      "risk_level": "high",
+      "fields": {
+        "name_zh": "鲍氏尼润",
+        "name_en": "cape flower",
+        "scientific_name": "Nerine bowdenii",
+        "aliases": [
+          "尼润花",
+          "鲍登尼润"
+        ],
+        "family": "石蒜科（Amaryllidaceae）",
+        "genus": "尼润属（Nerine）",
+        "origin": "南非",
+        "plant_type": "多年生鳞茎植物",
+        "height_spread": "资料待补",
+        "flower_diameter": "花径资料待补",
+        "flower_color": "粉红、红",
+        "leaf_shape": "带状叶，花后生长",
+        "bloom_period": "秋季（9–11月），因地区与气候而异",
+        "fruit_period": "资料待补",
+        "light": "全日照",
+        "temperature": "喜温暖，耐轻霜",
+        "water": "中等湿度，忌冬季湿冷",
+        "soil": "排水良好、砂质",
+        "hardiness": "耐轻霜，忌冬季湿冷",
+        "growth_speed": "资料待补",
+        "watering": "中等湿度，忌冬季湿冷",
+        "fertilizing": "花后及春季施磷钾肥",
+        "pruning": "花后剪除花葶，保留叶片养球",
+        "overwintering": "冬季防寒，避免湿冷",
+        "common_pests_diseases": "资料待补",
+        "propagation": "分球、播种",
+        "flower_language": "尼润花常象征“期待、思念与光辉”；在南非和欧洲园艺文化中含义不同，因地区而异。",
+        "symbolism": "期待、思念与光辉",
+        "uses": "花境、切花、盆栽",
+        "similar_flowers": "尼润属其他种、石蒜",
+        "identification_points": "伞形花序、花瓣反卷、秋季开花",
+        "fun_fact": "花后叶片需保留养球",
+        "intro": "鲍氏尼润是石蒜科尼润属多年生鳞茎植物，原产南非，花葶高，伞形花序开粉红色漏斗状花，花瓣反卷，秋季开放，是温带花境和切花材料。它喜阳光充足、排水良好和温暖环境，耐轻霜，忌冬季湿冷积水。叶片在花后生长，需保留以养球。",
+        "main_image": "/gallery/images/oxford_036.jpg",
+        "gallery": [
+          "/gallery/gallery/oxford_036_2.jpg",
+          "/gallery/gallery/oxford_036_3.jpg"
+        ],
+        "image_source_license": "Oxford 102 Flowers; image image_03791.jpg (label_index 36); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+      },
+      "field_meta": {
+        "name_zh": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "name_en": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "scientific_name": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "aliases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "family": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "genus": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "origin": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "plant_type": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "height_spread": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_diameter": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_color": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "leaf_shape": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "bloom_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "fruit_period": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "light": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "temperature": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "water": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "soil": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "hardiness": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "growth_speed": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "watering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "fertilizing": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "pruning": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "overwintering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "common_pests_diseases": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "propagation": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "flower_language": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "symbolism": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "uses": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "similar_flowers": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "identification_points": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "fun_fact": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "intro": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "main_image": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "gallery": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "image_source_license": {
+          "checked": true,
+          "source": "Oxford 102 Flowers；CC BY 4.0",
+          "kind": "mechanical",
+          "group": "image"
+        }
+      },
+      "content_stage": "draft_ready",
+      "source_note": "公开园艺资料整理，待人工复核"
+    },
+    {
+      "priority_rank": 19,
+      "id": "oxford_057",
+      "label_index": 57,
+      "review_status": "pending",
+      "risk_level": "high",
+      "fields": {
+        "name_zh": "老鹳草",
+        "name_en": "geranium",
+        "scientific_name": "Geranium spp.",
+        "aliases": [
+          "鹳嘴花",
+          "大花老鹳草"
+        ],
+        "family": "牻牛儿苗科（Geraniaceae）",
+        "genus": "老鹳草属（Geranium）",
+        "origin": "温带广布",
+        "plant_type": "多年生或一年生草本",
+        "height_spread": "资料待补",
+        "flower_diameter": "资料待补",
+        "flower_color": "粉、紫、蓝、白",
+        "leaf_shape": "掌状分裂叶",
+        "bloom_period": "春季至秋季（4–9月），因地区与气候而异",
+        "fruit_period": "蒴果，果期资料待补",
+        "light": "全日照至半阴",
+        "temperature": "耐寒",
+        "water": "中等湿度，忌积水",
+        "soil": "排水良好",
+        "hardiness": "耐寒",
+        "growth_speed": "资料待补",
+        "watering": "中等湿度，忌积水",
+        "fertilizing": "少肥，花前增磷钾",
+        "pruning": "剪除残花，秋末剪枯茎",
+        "overwintering": "耐寒，秋末剪枯茎",
+        "common_pests_diseases": "资料待补",
+        "propagation": "播种、分株、扦插",
+        "flower_language": "老鹳草在西方花语中常寓意“友谊、守护与忠诚”，也有“愚蠢”的旧说；因地区与文化而异。",
+        "symbolism": "友谊、守护与忠诚",
+        "uses": "花境、林下、地被",
+        "similar_flowers": "天竺葵属 Pelargonium（易混，非同属）",
+        "identification_points": "掌状裂叶、五瓣花、蒴果",
+        "fun_fact": "园艺上 geranium 与 pelargonium 常被混称",
+        "intro": "老鹳草是牻牛儿苗科老鹳草属多年生或一年生草本，广布温带，花五瓣，多为粉、紫、蓝或白色，叶常掌状分裂。它喜阳光至半阴、排水良好的土壤，耐寒；花后剪残花可保持株形，注意与天竺葵属 Pelargonium 区分。",
+        "main_image": "/gallery/images/oxford_057.jpg",
+        "gallery": [
+          "/gallery/gallery/oxford_057_2.jpg",
+          "/gallery/gallery/oxford_057_3.jpg"
+        ],
+        "image_source_license": "Oxford 102 Flowers; image image_02675.jpg (label_index 57); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+      },
+      "field_meta": {
+        "name_zh": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "name_en": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "scientific_name": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "aliases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "family": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "genus": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "origin": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "plant_type": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "height_spread": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_diameter": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_color": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "leaf_shape": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "bloom_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "fruit_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "light": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "temperature": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "water": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "soil": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "hardiness": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "growth_speed": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "watering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "fertilizing": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "pruning": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "overwintering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "common_pests_diseases": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "propagation": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "flower_language": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "symbolism": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "uses": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "similar_flowers": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "identification_points": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "fun_fact": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "intro": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "main_image": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "gallery": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "image_source_license": {
+          "checked": true,
+          "source": "Oxford 102 Flowers；CC BY 4.0",
+          "kind": "mechanical",
+          "group": "image"
+        }
+      },
+      "content_stage": "draft_ready",
+      "source_note": "公开园艺资料整理，待人工复核"
+    },
+    {
+      "priority_rank": 20,
+      "id": "oxford_042",
+      "label_index": 42,
+      "review_status": "pending",
+      "risk_level": "high",
+      "fields": {
+        "name_zh": "唐菖蒲",
+        "name_en": "sword lily",
+        "scientific_name": "Gladiolus spp.",
+        "aliases": [
+          "剑兰",
+          "十样锦",
+          "菖兰"
+        ],
+        "family": "鸢尾科（Iridaceae）",
+        "genus": "唐菖蒲属（Gladiolus）",
+        "origin": "非洲和地中海地区",
+        "plant_type": "多年生球茎植物",
+        "height_spread": "花穗高，具体高度资料待补",
+        "flower_diameter": "花径资料待补",
+        "flower_color": "红、粉、黄、白、紫",
+        "leaf_shape": "剑形叶，基生",
+        "bloom_period": "夏季至秋季（6–10月），因地区与气候而异",
+        "fruit_period": "资料待补",
+        "light": "全日照",
+        "temperature": "喜温暖，不耐寒",
+        "water": "中等湿度，忌积水",
+        "soil": "排水良好、砂质",
+        "hardiness": "不耐寒",
+        "growth_speed": "资料待补",
+        "watering": "中等湿度，忌积水",
+        "fertilizing": "生长期磷钾肥，少氮",
+        "pruning": "花后剪除花葶，保留叶片养球",
+        "overwintering": "冬季挖球或保护越冬",
+        "common_pests_diseases": "资料待补",
+        "propagation": "分球、播种",
+        "flower_language": "唐菖蒲常寓意“用心、坚韧与怀念”，也象征“步步高升”；因地区而异（花语属文化性信息，因地区与文化而异）。",
+        "symbolism": "用心、坚韧与怀念",
+        "uses": "切花、花境",
+        "similar_flowers": "鸢尾科其他球根、小苍兰",
+        "identification_points": "剑形叶、长穗花序、花大",
+        "fun_fact": "是世界重要切花之一",
+        "intro": "唐菖蒲是鸢尾科唐菖蒲属多年生球茎植物，原产非洲和地中海地区，花序长穗状，花大而艳，是传统切花和花境材料。它喜阳光充足、温暖和排水良好的砂质土壤，不耐寒，需在冬季挖球或保护越冬。花后剪除花葶，保留叶片养球，忌积水。",
+        "main_image": "/gallery/images/oxford_042.jpg",
+        "gallery": [
+          "/gallery/gallery/oxford_042_2.jpg",
+          "/gallery/gallery/oxford_042_3.jpg"
+        ],
+        "image_source_license": "Oxford 102 Flowers; image image_02445.jpg (label_index 42); Nilsback & Zisserman; CC BY 4.0 via Turing Institute Zenodo mirror"
+      },
+      "field_meta": {
+        "name_zh": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "name_en": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "scientific_name": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "aliases": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "family": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "genus": {
+          "checked": true,
+          "source": "Oxford-102 类别映射与现有知识库",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "origin": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "plant_type": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "identity"
+        },
+        "height_spread": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_diameter": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "flower_color": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "leaf_shape": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "bloom_period": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "fruit_period": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "mechanical",
+          "group": "morphology"
+        },
+        "light": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "temperature": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "water": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "soil": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "hardiness": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "growth_speed": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "subjective",
+          "group": "habits"
+        },
+        "watering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "fertilizing": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "pruning": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "overwintering": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "common_pests_diseases": {
+          "checked": false,
+          "source": "资料待补",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "propagation": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "care"
+        },
+        "flower_language": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "symbolism": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "uses": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "similar_flowers": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "identification_points": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "fun_fact": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "intro": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "subjective",
+          "group": "culture"
+        },
+        "main_image": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "gallery": {
+          "checked": false,
+          "source": "AI整理，公开园艺资料整理，待人工复核",
+          "kind": "mechanical",
+          "group": "image"
+        },
+        "image_source_license": {
+          "checked": true,
+          "source": "Oxford 102 Flowers；CC BY 4.0",
+          "kind": "mechanical",
+          "group": "image"
+        }
+      },
+      "content_stage": "draft_ready",
+      "source_note": "公开园艺资料整理，待人工复核"
+    }
+  ]
+}

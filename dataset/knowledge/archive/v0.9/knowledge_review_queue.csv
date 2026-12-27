@@ -1,0 +1,103 @@
+label_index,name_en,name_zh,scientific_name,risk_level,review_status,review_note
+0,pink primrose,美丽月见草,Oenothera speciosa,high,pending,候选 v0.9；尚无逐条 verified 记录
+1,hard-leaved pocket orchid,硬叶兜兰,Paphiopedilum micranthum,normal,pending,候选 v0.9；尚无逐条 verified 记录
+2,canterbury bells,欧风铃草,Campanula medium,normal,pending,候选 v0.9；尚无逐条 verified 记录
+3,sweet pea,香豌豆,Lathyrus odoratus,normal,pending,候选 v0.9；尚无逐条 verified 记录
+4,english marigold,金盏花,Calendula officinalis,high,pending,候选 v0.9；尚无逐条 verified 记录
+5,tiger lily,卷丹,Lilium lancifolium,high,pending,候选 v0.9；尚无逐条 verified 记录
+6,moon orchid,蝴蝶兰,Phalaenopsis amabilis,high,pending,候选 v0.9；尚无逐条 verified 记录
+7,bird of paradise,鹤望兰,Strelitzia reginae,normal,pending,候选 v0.9；尚无逐条 verified 记录
+8,monkshood,舟形乌头,Aconitum napellus,high,pending,候选 v0.9；尚无逐条 verified 记录
+9,globe thistle,蓝刺头,Echinops spp.,high,pending,候选 v0.9；尚无逐条 verified 记录
+10,snapdragon,金鱼草,Antirrhinum majus,normal,pending,候选 v0.9；尚无逐条 verified 记录
+11,colt's foot,款冬,Tussilago farfara,normal,pending,候选 v0.9；尚无逐条 verified 记录
+12,king protea,帝王花,Protea cynaroides,high,pending,候选 v0.9；尚无逐条 verified 记录
+13,spear thistle,翼蓟,Cirsium vulgare,normal,pending,候选 v0.9；尚无逐条 verified 记录
+14,yellow iris,黄菖蒲,Iris pseudacorus,normal,pending,候选 v0.9；尚无逐条 verified 记录
+15,globe-flower,欧洲金莲花,Trollius europaeus,normal,pending,候选 v0.9；尚无逐条 verified 记录
+16,purple coneflower,紫松果菊,Echinacea purpurea,normal,pending,候选 v0.9；尚无逐条 verified 记录
+17,peruvian lily,六出花,Alstroemeria aurea,high,pending,候选 v0.9；尚无逐条 verified 记录
+18,balloon flower,桔梗,Platycodon grandiflorus,high,pending,候选 v0.9；尚无逐条 verified 记录
+19,giant white arum lily,马蹄莲,Zantedeschia aethiopica,normal,pending,候选 v0.9；尚无逐条 verified 记录
+20,fire lily,珠芽百合,Lilium bulbiferum,normal,pending,候选 v0.9；尚无逐条 verified 记录
+21,pincushion flower,蓝盆花,Scabiosa spp.,high,pending,候选 v0.9；尚无逐条 verified 记录
+22,fritillary,花贝母,Fritillaria meleagris,normal,pending,候选 v0.9；尚无逐条 verified 记录
+23,red ginger,红姜花,Alpinia purpurata,normal,pending,候选 v0.9；尚无逐条 verified 记录
+24,grape hyacinth,葡萄风信子,Muscari armeniacum,normal,pending,候选 v0.9；尚无逐条 verified 记录
+25,corn poppy,虞美人,Papaver rhoeas,normal,pending,候选 v0.9；尚无逐条 verified 记录
+26,prince of wales feathers,羽状鸡冠花,Celosia argentea var. plumosa 'Prince of Wales Feathers',high,pending,候选 v0.9；尚无逐条 verified 记录
+27,stemless gentian,无茎龙胆,Gentiana acaulis,high,pending,候选 v0.9；尚无逐条 verified 记录
+28,artichoke,菜蓟,Cynara cardunculus var. scolymus,normal,pending,候选 v0.9；尚无逐条 verified 记录
+29,sweet william,须苞石竹,Dianthus barbatus,normal,pending,候选 v0.9；尚无逐条 verified 记录
+30,carnation,香石竹,Dianthus caryophyllus,normal,pending,候选 v0.9；尚无逐条 verified 记录
+31,garden phlox,锥花福禄考,Phlox paniculata,normal,pending,候选 v0.9；尚无逐条 verified 记录
+32,love in the mist,黑种草,Nigella damascena,normal,pending,候选 v0.9；尚无逐条 verified 记录
+33,mexican aster,波斯菊,Cosmos bipinnatus,high,pending,候选 v0.9；尚无逐条 verified 记录
+34,alpine sea holly,高山刺芹,Eryngium alpinum,normal,pending,候选 v0.9；尚无逐条 verified 记录
+35,ruby-lipped cattleya,卡特兰,Cattleya labiata,normal,pending,候选 v0.9；尚无逐条 verified 记录
+36,cape flower,鲍氏尼润,Nerine bowdenii,high,pending,候选 v0.9；尚无逐条 verified 记录
+37,great masterwort,大星芹,Astrantia major,normal,pending,候选 v0.9；尚无逐条 verified 记录
+38,siam tulip,姜荷花,Curcuma alismatifolia,high,pending,候选 v0.9；尚无逐条 verified 记录
+39,lenten rose,东方铁筷子,Helleborus orientalis,normal,pending,候选 v0.9；尚无逐条 verified 记录
+40,barbeton daisy,非洲菊,Gerbera jamesonii,normal,pending,候选 v0.9；尚无逐条 verified 记录
+41,daffodil,黄水仙,Narcissus pseudonarcissus,normal,pending,候选 v0.9；尚无逐条 verified 记录
+42,sword lily,唐菖蒲,Gladiolus spp.,high,pending,候选 v0.9；尚无逐条 verified 记录
+43,poinsettia,一品红,Euphorbia pulcherrima,normal,pending,候选 v0.9；尚无逐条 verified 记录
+44,bolero deep blue,洋桔梗,Eustoma russellianum 'Bolero Deep Blue',high,pending,候选 v0.9；尚无逐条 verified 记录
+45,wallflower,桂竹香,Erysimum × cheiri,high,pending,候选 v0.9；尚无逐条 verified 记录
+46,marigold,万寿菊,Tagetes erecta,normal,pending,候选 v0.9；尚无逐条 verified 记录
+47,buttercup,毛茛,Ranunculus spp.,high,pending,候选 v0.9；尚无逐条 verified 记录
+48,oxeye daisy,滨菊,Leucanthemum vulgare,normal,pending,候选 v0.9；尚无逐条 verified 记录
+49,common dandelion,蒲公英,Taraxacum officinale,normal,pending,候选 v0.9；尚无逐条 verified 记录
+50,petunia,碧冬茄,Petunia × atkinsiana,normal,pending,候选 v0.9；尚无逐条 verified 记录
+51,wild pansy,三色堇,Viola tricolor,normal,pending,候选 v0.9；尚无逐条 verified 记录
+52,primula,欧报春,Primula vulgaris,normal,pending,候选 v0.9；尚无逐条 verified 记录
+53,sunflower,向日葵,Helianthus annuus,normal,pending,候选 v0.9；尚无逐条 verified 记录
+54,pelargonium,天竺葵,Pelargonium × hybridum,high,pending,候选 v0.9；尚无逐条 verified 记录
+55,bishop of llandaff,大丽花,Dahlia 'Bishop of Llandaff',normal,pending,候选 v0.9；尚无逐条 verified 记录
+56,gaura,山桃草,Oenothera lindheimeri,high,pending,候选 v0.9；尚无逐条 verified 记录
+57,geranium,老鹳草,Geranium spp.,high,pending,候选 v0.9；尚无逐条 verified 记录
+58,orange dahlia,大丽花,Dahlia (garden hybrids),high,pending,候选 v0.9；尚无逐条 verified 记录
+59,pink-yellow dahlia?,大丽花,Dahlia (garden hybrids),normal,pending,候选 v0.9；尚无逐条 verified 记录
+60,cautleya spicata,穗花距药姜,Cautleya spicata,high,pending,候选 v0.9；尚无逐条 verified 记录
+61,japanese anemone,秋牡丹,Eriocapitella japonica,high,pending,候选 v0.9；尚无逐条 verified 记录
+62,black-eyed susan,黑心金光菊,Rudbeckia hirta,normal,pending,候选 v0.9；尚无逐条 verified 记录
+63,silverbush,银叶旋花,Convolvulus cneorum,normal,pending,候选 v0.9；尚无逐条 verified 记录
+64,californian poppy,花菱草,Eschscholzia californica,normal,pending,候选 v0.9；尚无逐条 verified 记录
+65,osteospermum,蓝目菊,Dimorphotheca ecklonis,normal,pending,候选 v0.9；尚无逐条 verified 记录
+66,spring crocus,春番红花,Crocus vernus,normal,pending,候选 v0.9；尚无逐条 verified 记录
+67,bearded iris,德国鸢尾,Iris × germanica,normal,pending,候选 v0.9；尚无逐条 verified 记录
+68,windflower,希腊银莲花,Anemonoides blanda,high,pending,候选 v0.9；尚无逐条 verified 记录
+69,tree poppy,加州树罂粟,Romneya coulteri,normal,pending,候选 v0.9；尚无逐条 verified 记录
+70,gazania,勋章菊,Gazania rigens,normal,pending,候选 v0.9；尚无逐条 verified 记录
+71,azalea,杜鹃花,Rhododendron spp. (azalea group),normal,pending,候选 v0.9；尚无逐条 verified 记录
+72,water lily,睡莲,Nymphaea spp.,normal,pending,候选 v0.9；尚无逐条 verified 记录
+73,rose,月季,Rosa spp. (garden hybrids),normal,pending,候选 v0.9；尚无逐条 verified 记录
+74,thorn apple,曼陀罗,Datura stramonium,normal,pending,候选 v0.9；尚无逐条 verified 记录
+75,morning glory,牵牛花,Ipomoea purpurea,normal,pending,候选 v0.9；尚无逐条 verified 记录
+76,passion flower,西番莲,Passiflora caerulea,normal,pending,候选 v0.9；尚无逐条 verified 记录
+77,lotus,荷花,Nelumbo nucifera,normal,pending,候选 v0.9；尚无逐条 verified 记录
+78,toad lily,毛油点草,Tricyrtis hirta,high,pending,候选 v0.9；尚无逐条 verified 记录
+79,anthurium,红掌,Anthurium andraeanum,normal,pending,候选 v0.9；尚无逐条 verified 记录
+80,frangipani,鸡蛋花,Plumeria rubra,normal,pending,候选 v0.9；尚无逐条 verified 记录
+81,clematis,铁线莲,Clematis spp.,normal,pending,候选 v0.9；尚无逐条 verified 记录
+82,hibiscus,朱槿,Hibiscus × rosa-sinensis,high,pending,候选 v0.9；尚无逐条 verified 记录
+83,columbine,耧斗菜,Aquilegia vulgaris,normal,pending,候选 v0.9；尚无逐条 verified 记录
+84,desert-rose,沙漠玫瑰,Adenium obesum,normal,pending,候选 v0.9；尚无逐条 verified 记录
+85,tree mallow,树锦葵,Malva arborea,normal,pending,候选 v0.9；尚无逐条 verified 记录
+86,magnolia,荷花玉兰,Magnolia grandiflora,high,pending,候选 v0.9；尚无逐条 verified 记录
+87,cyclamen,仙客来,Cyclamen persicum,normal,pending,候选 v0.9；尚无逐条 verified 记录
+88,watercress,水田芥,Nasturtium officinale,high,pending,候选 v0.9；尚无逐条 verified 记录
+89,canna lily,美人蕉,Canna indica,normal,pending,候选 v0.9；尚无逐条 verified 记录
+90,hippeastrum,朱顶红,Hippeastrum spp. (horticultural hybrids),normal,pending,候选 v0.9；尚无逐条 verified 记录
+91,bee balm,美国薄荷,Monarda didyma,normal,pending,候选 v0.9；尚无逐条 verified 记录
+92,ball moss,球苔铁兰,Tillandsia recurvata,high,pending,候选 v0.9；尚无逐条 verified 记录
+93,foxglove,毛地黄,Digitalis purpurea,high,pending,候选 v0.9；尚无逐条 verified 记录
+94,bougainvillea,三角梅,Bougainvillea glabra,normal,pending,候选 v0.9；尚无逐条 verified 记录
+95,camellia,山茶,Camellia japonica,normal,pending,候选 v0.9；尚无逐条 verified 记录
+96,mallow,锦葵,Malva spp.,normal,pending,候选 v0.9；尚无逐条 verified 记录
+97,mexican petunia,翠芦莉,Ruellia simplex,normal,pending,候选 v0.9；尚无逐条 verified 记录
+98,bromelia,凤梨,Bromelia spp.,normal,pending,候选 v0.9；尚无逐条 verified 记录
+99,blanket flower,天人菊,Gaillardia × grandiflora,normal,pending,候选 v0.9；尚无逐条 verified 记录
+100,trumpet creeper,厚萼凌霄,Campsis radicans,normal,pending,候选 v0.9；尚无逐条 verified 记录
+101,blackberry lily,射干,Iris domestica,high,pending,候选 v0.9；尚无逐条 verified 记录

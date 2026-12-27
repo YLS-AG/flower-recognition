@@ -1,0 +1,4 @@
+﻿5db8e17b0d81702aeb752f3da4f2fb5a1c5a0fc69860845c7e180baede76d004  D:\Aihomework\data\manifests\oxford102.csv
+1753afe69212fc0a75d10e737ca15d39e76d01743d4dc860a5915de85d37aeb3  D:\Aihomework\data\manifests\oxford102_test.csv
+ede4cb7625b8b2f22f7c8483efd9ee79bac01aa6fb9a86884addb7871d7045b3  D:\Aihomework\data\manifests\gate.csv
+516b379b4c88d074f27b8d22e86a7417d4cb7b713af1432059c68a8d83c8a8c6  D:\Aihomework\data\knowledge\flowers_102.json

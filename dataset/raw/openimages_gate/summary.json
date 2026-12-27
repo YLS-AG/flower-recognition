@@ -1,0 +1,15 @@
+{
+  "rows": 2706,
+  "flower": 906,
+  "nonflower": 1800,
+  "domains": {
+    "real": 2477,
+    "document": 108,
+    "art": 48,
+    "arrangement": 28,
+    "cut": 23,
+    "artificial": 22
+  },
+  "failed": 0,
+  "manifest": "data\\raw\\openimages_gate\\manifest.csv"
+}

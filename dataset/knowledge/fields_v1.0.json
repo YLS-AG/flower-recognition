@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "field_schema_revision": "fields26-2026-12-24",
+  "core_field_count": 26,
+  "total_field_count": 26,
+  "note": "26 top-level fields in 6 groups. The 35 enumerated items plus the intro are all retained; closely-related items are nested under one top-level field (for example size.height_spread and size.flower_diameter).",
+  "groups": [
+    {
+      "key": "identity",
+      "label": "身份",
+      "fields": [
+        { "key": "name_zh", "label": "中文名", "kind": "mechanical", "type": "text" },
+        { "key": "name_en", "label": "英文名", "kind": "mechanical", "type": "text" },
+        { "key": "scientific_name", "label": "学名", "kind": "mechanical", "type": "text" },
+        { "key": "aliases", "label": "别名", "kind": "mechanical", "type": "list" },
+        { "key": "family", "label": "科", "kind": "mechanical", "type": "text" },
+        { "key": "genus", "label": "属", "kind": "mechanical", "type": "text" },
+        { "key": "origin", "label": "原产地", "kind": "mechanical", "type": "text" },
+        { "key": "plant_type", "label": "植物类型", "kind": "mechanical", "type": "text" }
+      ]
+    },
+    {
+      "key": "morphology",
+      "label": "形态",
+      "fields": [
+        {
+          "key": "size",
+          "label": "株高/冠幅与花径",
+          "kind": "mechanical",
+          "type": "group",
+          "children": [
+            { "key": "height_spread", "label": "株高/冠幅", "type": "text" },
+            { "key": "flower_diameter", "label": "花径", "type": "text" }
+          ]
+        },
+        {
+          "key": "appearance",
+          "label": "花色与叶形",
+          "kind": "mechanical",
+          "type": "group",
+          "children": [
+            { "key": "flower_color", "label": "花色", "type": "text" },
+            { "key": "leaf_shape", "label": "叶形", "type": "text" }
+          ]
+        },
+        {
+          "key": "phenology",
+          "label": "花期与果期",
+          "kind": "mechanical",
+          "type": "group",
+          "children": [
+            { "key": "bloom_period", "label": "花期", "type": "text" },
+            { "key": "fruit_period", "label": "果期", "type": "text" }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "habits",
+      "label": "习性",
+      "fields": [
+        {
+          "key": "light_temperature",
+          "label": "光照与温度",
+          "kind": "subjective",
+          "type": "group",
+          "children": [
+            { "key": "light", "label": "光照", "type": "text" },
+            { "key": "temperature", "label": "温度", "type": "text" }
+          ]
+        },
+        { "key": "water", "label": "水分", "kind": "subjective", "type": "text" },
+        { "key": "soil", "label": "土壤", "kind": "subjective", "type": "text" },
+        {
+          "key": "hardiness_growth",
+          "label": "耐寒性与生长速度",
+          "kind": "subjective",
+          "type": "group",
+          "children": [
+            { "key": "hardiness", "label": "耐寒性", "type": "text" },
+            { "key": "growth_speed", "label": "生长速度", "type": "text" }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "care",
+      "label": "养护",
+      "fields": [
+        {
+          "key": "watering_fertilizing",
+          "label": "浇水与施肥",
+          "kind": "subjective",
+          "type": "group",
+          "children": [
+            { "key": "watering", "label": "浇水", "type": "text" },
+            { "key": "fertilizing", "label": "施肥", "type": "text" }
+          ]
+        },
+        {
+          "key": "pruning_overwintering",
+          "label": "修剪与越冬",
+          "kind": "subjective",
+          "type": "group",
+          "children": [
+            { "key": "pruning", "label": "修剪", "type": "text" },
+            { "key": "overwintering", "label": "越冬", "type": "text" }
+          ]
+        },
+        { "key": "common_pests_diseases", "label": "常见病虫害", "kind": "subjective", "type": "text" },
+        { "key": "propagation", "label": "繁殖方式", "kind": "subjective", "type": "text" }
+      ]
+    },
+    {
+      "key": "culture",
+      "label": "文化与识别",
+      "fields": [
+        {
+          "key": "flower_language_symbolism",
+          "label": "花语与象征",
+          "kind": "subjective",
+          "type": "group",
+          "children": [
+            { "key": "flower_language", "label": "花语", "type": "text" },
+            { "key": "symbolism", "label": "象征", "type": "text" }
+          ]
+        },
+        { "key": "uses", "label": "用途", "kind": "subjective", "type": "text" },
+        { "key": "similar_flowers", "label": "相似花卉", "kind": "subjective", "type": "list" },
+        {
+          "key": "identification_fun",
+          "label": "辨识要点与趣味知识",
+          "kind": "subjective",
+          "type": "group",
+          "children": [
+            { "key": "identification_points", "label": "辨识要点", "type": "text" },
+            { "key": "fun_fact", "label": "趣味知识", "type": "text" }
+          ]
+        },
+        { "key": "intro", "label": "简介", "kind": "subjective", "type": "text", "wide": true }
+      ]
+    },
+    {
+      "key": "image",
+      "label": "图片",
+      "fields": [
+        {
+          "key": "images",
+          "label": "主图与图集",
+          "kind": "mechanical",
+          "type": "group-images",
+          "wide": true,
+          "children": [
+            { "key": "main_image", "label": "主图", "type": "image" },
+            { "key": "gallery", "label": "图集", "type": "image-list" }
+          ]
+        },
+        { "key": "source_license", "label": "来源与许可", "kind": "mechanical", "type": "text", "wide": true }
+      ]
+    }
+  ]
+}

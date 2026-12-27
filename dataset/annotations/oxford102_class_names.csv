@@ -1,0 +1,103 @@
+label_index,oxford_id,name_en,n_images
+0,1,pink primrose,40
+1,2,hard-leaved pocket orchid,60
+2,3,canterbury bells,40
+3,4,sweet pea,56
+4,5,english marigold,65
+5,6,tiger lily,45
+6,7,moon orchid,40
+7,8,bird of paradise,85
+8,9,monkshood,46
+9,10,globe thistle,45
+10,11,snapdragon,87
+11,12,colt's foot,87
+12,13,king protea,49
+13,14,spear thistle,48
+14,15,yellow iris,49
+15,16,globe-flower,41
+16,17,purple coneflower,85
+17,18,peruvian lily,82
+18,19,balloon flower,49
+19,20,giant white arum lily,56
+20,21,fire lily,40
+21,22,pincushion flower,59
+22,23,fritillary,91
+23,24,red ginger,42
+24,25,grape hyacinth,41
+25,26,corn poppy,41
+26,27,prince of wales feathers,40
+27,28,stemless gentian,66
+28,29,artichoke,78
+29,30,sweet william,85
+30,31,carnation,52
+31,32,garden phlox,45
+32,33,love in the mist,46
+33,34,mexican aster,40
+34,35,alpine sea holly,43
+35,36,ruby-lipped cattleya,75
+36,37,cape flower,108
+37,38,great masterwort,56
+38,39,siam tulip,41
+39,40,lenten rose,67
+40,41,barbeton daisy,127
+41,42,daffodil,59
+42,43,sword lily,130
+43,44,poinsettia,93
+44,45,bolero deep blue,40
+45,46,wallflower,196
+46,47,marigold,67
+47,48,buttercup,71
+48,49,oxeye daisy,49
+49,50,common dandelion,92
+50,51,petunia,258
+51,52,wild pansy,85
+52,53,primula,93
+53,54,sunflower,61
+54,55,pelargonium,71
+55,56,bishop of llandaff,109
+56,57,gaura,67
+57,58,geranium,114
+58,59,orange dahlia,67
+59,60,pink-yellow dahlia?,109
+60,61,cautleya spicata,50
+61,62,japanese anemone,55
+62,63,black-eyed susan,54
+63,64,silverbush,52
+64,65,californian poppy,102
+65,66,osteospermum,61
+66,67,spring crocus,42
+67,68,bearded iris,54
+68,69,windflower,54
+69,70,tree poppy,62
+70,71,gazania,78
+71,72,azalea,96
+72,73,water lily,194
+73,74,rose,171
+74,75,thorn apple,120
+75,76,morning glory,107
+76,77,passion flower,251
+77,78,lotus,137
+78,79,toad lily,41
+79,80,anthurium,105
+80,81,frangipani,166
+81,82,clematis,112
+82,83,hibiscus,131
+83,84,columbine,86
+84,85,desert-rose,63
+85,86,tree mallow,58
+86,87,magnolia,63
+87,88,cyclamen,154
+88,89,watercress,184
+89,90,canna lily,82
+90,91,hippeastrum,76
+91,92,bee balm,66
+92,93,ball moss,46
+93,94,foxglove,162
+94,95,bougainvillea,128
+95,96,camellia,91
+96,97,mallow,66
+97,98,mexican petunia,82
+98,99,bromelia,63
+99,100,blanket flower,49
+100,101,trumpet creeper,58
+101,102,blackberry lily,48

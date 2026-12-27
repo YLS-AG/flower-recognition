@@ -1,0 +1,103 @@
+﻿label_index,name_en,name_zh,scientific_name,risk_level,review_status,priority_rank,draft_ready,review_note
+0,pink primrose,美丽月见草,Oenothera speciosa,high,pending,,False,旧版候选，未进入 Top20 核验队列
+1,hard-leaved pocket orchid,硬叶兜兰,Paphiopedilum micranthum,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+2,canterbury bells,欧风铃草,Campanula medium,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+3,sweet pea,香豌豆,Lathyrus odoratus,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+4,english marigold,金盏花,Calendula officinalis,high,pending,,False,旧版候选，未进入 Top20 核验队列
+5,tiger lily,卷丹,Lilium lancifolium,high,pending,,False,旧版候选，未进入 Top20 核验队列
+6,moon orchid,蝴蝶兰,Phalaenopsis amabilis,high,pending,13,True,v1.0 草案已备，待人工复核（pending→reviewed→verified）
+7,bird of paradise,鹤望兰,Strelitzia reginae,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+8,monkshood,舟形乌头,Aconitum napellus,high,pending,,False,旧版候选，未进入 Top20 核验队列
+9,globe thistle,蓝刺头,Echinops spp.,high,pending,,False,旧版候选，未进入 Top20 核验队列
+10,snapdragon,金鱼草,Antirrhinum majus,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+11,colt's foot,款冬,Tussilago farfara,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+12,king protea,帝王花,Protea cynaroides,high,pending,,False,旧版候选，未进入 Top20 核验队列
+13,spear thistle,翼蓟,Cirsium vulgare,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+14,yellow iris,黄菖蒲,Iris pseudacorus,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+15,globe-flower,欧洲金莲花,Trollius europaeus,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+16,purple coneflower,紫松果菊,Echinacea purpurea,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+17,peruvian lily,六出花,Alstroemeria aurea,high,pending,,False,旧版候选，未进入 Top20 核验队列
+18,balloon flower,桔梗,Platycodon grandiflorus,high,pending,,False,旧版候选，未进入 Top20 核验队列
+19,giant white arum lily,马蹄莲,Zantedeschia aethiopica,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+20,fire lily,珠芽百合,Lilium bulbiferum,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+21,pincushion flower,蓝盆花,Scabiosa spp.,high,pending,,False,旧版候选，未进入 Top20 核验队列
+22,fritillary,花贝母,Fritillaria meleagris,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+23,red ginger,红姜花,Alpinia purpurata,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+24,grape hyacinth,葡萄风信子,Muscari armeniacum,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+25,corn poppy,虞美人,Papaver rhoeas,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+26,prince of wales feathers,羽状鸡冠花,Celosia argentea var. plumosa 'Prince of Wales Feathers',high,pending,,False,旧版候选，未进入 Top20 核验队列
+27,stemless gentian,无茎龙胆,Gentiana acaulis,high,pending,,False,旧版候选，未进入 Top20 核验队列
+28,artichoke,菜蓟,Cynara cardunculus var. scolymus,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+29,sweet william,须苞石竹,Dianthus barbatus,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+30,carnation,香石竹,Dianthus caryophyllus,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+31,garden phlox,锥花福禄考,Phlox paniculata,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+32,love in the mist,黑种草,Nigella damascena,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+33,mexican aster,波斯菊,Cosmos bipinnatus,high,pending,,False,旧版候选，未进入 Top20 核验队列
+34,alpine sea holly,高山刺芹,Eryngium alpinum,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+35,ruby-lipped cattleya,卡特兰,Cattleya labiata,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+36,cape flower,鲍氏尼润,Nerine bowdenii,high,pending,18,True,v1.0 草案已备，待人工复核（pending→reviewed→verified）
+37,great masterwort,大星芹,Astrantia major,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+38,siam tulip,姜荷花,Curcuma alismatifolia,high,pending,,False,旧版候选，未进入 Top20 核验队列
+39,lenten rose,东方铁筷子,Helleborus orientalis,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+40,barbeton daisy,非洲菊,Gerbera jamesonii,normal,pending,14,True,v1.0 草案已备，待人工复核（pending→reviewed→verified）
+41,daffodil,黄水仙,Narcissus pseudonarcissus,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+42,sword lily,唐菖蒲,Gladiolus spp.,high,pending,20,True,v1.0 草案已备，待人工复核（pending→reviewed→verified）
+43,poinsettia,一品红,Euphorbia pulcherrima,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+44,bolero deep blue,洋桔梗,Eustoma russellianum 'Bolero Deep Blue',high,pending,,False,旧版候选，未进入 Top20 核验队列
+45,wallflower,桂竹香,Erysimum × cheiri,high,pending,5,True,v1.0 草案已备，待人工复核（pending→reviewed→verified）
+46,marigold,万寿菊,Tagetes erecta,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+47,buttercup,毛茛,Ranunculus spp.,high,pending,,False,旧版候选，未进入 Top20 核验队列
+48,oxeye daisy,滨菊,Leucanthemum vulgare,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+49,common dandelion,蒲公英,Taraxacum officinale,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+50,petunia,碧冬茄,Petunia × atkinsiana,normal,pending,6,True,v1.0 草案已备，待人工复核（pending→reviewed→verified）
+51,wild pansy,三色堇,Viola tricolor,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+52,primula,欧报春,Primula vulgaris,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+53,sunflower,向日葵,Helianthus annuus,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+54,pelargonium,天竺葵,Pelargonium × hybridum,high,pending,,False,旧版候选，未进入 Top20 核验队列
+55,bishop of llandaff,大丽花,Dahlia 'Bishop of Llandaff',normal,pending,,False,旧版候选，未进入 Top20 核验队列
+56,gaura,山桃草,Oenothera lindheimeri,high,pending,,False,旧版候选，未进入 Top20 核验队列
+57,geranium,老鹳草,Geranium spp.,high,pending,19,True,v1.0 草案已备，待人工复核（pending→reviewed→verified）
+58,orange dahlia,大丽花,Dahlia (garden hybrids),high,pending,,False,旧版候选，未进入 Top20 核验队列
+59,pink-yellow dahlia?,大丽花,Dahlia (garden hybrids),normal,pending,,False,旧版候选，未进入 Top20 核验队列
+60,cautleya spicata,穗花距药姜,Cautleya spicata,high,pending,,False,旧版候选，未进入 Top20 核验队列
+61,japanese anemone,秋牡丹,Eriocapitella japonica,high,pending,,False,旧版候选，未进入 Top20 核验队列
+62,black-eyed susan,黑心金光菊,Rudbeckia hirta,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+63,silverbush,银叶旋花,Convolvulus cneorum,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+64,californian poppy,花菱草,Eschscholzia californica,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+65,osteospermum,蓝目菊,Dimorphotheca ecklonis,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+66,spring crocus,春番红花,Crocus vernus,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+67,bearded iris,德国鸢尾,Iris × germanica,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+68,windflower,希腊银莲花,Anemonoides blanda,high,pending,,False,旧版候选，未进入 Top20 核验队列
+69,tree poppy,加州树罂粟,Romneya coulteri,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+70,gazania,勋章菊,Gazania rigens,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+71,azalea,杜鹃花,Rhododendron spp. (azalea group),normal,pending,,False,旧版候选，未进入 Top20 核验队列
+72,water lily,睡莲,Nymphaea spp.,normal,pending,7,True,v1.0 草案已备，待人工复核（pending→reviewed→verified）
+73,rose,月季,Rosa spp. (garden hybrids),normal,pending,3,True,v1.0 草案已备，待人工复核（pending→reviewed→verified）
+74,thorn apple,曼陀罗,Datura stramonium,normal,pending,16,True,v1.0 草案已备，待人工复核（pending→reviewed→verified）
+75,morning glory,牵牛花,Ipomoea purpurea,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+76,passion flower,西番莲,Passiflora caerulea,normal,pending,1,True,v1.0 草案已备，待人工复核（pending→reviewed→verified）
+77,lotus,荷花,Nelumbo nucifera,normal,pending,12,True,v1.0 草案已备，待人工复核（pending→reviewed→verified）
+78,toad lily,毛油点草,Tricyrtis hirta,high,pending,,False,旧版候选，未进入 Top20 核验队列
+79,anthurium,红掌,Anthurium andraeanum,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+80,frangipani,鸡蛋花,Plumeria rubra,normal,pending,8,True,v1.0 草案已备，待人工复核（pending→reviewed→verified）
+81,clematis,铁线莲,Clematis spp.,normal,pending,4,True,v1.0 草案已备，待人工复核（pending→reviewed→verified）
+82,hibiscus,朱槿,Hibiscus × rosa-sinensis,high,pending,15,True,v1.0 草案已备，待人工复核（pending→reviewed→verified）
+83,columbine,耧斗菜,Aquilegia vulgaris,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+84,desert-rose,沙漠玫瑰,Adenium obesum,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+85,tree mallow,树锦葵,Malva arborea,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+86,magnolia,荷花玉兰,Magnolia grandiflora,high,pending,,False,旧版候选，未进入 Top20 核验队列
+87,cyclamen,仙客来,Cyclamen persicum,normal,pending,11,True,v1.0 草案已备，待人工复核（pending→reviewed→verified）
+88,watercress,水田芥,Nasturtium officinale,high,pending,2,True,v1.0 草案已备，待人工复核（pending→reviewed→verified）
+89,canna lily,美人蕉,Canna indica,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+90,hippeastrum,朱顶红,Hippeastrum spp. (horticultural hybrids),normal,pending,,False,旧版候选，未进入 Top20 核验队列
+91,bee balm,美国薄荷,Monarda didyma,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+92,ball moss,球苔铁兰,Tillandsia recurvata,high,pending,,False,旧版候选，未进入 Top20 核验队列
+93,foxglove,毛地黄,Digitalis purpurea,high,pending,9,True,v1.0 草案已备，待人工复核（pending→reviewed→verified）
+94,bougainvillea,三角梅,Bougainvillea glabra,normal,pending,17,True,v1.0 草案已备，待人工复核（pending→reviewed→verified）
+95,camellia,山茶,Camellia japonica,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+96,mallow,锦葵,Malva spp.,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+97,mexican petunia,翠芦莉,Ruellia simplex,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+98,bromelia,凤梨,Bromelia spp.,normal,pending,10,True,v1.0 草案已备，待人工复核（pending→reviewed→verified）
+99,blanket flower,天人菊,Gaillardia × grandiflora,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+100,trumpet creeper,厚萼凌霄,Campsis radicans,normal,pending,,False,旧版候选，未进入 Top20 核验队列
+101,blackberry lily,射干,Iris domestica,high,pending,,False,旧版候选，未进入 Top20 核验队列

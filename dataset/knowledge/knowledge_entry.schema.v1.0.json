@@ -1,0 +1,1279 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flower-recognition.local/knowledge-entry-v1.0-26fields.json",
+  "title": "Oxford 102 flower knowledge entry v1.0 (26 fields)",
+  "description": "26 top-level fields in 6 groups. The 35 enumerated items plus the intro are all retained; closely-related items are nested under one top-level field (for example size.height_spread and size.flower_diameter).",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "knowledge_version",
+    "field_count",
+    "field_schema_revision",
+    "id",
+    "label_index",
+    "content_stage",
+    "source_note",
+    "content_revision",
+    "name_zh",
+    "name_en",
+    "scientific_name",
+    "aliases",
+    "family",
+    "genus",
+    "origin",
+    "plant_type",
+    "size",
+    "appearance",
+    "phenology",
+    "light_temperature",
+    "water",
+    "soil",
+    "hardiness_growth",
+    "watering_fertilizing",
+    "pruning_overwintering",
+    "common_pests_diseases",
+    "propagation",
+    "flower_language_symbolism",
+    "uses",
+    "similar_flowers",
+    "identification_fun",
+    "intro",
+    "images",
+    "source_license",
+    "field_meta"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "knowledge_version": {
+      "const": "v1.0"
+    },
+    "field_count": {
+      "const": 26
+    },
+    "field_schema_revision": {
+      "const": "fields26-2026-12-24"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^oxford_[0-9]{3}$"
+    },
+    "label_index": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 101
+    },
+    "content_stage": {
+      "enum": [
+        "candidate",
+        "draft_ready"
+      ]
+    },
+    "source_note": {
+      "type": "string",
+      "minLength": 1
+    },
+    "content_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "field_meta": {
+      "type": "object",
+      "description": "Per-field verification metadata. Keys must cover all 26 fields.",
+      "required": [
+        "name_zh",
+        "name_en",
+        "scientific_name",
+        "aliases",
+        "family",
+        "genus",
+        "origin",
+        "plant_type",
+        "size",
+        "appearance",
+        "phenology",
+        "light_temperature",
+        "water",
+        "soil",
+        "hardiness_growth",
+        "watering_fertilizing",
+        "pruning_overwintering",
+        "common_pests_diseases",
+        "propagation",
+        "flower_language_symbolism",
+        "uses",
+        "similar_flowers",
+        "identification_fun",
+        "intro",
+        "images",
+        "source_license"
+      ],
+      "properties": {
+        "name_zh": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "name_en": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "scientific_name": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "aliases": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "family": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "genus": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "origin": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "plant_type": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "size": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "appearance": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "phenology": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "light_temperature": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "water": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "soil": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "hardiness_growth": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "watering_fertilizing": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "pruning_overwintering": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "common_pests_diseases": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "propagation": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "flower_language_symbolism": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "uses": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "similar_flowers": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "identification_fun": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "intro": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "images": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "source_license": {
+          "type": "object",
+          "required": [
+            "checked",
+            "source",
+            "kind",
+            "group"
+          ],
+          "properties": {
+            "checked": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "enum": [
+                "mechanical",
+                "subjective"
+              ]
+            },
+            "group": {
+              "enum": [
+                "identity",
+                "morphology",
+                "habits",
+                "care",
+                "culture",
+                "image"
+              ]
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "name_zh": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name_en": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scientific_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "family": {
+      "type": "string",
+      "minLength": 1
+    },
+    "genus": {
+      "type": "string",
+      "minLength": 1
+    },
+    "origin": {
+      "type": "string",
+      "minLength": 1
+    },
+    "plant_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "size": {
+      "type": "object",
+      "required": [
+        "height_spread",
+        "flower_diameter"
+      ],
+      "properties": {
+        "height_spread": {
+          "type": "string",
+          "minLength": 1
+        },
+        "flower_diameter": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "appearance": {
+      "type": "object",
+      "required": [
+        "flower_color",
+        "leaf_shape"
+      ],
+      "properties": {
+        "flower_color": {
+          "type": "string",
+          "minLength": 1
+        },
+        "leaf_shape": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "phenology": {
+      "type": "object",
+      "required": [
+        "bloom_period",
+        "fruit_period"
+      ],
+      "properties": {
+        "bloom_period": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fruit_period": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "light_temperature": {
+      "type": "object",
+      "required": [
+        "light",
+        "temperature"
+      ],
+      "properties": {
+        "light": {
+          "type": "string",
+          "minLength": 1
+        },
+        "temperature": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "water": {
+      "type": "string",
+      "minLength": 1
+    },
+    "soil": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hardiness_growth": {
+      "type": "object",
+      "required": [
+        "hardiness",
+        "growth_speed"
+      ],
+      "properties": {
+        "hardiness": {
+          "type": "string",
+          "minLength": 1
+        },
+        "growth_speed": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "watering_fertilizing": {
+      "type": "object",
+      "required": [
+        "watering",
+        "fertilizing"
+      ],
+      "properties": {
+        "watering": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fertilizing": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "pruning_overwintering": {
+      "type": "object",
+      "required": [
+        "pruning",
+        "overwintering"
+      ],
+      "properties": {
+        "pruning": {
+          "type": "string",
+          "minLength": 1
+        },
+        "overwintering": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "common_pests_diseases": {
+      "type": "string",
+      "minLength": 1
+    },
+    "propagation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "flower_language_symbolism": {
+      "type": "object",
+      "required": [
+        "flower_language",
+        "symbolism"
+      ],
+      "properties": {
+        "flower_language": {
+          "type": "string",
+          "minLength": 1
+        },
+        "symbolism": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "uses": {
+      "type": "string",
+      "minLength": 1
+    },
+    "similar_flowers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "identification_fun": {
+      "type": "object",
+      "required": [
+        "identification_points",
+        "fun_fact"
+      ],
+      "properties": {
+        "identification_points": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fun_fact": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "intro": {
+      "type": "string",
+      "minLength": 1
+    },
+    "images": {
+      "type": "object",
+      "required": [
+        "main_image",
+        "gallery"
+      ],
+      "properties": {
+        "main_image": {
+          "type": "string"
+        },
+        "gallery": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "source_license": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "additionalProperties": true
+}

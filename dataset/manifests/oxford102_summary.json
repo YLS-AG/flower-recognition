@@ -1,0 +1,21 @@
+{
+  "total": 8185,
+  "classes": 102,
+  "official_split_counts": {
+    "test": 6147,
+    "val": 1019,
+    "train": 1019
+  },
+  "per_class_min": 40,
+  "per_class_max": 258,
+  "fold_counts_dev": {
+    "0": 408,
+    "1": 408,
+    "2": 408,
+    "3": 408,
+    "4": 406
+  },
+  "dedup_removed": 4,
+  "cross_split_exact_duplicate_hashes": 0,
+  "manifest": "data\\manifests\\oxford102.csv"
+}

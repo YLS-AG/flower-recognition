@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flower-recognition.local/knowledge-entry-v1.0.json",
+  "title": "Oxford 102 flower knowledge entry v1.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "knowledge_version",
+    "id",
+    "label_index",
+    "name_en",
+    "name_zh",
+    "scientific_name",
+    "aliases",
+    "family",
+    "genus",
+    "bloom_period",
+    "care",
+    "care_summary",
+    "flower_language",
+    "intro",
+    "category_tags",
+    "sources",
+    "image",
+    "image_credit",
+    "content_stage",
+    "source_note",
+    "content_revision"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "knowledge_version": { "const": "v1.0" },
+    "id": { "type": "string", "pattern": "^oxford_[0-9]{3}$" },
+    "label_index": { "type": "integer", "minimum": 0, "maximum": 101 },
+    "name_en": { "type": "string", "minLength": 1 },
+    "name_zh": { "type": "string", "minLength": 1 },
+    "scientific_name": { "type": "string", "minLength": 1 },
+    "aliases": { "type": "array", "items": { "type": "string" } },
+    "family": { "type": "string", "minLength": 1 },
+    "genus": { "type": "string", "minLength": 1 },
+    "bloom_period": { "type": "string", "minLength": 1 },
+    "care": {
+      "type": "object",
+      "required": ["light", "water", "soil", "temperature", "pruning", "fertilizer"],
+      "properties": {
+        "light": { "type": "string" },
+        "water": { "type": "string" },
+        "soil": { "type": "string" },
+        "temperature": { "type": "string" },
+        "pruning": { "type": "string" },
+        "fertilizer": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "care_summary": { "type": ["string", "null"] },
+    "flower_language": { "type": "string", "minLength": 1 },
+    "intro": { "type": "string", "minLength": 1 },
+    "category_tags": { "type": "array", "items": { "type": "string" } },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title", "url"],
+        "properties": {
+          "title": { "type": "string" },
+          "url": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    "image": { "type": "string", "minLength": 1 },
+    "image_credit": { "type": "string", "minLength": 1 },
+    "notes": { "type": "string" },
+    "content_stage": { "enum": ["candidate", "draft_ready"] },
+    "source_note": { "type": "string", "minLength": 1 },
+    "content_revision": { "type": "string", "minLength": 1 }
+  },
+  "additionalProperties": true
+}
